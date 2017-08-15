@@ -1,4 +1,4 @@
-# Primeira Release - Artefatos de Desenvolvimento
+## Listagem de Artefatos previstos para a Primeira Release
 
 * [Documento de Visão]()
 * [Documento de Arquitetura]()
