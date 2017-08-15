@@ -5,6 +5,7 @@
 -----------------
 
 # Primeira Release 
+
 * [__Artefatos da Gerência__]()
 * [__Artefatos de Desenvolvimento__]()
 
