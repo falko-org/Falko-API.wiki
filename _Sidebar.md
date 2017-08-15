@@ -7,6 +7,5 @@
 # Primeira Release 
 * [__Artefatos da Gerência__]()
 * [__Artefatos de Desenvolvimento__]()
-* [__Postmortem__]()
 
 # Segunda Release 
