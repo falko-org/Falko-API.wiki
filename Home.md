@@ -1,0 +1,24 @@
+## Sobre
+
+## Repositório de Trabalho
+
+## Equipe de Desenvolvimento
+
+| Membros | E-mail | Github |
+| :-----: | :----: | :----: |
+|Matheus Roberto Alves da Silva | matheus456456@gmail.com ||
+|Mateus de Oliveira Barbosa | maaaaateeeeeus@gmail.com ||
+|Adrianne Alves da Silva | moranguinhodri@gmail.com | drianne |
+|Pedro Kelvin de Castro M Batista | pedrokelvin2006@gmail.com | pedrokelvin |
+|Leonardo Dos Santos Silva Barreiros | leossb36@gmail.com ||
+|Vinícius de Castro Cantuária | cantuariavc@gmail.com | cantuariavc |
+
+## Equipe de Gerenciamento
+
+| Membros | E-mail | Github |
+| :-----: | :----: | :----: |
+| Álax de Carvalho Alves | alaxallves@gmail.com | [alaxalves](https://github.com/alaxalves) |
+| Lucas de Araujo Martins | lucas465@hotmail.com | [MartinsLucas](https://github.com/MartinsLucas) |
+| Matheus de Sousa Bernardo | matheussbernardo@gmail.com | [matheussbernardo](https://github.com/matheussbernardo) |
+| Matheus Richard Torres Gomes de Melo | matheusrichardt@gmail.com | [MatheusRich](https://github.com/MatheusRich) |
+| Thalisson Barreto de Melo Silva | talissonmelo@hotmail.com | [ThalissonMelo](https://github.com/ThalissonMelo) |
