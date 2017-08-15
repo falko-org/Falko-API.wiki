@@ -2,7 +2,7 @@
 
 * [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo8/wiki/Cronograma)
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo8/wiki/Termo-de-Abertura-do-Projeto)
-* [Estrutura Analítica do Projeto (EAP)]()
+* [Estrutura Analítica do Projeto (EAP)](https://github.com/fga-gpp-mds/2017.2-Grupo8/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
 * [Extração de Métricas]()
 * [Matriz de Rastreabilidade dos Requisitos]()
 * [Plano de Gerenciamento de Aquisições]()
