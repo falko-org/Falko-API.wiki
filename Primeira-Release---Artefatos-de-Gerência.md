@@ -1,0 +1,18 @@
+## Listagem dos Artefatos previstos para a Primeira Release
+
+* [Cronograma]()
+* [Termo de Abertura do Projeto]()
+* [Estrutura Analítica do Projeto (EAP)]()
+* [Extração de Métricas]()
+* [Matriz de Rastreabilidade dos Requisitos]()
+* [Plano de Gerenciamento de Aquisições]()
+* [Plano de Gerenciamento de Comunicações]()
+* [Plano de Gerenciamento de Configuração de Software]()
+* [Plano de Gerenciamento de Custo]()
+* [Plano de Gerenciamento de Escopo]()
+* [Plano de Gerenciamento de Projeto]()
+* [Plano de Gerenciamento de Recursos Humanos]()
+* [Plano de Gerenciamento de Qualidade]()
+* [Plano de Gerenciamento de Riscos]()
+* [Plano de Gerenciamento de Tempo]()
+* [Relatório de Custos]() 
