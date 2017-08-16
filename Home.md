@@ -22,3 +22,4 @@
 |Pedro Kelvin de Castro M Batista | pedrokelvin2006@gmail.com | pedrokelvin |
 |Leonardo Dos Santos Silva Barreiros | leossb36@gmail.com | leossb36 |
 |Vinícius de Castro Cantuária | cantuariavc@gmail.com | cantuariavc |
+|Daniel Ashton Oda | danieloda35@gmail.com | danieloda |
