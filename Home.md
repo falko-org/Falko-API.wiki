@@ -16,10 +16,10 @@
 
 | Membros | E-mail | Github |
 | :-----: | :----: | :----: |
-|Matheus Roberto Alves da Silva | matheus456456@gmail.com | Matheus456 |
-|Mateus de Oliveira Barbosa | maaaaateeeeeus@gmail.com | MateusO97 |
-|Adrianne Alves da Silva | moranguinhodri@gmail.com | drianne |
-|Pedro Kelvin de Castro M Batista | pedrokelvin2006@gmail.com | pedrokelvin |
-|Leonardo Dos Santos Silva Barreiros | leossb36@gmail.com | leossb36 |
-|Vinícius de Castro Cantuária | cantuariavc@gmail.com | cantuariavc |
-|Daniel Ashton Oda | danieloda35@gmail.com | danieloda |
+|Matheus Roberto Alves da Silva | matheus456456@gmail.com | [Matheus456](https://github.com/Matheus456) |
+|Mateus de Oliveira Barbosa | maaaaateeeeeus@gmail.com | [MateusO97](https://github.com/MateusO97)|
+|Adrianne Alves da Silva | moranguinhodri@gmail.com | [drianne](https://github.com/drianne) |
+|Pedro Kelvin de Castro M Batista | pedrokelvin2006@gmail.com | [pedrokelvin](https://github.com/pedrokelvin) |
+|Leonardo Dos Santos Silva Barreiros | leossb36@gmail.com | [leossb36](https://github.com/leossb36) |
+|Vinícius de Castro Cantuária | cantuariavc@gmail.com | [cantuariavc](https://github.com/cantuariavc) |
+|Daniel Ashton Oda | danieloda35@gmail.com | [danieloda](https://github.com/danieloda) |
