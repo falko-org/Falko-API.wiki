@@ -6,7 +6,8 @@
 18/08/2017 | 0.2| Iniciando Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin    |
 19/08/2017 | 0.3| Iniciando Posicionamento | Daniel Oda, Vinícius Cantuária | 
 19/08/2017 | 0.4| Continuação do Posicionamento | Daniel Oda, Vinícius Cantuária |
-19/08/2017 | 0.5| Restrições | Mateus de Oliveira e Leonardo dos Santos |
+19/08/2017 | 0.5| Restrições | Mateus de Oliveira e Leonardo Dos Santos |
+19/08/2017 | 0.6| Visão Geral do Produto | Mateus de Oliveira e Leonardo Dos Santos |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -73,7 +74,15 @@ Nome | Descrição | Responsabilidade
 
 ### 4. Visão Geral do Produto
 #### 4.1. Perspectiva do produto
+
+O sistema terá a função de auxiliar gestores de projetos, que utilizam metodologia ágil, na análise do desempenho das equipes ao longo do desenvolvimento de projetos. O mesmo fornecerá métricas/indicadores a fim de centralizar informações, em um único sistema web, fornecendo dados a respeito dos ganhos e perdas de produtividade, efetividade, qualidade e visibilidade.
+
 #### 4.2. Resumo dos recursos
+| **Benefício para o Cliente** | **Recursos de suporte** |
+| --- | --- |
+| Acompanhamento da produtividade da equipe | Métricas com informações significativas sobre o andamento do projeto.|
+|Acompanhamento individual dos membros |Métricas sobre cada membro da equipe como forma de traçar o perfil particular.|
+| Facilidade para implementar sistema de bonificações| Ranking dos membros da equipe em cada uma das métricas individuais.|
 
 ### 5. Recursos do Produto
 
