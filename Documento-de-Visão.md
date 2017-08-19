@@ -1,7 +1,9 @@
 ## Histórico de Revisões
 
 | Data | Versão | Descrição | Autor |
-| ---- | :----: | --------- | :---: |
+--------- | ------ | ------- | -------
+18/08/2017 | 0.1| Criação do documento | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
+18/08/2017 | 0.2| Iniciando Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin    |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -27,6 +29,12 @@
 
 ### 3. Descrição dos Envolvidos e dos Usuários
 #### 3.1. Resumo dos Envolvidos
+Nome | Descrição | Responsabilidade
+--------- | ------ | -------
+  Equipe de Desenvolvimento  | Estudantes da Universidade de Brasília, discentes da disciplina de Métodos de Desenvolvimento de Software. | Desenvolver, testar e implantar o Software descrito neste documento.  
+   Equipe de Gestão do Projeto | Estudantes da Universidade de Brasília, discentes da disciplina de Gestão de Portifólio e Projeto de Software. | Gerenciar a equipe visando prever e mitigar possíveis riscos relativos à aplicação a ser desenvolvida.
+  Cliente  | Responsável pela demanda do projeto. | Descrever os problemas e validar o projeto. 
+
 #### 3.2. Resumo dos Usuários
 #### 3.3. Ambiente do Usuário
 #### 3.4. Perfis dos Envolvidos
