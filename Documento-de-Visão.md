@@ -5,6 +5,7 @@
 18/08/2017 | 0.1| Criação do documento | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 18/08/2017 | 0.2| Iniciando Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin    |
 19/08/2017 | 0.3| Iniciando Posicionamento | Daniel Oda, Vinícius Cantuária | 
+19/08/2017 | 0.4| Continuação do Posicionamento | Daniel Oda, Vinícius Cantuária |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -31,7 +32,24 @@ O modelo de desenvolvimento de software denominado Ágil se utiliza de variados 
 Visto essa característica do Ágil, o software [INSIRA O NOME], com a geração rápida de dados métricos centralizados, vem como uma ferramenta de auxílio para gestores de projetos que buscam melhorar o rendimento de suas equipes.
 
 #### 2.2. Descrição do problema
+
+|  |  |  
+--------- | ------ | 
+| O problema seria | como os dados muitas vezes estão descentralizados, há uma grande perda de tempo para uma rápida reação |
+| que afeta | o gerente, os desenvolvedores e os stakeholders |
+| cujo o impacto é | perda de produtividade com a constante adequação do planejamento original em relação as sprints |
+| e uma boa solução seria | um software capaz de centralizar esses dados | 
+
 #### 2.3. Sentença de Posição do Produto
+
+|  |  |  
+--------- | ------ |
+| Para | gestores de projetos que utilizam a metodologia Ágil |
+| Que | desejam tornar o gerenciamento do projeto mais eficiente |
+| O [INSIRA O NOME] | é uma aplicação Web |
+| Que | torna melhor as tomadas de decisões do gestor em relação às constantes mudanças decorrentes das sprints |
+| Diferente de | sites de repositórios (GitHub, GitLab) que oferecem poucas métricas descentralizadas |
+| Nosso Produto  | irá fornecer métricas necessárias de uma forma centralizada, tornando todo o processo de reação às mudanças mais efetivo |
 
 ### 3. Descrição dos Envolvidos e dos Usuários
 #### 3.1. Resumo dos Envolvidos
