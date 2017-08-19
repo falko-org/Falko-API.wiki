@@ -82,7 +82,9 @@ Nome | Descrição | Responsabilidade
 
 ##### 3.5.2. Membro de projeto ágil
 
- Representantes | Desenvolvedores e envolvidos em projetos ágeis
+|  |  |  
+--------- | ------ | 
+ Representantes | Desenvolvedores e envolvidos em projetos ágeis.
  Tipo |  Membros de equipe preocupados com sua produtividade e que almejam acompanhar de maneira mais simplificada o seu desempenho, a fim de otimizar as atividades desenvolvidas.
  Responsabilidades| Fornecer por meio de movimentação no github os dados a serem coletados para abstração das métricas utilizadas na aplicação.
  Critérios de sucesso | Permite ao membro ter conhecimento do seu rendimento antecipadamente de maneira que este possa, por meio da proatividade, potencializar o seu trabalho. 
