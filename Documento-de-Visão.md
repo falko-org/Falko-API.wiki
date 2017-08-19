@@ -6,6 +6,7 @@
 18/08/2017 | 0.2| Iniciando Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin    |
 19/08/2017 | 0.3| Iniciando Posicionamento | Daniel Oda, Vinícius Cantuária | 
 19/08/2017 | 0.4| Continuação do Posicionamento | Daniel Oda, Vinícius Cantuária |
+19/08/2017 | 0.5| Restrições | Mateus de Oliveira e Leonardo dos Santos |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -77,6 +78,12 @@ Nome | Descrição | Responsabilidade
 ### 5. Recursos do Produto
 
 ### 6. Restrições
+	
+Para utilização do produto descrito neste documento, o usuário receberá dados da plataforma GitHub, implicando assim em certas limitações, tais como:
+
+* O usuário deve dispor de acesso a internet;
+* O usuário deve dispor de um navegador;
+* Os dados só serão captados da plataforma GitHub;
 
 ### 7. Intervalos de Qualidade
 #### 7.1. Restrições de Implementação
