@@ -4,6 +4,7 @@
 --------- | ------ | ------- | -------
 18/08/2017 | 0.1| Criação do documento | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 18/08/2017 | 0.2| Iniciando Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin    |
+19/08/2017 | 0.3| Iniciando Posicionamento | Daniel Oda, Vinícius Cantuária | 
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -24,6 +25,11 @@
 
 ### 2. Posicionamento
 #### 2.1. Oportunidade de Negócios
+
+O modelo de desenvolvimento de software denominado Ágil se utiliza de variados tipos de métricas para controlar a produtividade de uma equipe, porém a sua execução demanda um tempo que pode ser diminuído.
+
+Visto essa característica do Ágil, o software [INSIRA O NOME], com a geração rápida de dados métricos centralizados, vem como uma ferramenta de auxílio para gestores de projetos que buscam melhorar o rendimento de suas equipes.
+
 #### 2.2. Descrição do problema
 #### 2.3. Sentença de Posição do Produto
 
@@ -61,7 +67,6 @@ Nome | Descrição | Responsabilidade
 #### 7.4. Requisitos de Portabilidade    
 #### 7.5. Requisitos de Confiabilidade
 #### 7.6. Requisitos de Privacidade
-
 
 
 
