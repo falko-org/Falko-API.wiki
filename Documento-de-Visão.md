@@ -8,6 +8,7 @@
 19/08/2017 | 0.4| Continuação do Posicionamento | Daniel Oda, Vinícius Cantuária |
 19/08/2017 | 0.5| Restrições | Mateus de Oliveira e Leonardo Dos Santos |
 19/08/2017 | 0.6| Visão Geral do Produto | Mateus de Oliveira e Leonardo Dos Santos |
+19/08/2017 | 0.7| Perfis dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -67,7 +68,22 @@ Nome | Descrição | Responsabilidade
 ##### 3.4.1. Equipe de Gestão de Projeto
 ##### 3.4.2. Equipe de Desenvolvimento
 #### 3.5. Perfis dos Usuários
-##### 3.5.1. ?
+
+##### 3.5.1. Gestor de projeto
+Representantes | Pessoas que realizam a gestão de projetos ágeis.
+Tipo | Gestores que almejam facilitar o processo de avaliação de equipe sob metodologia ágil.
+Responsabilidades| Não possui responsabilidades quanto à subsistência da aplicação, entretanto, necessita realizar o cadastro do projeto da equipe a ser analisada.
+Critérios de sucesso | Permite ao gestor que acompanhe em tempo real o desempenho da equipe e gere relatórios a respeito de possíveis gargalos, possibilitando atingir soluções imediatas que otimizem o processo de produção.
+Envolvimento | Alto
+Problemas/Comentários | -
+##### 3.5.2. Membro de projeto ágil
+Representantes | Desenvolvedores e envolvidos em projetos ágeis
+Tipo |  Membros de equipe preocupados com sua produtividade e que almejam acompanhar de maneira mais simplificada o seu desempenho, a fim de otimizar as atividades desenvolvidas.
+Responsabilidades| Fornecer por meio de movimentação no github os dados a serem coletados para abstração das métricas utilizadas na aplicação.
+Critérios de sucesso | Permite ao membro ter conhecimento do seu rendimento antecipadamente de maneira que este possa, por meio da proatividade, potencializar o seu trabalho. 
+Envolvimento | Alto
+Problemas/Comentários | -
+
 #### 3.6. Principais necessidades dos usuários ou envolvidos
 #### 3.7. Alternativas e concorrência
 #### 3.7.1.
