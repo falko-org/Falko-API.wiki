@@ -81,7 +81,7 @@ Nome | Descrição | Responsabilidade
 --------- | ------ |
 |Representantes | Adrianne Alves da Silva(16/0047595), Daniel Ashnton Oda(15/0008121), Leonardo Dos Santos Silva Barreiros (15/0135521), Mateus de Oliveira Barbosa (14/0154817), Matheus Roberto Alves da Silva(13/0126721), Pedro Kelvin de Castro Moreira Batista (13/0129674), Vinícius de Castro Cantuária (14/0165169). 
 |Descrição | Desenvolvedores de Software.
-|Tipo | Discentes da disciplina de Métodos de Desenvolvimento de Software da Universidade de Brasília 
+|Tipo | Discentes da disciplina de Métodos de Desenvolvimento de Software da Universidade de Brasília. 
 |Responsabilidades| Desenvolver, testar e implantar o software descrito neste documento. 
 |Critérios de sucesso | Entregar as funcionalidades solicitadas com o cumprimento dos prazos.
 |Envolvimento | Alto
