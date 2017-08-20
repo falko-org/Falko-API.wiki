@@ -9,6 +9,7 @@
 19/08/2017 | 0.5| Restrições | Mateus de Oliveira e Leonardo Dos Santos |
 19/08/2017 | 0.6| Visão Geral do Produto | Mateus de Oliveira e Leonardo Dos Santos |
 19/08/2017 | 0.7| Perfis dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
+20/08/2017 | 0.8| Perfis dos Envolvidos | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -66,7 +67,23 @@ Nome | Descrição | Responsabilidade
 #### 3.3. Ambiente do Usuário
 #### 3.4. Perfis dos Envolvidos
 ##### 3.4.1. Equipe de Gestão de Projeto
+Representantes | Álax de Carvalho Alves (15/0029232), Lucas de Araújo Martins (15/0015771), Matheus Richard Torres Gomes de Melo (15/0043023), Matheus de Sousa Bernardo (14/0028340), Thalisson Barreto de Melo Silva (15/0046871). 
+Descrição | Gerentes de projetos.
+Tipo | Discentes da disciplina de Gestão de Portfólios e Projetos de Software da Universidade de Brasília 
+Responsabilidades| Orientar e capacitar a  equipe, legitimar as atividades desenvolvidas e estabelecer um cronograma  para o bom desenvolvimento do projeto.
+Critérios de sucesso | Realizar o nivelamento da equipe de modo a mantê-la organizada, motivada e harmoniosa. Coordenar a qualidade e prazos relativos aos artefatos gerados, tal que a aplicação seja finalizada no tempo previsto com qualidade e custo compatíveis.
+Envolvimento | Alto
+Problemas/Comentários | Relacionar a disponibilidade dos membros da equipe aos prazos estabelecidos. 
+
 ##### 3.4.2. Equipe de Desenvolvimento
+Representantes | Adrianne Alves da Silva(16/0047595), Daniel Ashnton Oda(15/0008121), Leonardo Dos Santos Silva Barreiros (15/0135521), Mateus de Oliveira Barbosa (14/0154817), Matheus Roberto Alves da Silva(13/0126721), Pedro Kelvin de Castro Moreira Batista (13/0129674), Vinícius de Castro Cantuária (14/0165169), . 
+Descrição | Desenvolvedores de Software.
+Tipo | Discentes da disciplina de Métodos de Desenvolvimento de Software da Universidade de Brasília 
+Responsabilidades| Desenvolver, testar e implantar o software descrito neste documento. 
+Critérios de sucesso | Entregar as funcionalidades solicitadas com o cumprimento dos prazos.
+Envolvimento | Alto
+Problemas/Comentários | Inexperiência da equipe em trabalhar com projetos desta proporção e falta de conhecimento em relação à linguagem utilizada no projeto.
+
 #### 3.5. Perfis dos Usuários
 
 ##### 3.5.1. Gestor de projeto
