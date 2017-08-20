@@ -3,13 +3,14 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 18/08/2017 | 0.1| Criação do documento | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
-18/08/2017 | 0.2| Iniciando Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin    |
+18/08/2017 | 0.2| Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin    |
 19/08/2017 | 0.3| Iniciando Posicionamento | Daniel Oda, Vinícius Cantuária | 
 19/08/2017 | 0.4| Continuação do Posicionamento | Daniel Oda, Vinícius Cantuária |
 19/08/2017 | 0.5| Restrições | Mateus de Oliveira e Leonardo Dos Santos |
 19/08/2017 | 0.6| Visão Geral do Produto | Mateus de Oliveira e Leonardo Dos Santos |
 19/08/2017 | 0.7| Perfis dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 20/08/2017 | 0.8| Perfis dos Envolvidos | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
+20/08/2017 | 0.9| Introdução | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
