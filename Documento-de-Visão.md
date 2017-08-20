@@ -11,6 +11,8 @@
 19/08/2017 | 0.7| Perfis dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 20/08/2017 | 0.8| Perfis dos Envolvidos | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 20/08/2017 | 0.9| Introdução | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
+20/08/2017 | 0.10| Resumo dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
+
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -79,6 +81,12 @@ Nome | Descrição | Responsabilidade
   Cliente  | Responsável pela demanda do projeto. | Descrever os problemas e validar o projeto. 
 
 #### 3.2. Resumo dos Usuários
+Nome | Descrição
+--- | ---
+Gestor de projeto | Indivíduo que realiza a gestão de projetos utilizando metodologias ágeis e necessitam de uma ferramenta centralizadora de métricas para análise de desempenho da equipe.
+Membro de projeto ágil | Indivíduo que almeja acompanhar o seu desempenho quanto membro de uma equipe de projeto.
+
+
 #### 3.3. Ambiente do Usuário
 #### 3.4. Perfis dos Envolvidos
 ##### 3.4.1. Equipe de Gestão de Projeto
