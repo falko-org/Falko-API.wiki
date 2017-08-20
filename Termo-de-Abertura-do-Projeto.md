@@ -2,7 +2,9 @@
 
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
-| 18/08 | 1.0 | Adicionando a Introdução, Descrição, Propósito, Oportunidade, Escopo e Equipe | Álax Alves|
+| 18/08 | 0.1 | Adicionando a Introdução, Descrição, Propósito, Oportunidade, Escopo e Equipe | Álax Alves|
+| 18/08 | 0.2 | Adicionando o Prazo e Estratégia de Comunicação | Álax Alves|
+
 
 ------------------------------------
 
@@ -14,7 +16,7 @@
 6. [Equipe e Papéis](#6-equipe-e-pap%C3%A9is)
 7. [Prazo](#7-prazo)
 8. [Custo](#8-custo)
-9. [Estratégia de Comunicação]()
+9. [Estratégia de Comunicação](#9-estrat%C3%A9gia-de-comunica%C3%A7%C3%A3o)
 10. [Referências Bibliográficas](#10-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ------------------------------------
@@ -67,8 +69,16 @@ A equipe é formada por estudantes das disciplinas de Métodos de Desenvolviment
 | Matheus de Sousa Bernardo | Gerente de Projeto |
 
 ## 7. Prazo
+
+O projeto tem um prazo de realização de 129 dias, ou seja, do dia 07/08/2017 ao dia 13/12/2017, sendo que este período possui dois grandes marcos, ou _Releases_, onde cada uma aborda uma metodologia diferente de desenvolvimento e gerenciamento. Sendo a primeira _Release_ no dia 16/09/2017 e a segunda _Release_ no dia 13/08/2017. Sendo que a primeira trará uma abordagem tradicional do RUP - _Rational Unified Process_ e a segunda abordará uma metodologia de desenvolvimento Ágil, _Scrum_ e _XP_.
+
 ## 8. Custo
 ## 9. Estratégia de Comunicação
+
+Todas as decisões são tomadas a partir de um processo democrático dentro do time, onde cada membro pode exercer seu direito de votação. Para melhor rastreabilidade e alinhamento, foi decidida a instauração de reuniões presenciais às terças-feiras das 12h as 13:30h e às sextas-feiras das 14h às 18h. Sendo as primeiras necessárias apenas ao time de Gerência, sendo essa uma reunião voltada mais ao planejamento. Reuniões auxiliares não-presenciais via Hangouts são flexíveis e podem ser solicitadas a qualquer momento por qualquer membro, tendo este considerado necessária.
+
+Além das reuniões presenciais e não-presenciais, ferramentas de comunicação como Slack e WhatsApp, foram criadas para maior rapidez, sendo o WhatsApp um canal de comunicação mais informal. Tais ferramentas serão utilizadas visando suportar um maior grau de interação e rastreabilidade dos assuntos relevantes discutidos.
+
 ## 10. Referências Bibliográficas
 
-PROJECT MANAGEMENT INSTITUTE. A Guide to the Project Management Body of Knowledge (PMBOK), 4th edition. Pensilvania: PMI, 2008
+- PROJECT MANAGEMENT INSTITUTE. A Guide to the Project Management Body of Knowledge (PMBOK), 4th edition. Pensilvania: PMI, 2008
