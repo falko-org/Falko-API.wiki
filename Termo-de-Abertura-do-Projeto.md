@@ -14,7 +14,8 @@
 6. [Equipe e Papéis](#6-equipe-e-pap%C3%A9is)
 7. [Prazo](#7-prazo)
 8. [Custo](#8-custo)
-9. [Referências Bibliográficas](#9-refer%C3%AAncias-bibliogr%C3%A1ficas)
+9. [Estratégia de Comunicação]()
+10. [Referências Bibliográficas](#10-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ------------------------------------
 
@@ -67,4 +68,7 @@ A equipe é formada por estudantes das disciplinas de Métodos de Desenvolviment
 
 ## 7. Prazo
 ## 8. Custo
-## 9. Referências Bibliográficas
+## 9. Estratégia de Comunicação
+## 10. Referências Bibliográficas
+
+PROJECT MANAGEMENT INSTITUTE. A Guide to the Project Management Body of Knowledge (PMBOK), 4th edition. Pensilvania: PMI, 2008
