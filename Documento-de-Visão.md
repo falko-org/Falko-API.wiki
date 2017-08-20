@@ -12,6 +12,7 @@
 20/08/2017 | 0.8| Perfis dos Envolvidos | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 20/08/2017 | 0.9| Introdução | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
 20/08/2017 | 0.10| Resumo dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
+20/08/2017 | 0.11| Ambiente do Usuário | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
 
 ------------------------------------
 
@@ -88,6 +89,13 @@ Membro de projeto ágil | Indivíduo que almeja acompanhar o seu desempenho quan
 
 
 #### 3.3. Ambiente do Usuário
+
+
+O software poderá ser utilizado por meio de navegadores como:
+* Google Chrome;
+* Mozilla Firefox;
+
+
 #### 3.4. Perfis dos Envolvidos
 ##### 3.4.1. Equipe de Gestão de Projeto
 | | |
@@ -171,3 +179,5 @@ Para utilização do produto descrito neste documento, o usuário receberá dado
 
 
 
+
+***
