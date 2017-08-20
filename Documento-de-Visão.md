@@ -24,9 +24,23 @@
 
 ### 1. Introdução
 #### 1.1. Finalidade
+
+Objetiva-se por meio deste documento apresentar a plataforma <NOME DA APLICAÇÃO>  e determinar a sua utilidade e funcionalidades. Com esse propósito, será realizada uma exposição detalhada do projeto, de modo a abranger as inovações ofertadas pela aplicação, através de tópicos relativos à descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto e outros.
+Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas aplicabilidades, sendo este investidor ou usuário do sistema.
+
 #### 1.2. Escopo
+
+A necessidade de desenvolvimento de software com flexibilidade na implementação dos requisitos tornou comum a aplicação da metodologia ágil. Em termos de projetos que utilizam a plataforma  GitHub na sua elaboração, o controle da aplicação desta metodologia tornou-se descentralizada, devido à tarefa de análise de diferentes métricas. Pensando em satisfazer a necessidade dos gestores de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada, idealizou-se a/o <NOME DA APLICAÇÃO>. 
+A aplicação ofertada tem como objetivo apresentar as métricas estabelecidas, por meio dos dados coletados no GitHub, como informações relevantes e relatórios compactos. Assim, ela irá centralizar toda a informação necessária para a análise das equipes de desenvolvimento. Além do mais, o mecanismo possibilita que cada membro da equipe possa também visualizar o seu rendimento individual.
+
 #### 1.3. Referências Bibliográficas
+
+FILHO, Dairton Luiz Bassi. Experiências com desenvolvimento ágil. Dissertação (Dissertação em ciências) – USP. São Paulo. 2008.
+Template do documento. Disponível em : :https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm .  Acesso em : 18 de agosto de 2017.
+
 #### 1.4. Visão Geral
+
+A organização do documento dá-se de maneira a possibilitar ao leitor uma melhor visualização das informações expostas. Com essa finalidade, apresenta-se inicialmente a motivação por trás da implementação, que culminou no desenvolvimento dessa proposta. Em segunda instância, são expostos os envolvidos no projeto, explicitando a equipe responsável pela gestão e desenvolvimento do software e evidenciando o valor que o este irá agregar aos usuários. Logo, o arquivo retrata todas as funcionalidades do sistema e demais requisitos fundamentais para a documentação do mesmo.
 
 ### 2. Posicionamento
 #### 2.1. Oportunidade de Negócios
