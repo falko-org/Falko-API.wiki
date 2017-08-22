@@ -135,15 +135,15 @@ Após uma pesquisa de mercado, a equipe apurou que o custo médio dos dispositiv
 
 Portanto, o custo total do projeto com estações de trabalho é de **R$ 39.600,00**.
 
-### Licenças
+### 8.3. Licenças
 
 Todas os software utilizados pela equipe ao longo do projeto serão livres, ou proprietários utilizando licenças para estudante, o que resulta em custo zero com licenças de software no projeto.  
 
-### Serviços
+### 8.4. Serviços
 
 Até o momento não foi identificada a necessidade da contratação de qualquer serviço para o desenvolvimento do projeto.
 
-### Orçamento Final
+### 8.5. Orçamento Final
 
 Com base nos custos descritos anteriormente, o orçamento final para o projeto está descrito na tabela a seguir: 
 
