@@ -73,6 +73,89 @@ A equipe é formada por estudantes das disciplinas de Métodos de Desenvolviment
 O projeto tem um prazo de realização de 129 dias, ou seja, do dia 07/08/2017 ao dia 13/12/2017, sendo que este período possui dois grandes marcos, ou _Releases_, onde cada uma aborda uma metodologia diferente de desenvolvimento e gerenciamento. Sendo a primeira _Release_ no dia 16/09/2017 e a segunda _Release_ no dia 13/08/2017. Sendo que a primeira parte do projeto será feita em uma abordagem tradicional do RUP - _Rational Unified Process_ e a segunda parte em uma metodologia de desenvolvimento Ágil, _Scrum_ e _XP_.
 
 ## 8. Custo
+
+Para a realização do projeto, recursos materiais e operacionais, os quais a equipe julga necessários para seu desenvolvimento, devem ser adquiridos. Para satisfazer esta demanda, foi elaborado o orçamento para o projeto, que engloba custos com recursos humanos, estações de trabalho, licenças de software e contratação de serviços. Todos os cálculos levam em consideração o tempo disponível para a realização do projeto, que é de dezoito semanas e meia, no período de 07 de agosto à 13 de dezembro de 2017.
+
+### 8.1. Recursos Humanos
+
+A equipe do projeto é composta por:
+
+* 5 membros da disciplina de Gestão de Portfólio e Projeto de Software (GPP);
+* 7 membros da disciplina de Metodologias de Desenvolvimento de Software (MDS);
+* 1 coach da disciplina de GPP;
+* 1 coach da disciplina de MDS. 
+
+Os membros das disciplinas de GPP/MDS possuem uma carga de trabalho de 10h semanais, e os coaches, carga horária de 2h semanais. 
+
+O custo por hora trabalhada de cada um dos membros da equipe é calculado da seguinte forma:
+
+<img src="http://www.sciweavers.org/tex2img.php?eq=%20C_%7Bh%7D%20%3D%20%20%5Cfrac%7B%20C_%7Ba%7D%20%7D%7B%20H_%7Ba%7D%20%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" C_{h} =  \frac{ C_{a} }{ H_{a} } " width="69" height="46" />,
+
+
+onde  <img src="http://www.sciweavers.org/tex2img.php?eq=%20C_%7Bh%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" border="0" alt=" C_{h}" width="25" height="18" /> o custo por hora de cada membro da equipe,  <img src="http://www.sciweavers.org/tex2img.php?eq=C_%7Ba%7D%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="C_{a}" width="25" height="18" /> o custo anual médio de um aluno da FGA, e  <img src="http://www.sciweavers.org/tex2img.php?eq=H_%7Ba%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="H_{a}" width="25" height="18" /> o número médio de horas anuais de um aluno cursando Engenharia de Software na UnB, que é calculado da seguinte maneira:
+
+<img src="http://www.sciweavers.org/tex2img.php?eq=H_%7Ba%7D%20%3D%20%20%28%20%5Cfrac%7B%20C_%7Br%7D%20%7D%7Bt%7D%20%29%20%5Ctimes%20%20H_%7Bc%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="H_{a} =  ( \frac{ C_{r} }{t} ) \times  H_{c} " width="124" height="43" />,
+
+onde <img src="http://www.sciweavers.org/tex2img.php?eq=C_%7Br%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="C_{r}" width="22" height="18" /> a quantidade total de créditos do curso de Engenharia de Software, **_t_** é o tempo necessário para conclusão do curso seguindo o fluxo, e <img src="http://www.sciweavers.org/tex2img.php?eq=H_%7Bc%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="H_{c} " width="24" height="18" /> o número de horas equivalentes a um crédito.
+De acordo com o Relatório de Gestão da UnB Exercício 2016 (FUB, 2017), o custo anual médio de um aluno da FGA ( <img src="http://www.sciweavers.org/tex2img.php?eq=C_%7Ba%7D%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="C_{a}" width="25" height="18" /> ) é de R$26.040,00. Já a quantidade total de créditos do curso de Engenharia de Software é 232, de acordo com o currículo* do curso, onde cada crédito equivale a 15 horas aula. Por fim, de acordo com o fluxo**, a graduação em Engenharia de software se dá em 10 períodos, ou 5 anos.
+
+Com base nestas informações, temos:
+
+<img src="http://www.sciweavers.org/tex2img.php?eq=H_%7Ba%7D%20%3D%20%20%5Cbig%28%20%5Cfrac%7B232%7D%7B5%7D%20%5Cbig%29%20%20%5Ctimes%20%2015&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="H_{a} =  \big( \frac{232}{5} \big)  \times  15" width="142" height="43" /> (1)
+
+<img src="http://www.sciweavers.org/tex2img.php?eq=%20C_%7Bh%7D%20%3D%20%20%5Cfrac%7B26040%7D%7B696%7D%20%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" C_{h} =  \frac{26040}{696}  " width="101" height="43" /> (2)
+
+<img src="http://www.sciweavers.org/tex2img.php?eq=%20C_%7Bh%7D%20%3D%20%2037%2C41&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt=" C_{h} =  37,41" width="97" height="18" /> (3),
+
+ou seja, o custo por hora de cada membro da equipe é de R$ 37,41. Com isso, podemos calcular o custo total com recursos humanos do projeto:
+
+|      | **Quantidade** | **Carga Horária** | **Custo Total** |
+| :--: | :------------: | :---------------: | :-------------: |
+| Equipe de GPP | 5 | 10h/semana | R$ 34.604,25 |
+| Equipe de MDS | 7 | 10h/semana | R$ 48.445,95 |
+| Coaches | 2 | 2h/semana | R$ 2.768,34 |
+
+Portanto, o custo total do projeto com recursos humanos é de **R$ 85.818,54**.
+
+_* Disponível em: https://matriculaweb.unb.br/graduacao/curso_dados.aspx?cod=1635_
+
+_** Disponível em:  https://matriculaweb.unb.br/graduacao/fluxo.aspx?cod=6360_
+
+### 8.2. Estações de Trabalho
+
+Para a realização do projeto, cada membro de GPP/MDS necessita de um smartphone para possibilitar a comunicação entre os membros, que atenda os seguintes requisitos mínimos: sistema operacional Android, suporte para conexão 4G, memória interna de 16GB, memória RAM de 2GB. Além disso, cada um destes membros vai utilizar um notebook para o desenvolvimento de documentação, do código, entre outras necessidades, que atenda os seguintes requisitos mínimos: processador Intel i5, memória RAM de 8GB, 500GB de HD.
+
+Após uma pesquisa de mercado, a equipe apurou que o custo médio dos dispositivos que cumprem estas especificações é:
+
+| **Equipamento** | **Valor** | **Custo Total** |
+| :-------------: | :-------: | :-------------: |
+| _Smartphones_ | R$ 700,00 | R$ 8.400,00 |
+| _Notebooks_ | R$ 2.600,00 | R$ 31.200,00 |
+
+Portanto, o custo total do projeto com estações de trabalho é de **R$ 39.600,00**.
+
+### Licenças
+
+Todas os software utilizados pela equipe ao longo do projeto serão livres, ou proprietários utilizando licenças para estudante, o que resulta em custo zero com licenças de software no projeto.  
+
+### Serviços
+
+Até o momento não foi identificada a necessidade da contratação de qualquer serviço para o desenvolvimento do projeto.
+
+### Orçamento Final
+
+Com base nos custos descritos anteriormente, o orçamento final para o projeto está descrito na tabela a seguir: 
+
+| **Área** | **Custo** |
+| :------: | :-------: |
+| Recursos Humanos | R$ 85.818,54 |
+| Estações de Trabalho | R$ 39.600,00 |
+| Licenças | - |
+| Serviços | - |
+| **Total** | **R$ 125.418,54** |
+| Margem Financeira para Riscos | 10% ~ 15% |
+| **Orçamento Final** | **R$ 140.000,00** |
+
 ## 9. Estratégia de Comunicação
 
 Todas as decisões são tomadas a partir de um processo democrático dentro do time, onde cada membro pode exercer seu direito de votação. Para melhor rastreabilidade e alinhamento, foi decidida a instauração de reuniões presenciais às terças-feiras das 12h as 13:30h e às sextas-feiras das 14h às 18h. Sendo as primeiras necessárias apenas ao time de Gerência, sendo essa uma reunião voltada mais ao planejamento. Reuniões auxiliares não-presenciais via Hangouts são flexíveis e podem ser solicitadas a qualquer momento por qualquer membro, tendo este considerado necessária.
