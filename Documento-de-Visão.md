@@ -11,9 +11,10 @@
 19/08/2017 | 0.7| Perfis dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 20/08/2017 | 0.8| Perfis dos Envolvidos | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 20/08/2017 | 0.9| Introdução | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
-20/08/2017 | 0.10| Resumo dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
-20/08/2017 | 0.11| Ambiente do Usuário | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
-
+20/08/2017 | 1.0| Resumo dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
+20/08/2017 | 1.1| Ambiente do Usuário | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
+21/08/2017 | 1.2| Edição Posicionamento | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
+21/08/2017 | 1.3| Edição Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -49,38 +50,38 @@ A organização do documento dá-se de maneira a possibilitar ao leitor uma melh
 ### 2. Posicionamento
 #### 2.1. Oportunidade de Negócios
 
-O modelo de desenvolvimento de software denominado Ágil se utiliza de variados tipos de métricas para controlar a produtividade de uma equipe, porém a sua execução demanda um tempo que pode ser diminuído.
+O modelo de desenvolvimento de software denominado Ágil correlaciona a necessidade de respostas rápidas às possíveis mudanças de um projeto, à indispensabilidade de maior rapidez na análise da produtividade da equipe. Visto que isso se dá por meio da avaliação de métricas, o software [INSIRA O NOME] tende a reduzir o tempo gasto com esse processo. 
 
-Visto essa característica do Ágil, o software [INSIRA O NOME], com a geração rápida de dados métricos centralizados, vem como uma ferramenta de auxílio para gestores de projetos que buscam melhorar o rendimento de suas equipes.
+Isso porque irá gerar dados métricos centralizados rapidamente, de maneira a torná-los visualmente mais acessíveis e fáceis de serem observados, tornando-se uma ferramenta gratuita de auxílio para gestores de projetos que buscam melhorar o rendimento de suas equipes.
 
 #### 2.2. Descrição do problema
 
 |  |  |  
 --------- | ------ | 
-| O problema seria | como os dados muitas vezes estão descentralizados, há uma grande perda de tempo para uma rápida reação |
-| que afeta | o gerente, os desenvolvedores e os stakeholders |
-| cujo o impacto é | perda de produtividade com a constante adequação do planejamento original em relação as sprints |
-| e uma boa solução seria | um software capaz de centralizar esses dados | 
+| O problema seria | a dificuldade dos gestores de plataformas ágeis em qualificar e acompanhar o projeto em desenvolvimento. |
+| que afeta | os gerentes dos projetos , os membros das equipes de desenvolvedores e os clientes.|
+| cujo o impacto é |  a perda de produtividade com a constante adequação do planejamento original em relação às sprints.|
+| e uma boa solução seria | um software de código aberto e gratuito capaz de fornecer métricas e indicadores sobre o projeto  com relação à complexidade, qualidade e  desempenho da equipe.|
 
 #### 2.3. Sentença de Posição do Produto
 
 |  |  |  
 --------- | ------ |
-| Para | gestores de projetos que utilizam a metodologia Ágil |
-| Que | desejam tornar o gerenciamento do projeto mais eficiente |
-| O [INSIRA O NOME] | é uma aplicação Web |
-| Que | torna melhor as tomadas de decisões do gestor em relação às constantes mudanças decorrentes das sprints |
-| Diferente de | sites de repositórios (GitHub, GitLab) que oferecem poucas métricas descentralizadas |
-| Nosso Produto  | irá fornecer métricas necessárias de uma forma centralizada, tornando todo o processo de reação às mudanças mais efetivo |
+| Para | gestores de projetos que utilizam a metodologia Ágil.|
+| Que | desejam tornar o gerenciamento do projeto mais eficiente.|
+| O [INSIRA O NOME] | é uma aplicação Web de código aberto e gratuita.|
+| Que | torna melhor as tomadas de decisões do gestor em relação às constantes mudanças decorrentes das sprints.|
+| Diferente de | sites de repositórios (GitHub, GitLab) que oferecem poucas métricas e de maneira descentralizada.|
+| Nosso Produto  | irá fornecer as métricas necessárias gratuitamente, de forma centralizada e de fácil entendimento, tornando todo o processo de reação às mudanças mais efetivo.|
 
 ### 3. Descrição dos Envolvidos e dos Usuários
 #### 3.1. Resumo dos Envolvidos
 Nome | Descrição | Responsabilidade
 --------- | ------ | -------
-  Equipe de Desenvolvimento  | Estudantes da Universidade de Brasília, discentes da disciplina de Métodos de Desenvolvimento de Software. | Desenvolver, testar e implantar o Software descrito neste documento.  
-   Equipe de Gestão do Projeto | Estudantes da Universidade de Brasília, discentes da disciplina de Gestão de Portifólio e Projeto de Software. | Gerenciar a equipe visando prever e mitigar possíveis riscos relativos à aplicação a ser desenvolvida.
-  Cliente  | Responsável pela demanda do projeto. | Descrever os problemas e validar o projeto. 
-
+   Equipe de Desenvolvimento  | Estudantes da Universidade de Brasília, discentes da disciplina de Métodos de Desenvolvimento de Software. | Desenvolver, testar e implantar o Software descrito neste documento.  
+  Equipe de Gestão do Projeto | Estudantes da Universidade de Brasília, discentes da disciplina de Gestão de Portfólio e Projeto de Software. | Gerenciar a equipe visando prever e mitigar possíveis riscos relativos à aplicação a ser desenvolvida, no que diz respeito à qualidade, tempo e custos previstos, assim como as relações entre os membros da equipe.
+ Cliente  | Responsável pela demanda do projeto. | Descrever os problemas e validar o projeto. 
+ 
 #### 3.2. Resumo dos Usuários
 Nome | Descrição
 --- | ---
@@ -155,8 +156,8 @@ O sistema terá a função de auxiliar gestores de projetos, que utilizam metodo
 | **Benefício para o Cliente** | **Recursos de suporte** |
 | --- | --- |
 | Acompanhamento da produtividade da equipe | Métricas com informações significativas sobre o andamento do projeto.|
-|Acompanhamento individual dos membros |Métricas sobre cada membro da equipe como forma de traçar o perfil particular.|
-| Facilidade para implementar sistema de bonificações| Ranking dos membros da equipe em cada uma das métricas individuais.|
+|Acompanhamento individual dos membros | Métricas sobre cada membro da equipe como forma de traçar o perfil particular.|
+| Facilidade para implementar sistema de bonificações | Ranking dos membros da equipe em cada uma das métricas individuais.|
 
 ### 5. Recursos do Produto
 
