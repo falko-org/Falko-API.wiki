@@ -2,9 +2,11 @@
 
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
-| 18/08 | 0.1 | Adicionando a Introdução, Descrição, Propósito, Oportunidade, Escopo e Equipe | Álax Alves|
-| 18/08 | 0.2 | Adicionando o Prazo e Estratégia de Comunicação | Álax Alves|
-| 21/08 | 0.3 | Corrigindo e revisando documento | Matheus Bernardo|
+| 18/08 | 0.1 | Adicionando a Introdução, Descrição, Propósito, Oportunidade, Escopo e Equipe | Álax Alves |
+| 18/08 | 0.2 | Adicionando o Prazo e Estratégia de Comunicação | Álax Alves |
+| 21/08 | 0.3 | Corrigindo e revisando documento | Matheus Bernardo |
+| 22/08 | 0.4 | Adicionando orçamento do Projeto | Lucas Martins |
+| 22/08 | 0.4 | Corrigindo equações | Lucas Martins |
 
 ------------------------------------
 
@@ -102,9 +104,9 @@ Com base nestas informações, temos:
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/eq_3.png) (1)
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/eq_4.png) (1)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/eq_4.png) (2)
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/eq_5.png) (1)
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/eq_5.png) (3)
 
 ou seja, o custo por hora de cada membro da equipe é de R$ 37,41. Com isso, podemos calcular o custo total com recursos humanos do projeto:
 
