@@ -16,6 +16,7 @@
 21/08/2017 | 1.2| Edição Posicionamento | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
 21/08/2017 | 1.3| Edição Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
 21/08/2017 | 1.4| Intervalos de Qualidade | Adrianne Alves, Mateus de Oliveira|
+22/08/2017 | 1.5| Alternativas e concorrência | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 
 ------------------------------------
 
@@ -147,7 +148,16 @@ O software poderá ser utilizado por meio de navegadores como:
 
 #### 3.6. Principais necessidades dos usuários ou envolvidos
 #### 3.7. Alternativas e concorrência
-#### 3.7.1.
+##### 3.7.1. Jira
+O Jira é um software utilizado para avaliação e planejamento de projetos que utilizam metodologia ágil. Essa aplicação proporciona planejamento de sprints, distribuição de tarefas, discussão do trabalho, visualização em tempo real do desempenho, entre outros. Além disso é um software vastamente utilizado por grandes empresas no cenário mundial. Entretanto, para se adquirir esta aplicação, é pago um valor mensal, proporcional ao tamanho da equipe a utilizá-lo. 
+
+##### 3.7.2 Active Collab
+É um software baseado no Jira, com o design quase que idêntico e funcionalidades também. É uma versão mais simplificada, trazendo como principal crítica ao Jira a questão da parte burocrática para utilização prática em projetos(muitas funcionalidades, o que deixa o usuário do produto “perdido”). Também é uma ferramenta paga.
+
+##### 3.7.3 ZenHub
+É uma ferramenta que visa melhorar o planejamento e desempenho de equipes que utilizam metodologias ágeis. Uma de suas vantagens é que é um software gratuito e se integra diretamente ao GitHub, de maneira simples. Entretanto, o software não possui uma disposição limpa de resultados para que o gerente do projeto possa avaliar o andamento. 
+
+
 
 ### 4. Visão Geral do Produto
 #### 4.1. Perspectiva do produto
