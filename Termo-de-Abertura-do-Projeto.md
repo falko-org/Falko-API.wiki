@@ -6,7 +6,7 @@
 | 18/08 | 0.2 | Adicionando o Prazo e Estratégia de Comunicação | Álax Alves |
 | 21/08 | 0.3 | Corrigindo e revisando documento | Matheus Bernardo |
 | 22/08 | 0.4 | Adicionando orçamento do Projeto | Lucas Martins |
-| 22/08 | 0.4 | Corrigindo equações | Lucas Martins |
+| 22/08 | 0.5 | Corrigindo equações | Lucas Martins |
 
 ------------------------------------
 
