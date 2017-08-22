@@ -7,6 +7,7 @@
 | 21/08 | 0.3 | Corrigindo e revisando documento | Matheus Bernardo |
 | 22/08 | 0.4 | Adicionando orçamento do Projeto | Lucas Martins |
 | 22/08 | 0.5 | Corrigindo equações | Lucas Martins |
+| 22/08 | 0.6 | Corrigindo e revisando documento | Álax Alves |
 
 ------------------------------------
 
@@ -39,11 +40,12 @@ Em suma, o projeto tem como objetivo amenizar a sobrecarga imposta no cargo de g
 
 ## 4. Oportunidade de Negócio
 
-Dentro da grande área de Software, observa-se que muitas vezes a parte gerencial ou é esquecida ou simplesmente negligenciada, muitas vezes por ser um processo bastante engessado e trabalhoso. Nesse contexto, a <nome_da_aplicação> vem para solucionar alguns dos desafios e problemas da gerência de projetos ágeis, ou muitas vezes apenas facilitar o monitoramento, rastreamento, tomada de decisão e etc.
+Dentro da grande área de Software, observa-se que muitas vezes a parte gerencial ou é esquecida ou simplesmente negligenciada, muitas vezes por ser um processo bastante engessado e trabalhoso. Nesse contexto, o <nome_da_aplicação> vem para solucionar alguns dos desafios e problemas da gerência de projetos ágeis, ou muitas vezes apenas facilitar o monitoramento, rastreamento, tomada de decisão e etc.
 
 ## 5. Escopo do Projeto
 
 O objetivo inicial do <nome_do_projeto> consiste em automatizar e consequentemente facilitar as tarefas envolvidas no processo de gestão de projetos de software através de um sistema interativo que permita ao gerente, de maneira sistemática, planejar, monitorar e avaliar a sua gestão de projetos.
+
 A plataforma irá contar com um apanhado de funcionalidades que permitirão a visualização de métricas, análise dinâmica de código, indicadores, gerenciamento de custos, entre outros. Todos esses dados apanhados e unificados na mesma plataforma possibilitarão uma maior rastreabilidade, o que consequentemente facilitaria bastante a execução do trabalho gerencial.
 
 ## 6. Equipe e Papéis
@@ -78,7 +80,7 @@ O projeto tem um prazo de realização de 129 dias, ou seja, do dia 07/08/2017 a
 
 ## 8. Custo
 
-Para a realização do projeto, recursos materiais e operacionais, os quais a equipe julga necessários para seu desenvolvimento, devem ser adquiridos. Para satisfazer esta demanda, foi elaborado o orçamento para o projeto, que engloba custos com recursos humanos, estações de trabalho, licenças de software e contratação de serviços. Todos os cálculos levam em consideração o tempo disponível para a realização do projeto, que é de dezoito semanas e meia, no período de 07 de agosto à 13 de dezembro de 2017.
+Para a realização do projeto, recursos materiais e operacionais - que a equipe julga necessário para o desenvolvimento - devem ser adquiridos. Para satisfazer esta demanda, foi elaborado o orçamento para o projeto, que engloba custos com recursos humanos, estações de trabalho, licenças de software, contratação de serviços, dentre outras necessidades. Todos os cálculos levam em consideração o tempo disponível para a realização do projeto, que é de 18,5 semanas, no período de 07 de agosto à 13 de dezembro de 2017.
 
 ### 8.1. Recursos Humanos
 
@@ -126,7 +128,7 @@ _** Disponível em:  https://matriculaweb.unb.br/graduacao/fluxo.aspx?cod=6360_
 
 ### 8.2. Estações de Trabalho
 
-Para a realização do projeto, cada membro de GPP/MDS necessita de um smartphone para possibilitar a comunicação entre os membros, que atenda os seguintes requisitos mínimos: sistema operacional Android, suporte para conexão 4G, memória interna de 16GB, memória RAM de 2GB. Além disso, cada um destes membros vai utilizar um notebook para o desenvolvimento de documentação, do código, entre outras necessidades, que atenda os seguintes requisitos mínimos: processador Intel i5, memória RAM de 8GB, 500GB de HD.
+Para a realização do projeto, cada membro de GPP/MDS necessita de um _smartphone_ para possibilitar a comunicação entre os membros, que atenda os seguintes requisitos mínimos: sistema operacional _Android_, suporte para conexão 4G, memória interna de 16GB, memória RAM de 2GB. Além disso, cada um destes membros vai utilizar um _notebook_ para o desenvolvimento de documentação, código, dentre outras necessidades, que atenda os seguintes requisitos mínimos: processador Intel i5, memória RAM de 8GB, 500GB de HD.
 
 Após uma pesquisa de mercado, a equipe apurou que o custo médio dos dispositivos que cumprem estas especificações é:
 
@@ -161,7 +163,7 @@ Com base nos custos descritos anteriormente, o orçamento final para o projeto e
 
 ## 9. Estratégia de Comunicação
 
-Todas as decisões são tomadas a partir de um processo democrático dentro do time, onde cada membro pode exercer seu direito de votação. Para melhor rastreabilidade e alinhamento, foi decidida a instauração de reuniões presenciais às terças-feiras das 12h as 13:30h e às sextas-feiras das 14h às 18h. Sendo as primeiras necessárias apenas ao time de Gerência, sendo essa uma reunião voltada mais ao planejamento. Reuniões auxiliares não-presenciais via Hangouts são flexíveis e podem ser solicitadas a qualquer momento por qualquer membro, tendo este considerado necessária.
+Todas as decisões são tomadas a partir de um processo democrático dentro do time, onde cada membro pode exercer seu direito de votação. Para melhor rastreabilidade e alinhamento, foi decidida a instauração de reuniões presenciais às terças-feiras das 12h as 13:30h e às sextas-feiras das 14h às 18h. Sendo as primeiras necessárias apenas ao time de Gerência, sendo essa uma reunião voltada mais ao planejamento e as outras reuniões são necessárias a todo time, sendo mais voltadas para o desenvolvimento e produção de documentos, entre outros tópicos. Reuniões auxiliares não-presenciais via Hangouts são flexíveis e podem ser solicitadas a qualquer momento por qualquer membro, tendo este considerado necessária.
 
 Além das reuniões presenciais e não-presenciais, ferramentas de comunicação como Slack e WhatsApp, foram criadas para maior rapidez, sendo o WhatsApp um canal de comunicação mais informal. Tais ferramentas serão utilizadas visando suportar um maior grau de interação e rastreabilidade dos assuntos relevantes discutidos.
 
