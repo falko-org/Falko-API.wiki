@@ -4,7 +4,7 @@
 | ---- | :----: | --------- | :---: |
 | 18/08 | 0.1 | Adicionando a Introdução, Descrição, Propósito, Oportunidade, Escopo e Equipe | Álax Alves|
 | 18/08 | 0.2 | Adicionando o Prazo e Estratégia de Comunicação | Álax Alves|
-
+| 21/08 | 0.3 | Corrigindo e revisando documento | Matheus Bernardo|
 
 ------------------------------------
 
@@ -23,7 +23,7 @@
 
 ## 1. Introdução
 
-Sabemos que no contexto atual da Engenharia de Software, o gerenciamento de projetos pode se tornar uma tarefa bastante difícil, principalmente em equipes inexperientes e/ou não maduras. Isso acontece, na maioria das vezes, devido ao ferramental, ora escasso ora engessado, entre outros fatores podem se tornar um grande desafio para os que desejam manter a rastreabilidade dentro do seu projeto. Assim sendo, o sistema proposto no presente projeto tem a nobre intenção de "facilitar a vida" do gerente de projetos, de maneira a desenvolver uma ferramenta livre - algo ainda inexistente no projeto - e também que seja capaz de integrar o ferramental identificado como necessário para o alinhamento, identificação e análise de riscos, interpretação de métricas de cóigo, dentre outras que possibilitem a automatização de certas tarefas para o gerente.
+Sabemos que no contexto atual da Engenharia de Software, o gerenciamento de projetos pode se tornar uma tarefa bastante difícil, principalmente em equipes inexperientes e/ou não maduras. Isso acontece, na maioria das vezes, devido ao ferramental, ora escasso ora engessado, entre outros fatores podem se tornar um grande desafio para os que desejam manter a rastreabilidade dentro do seu projeto. Assim sendo, o sistema proposto no presente projeto tem a intenção de auxiliar gerentes de projetos, de maneira a desenvolver uma ferramenta livre - algo ainda inexistente no contexto de gerência de projetos - e também que seja capaz de integrar o ferramental identificado como necessário para o alinhamento, identificação e análise de riscos, interpretação de métricas de código, dentre outras que possibilitem a automatização de certas tarefas para o gerente.
 
 ## 2. Descrição do Projeto
 
@@ -70,7 +70,7 @@ A equipe é formada por estudantes das disciplinas de Métodos de Desenvolviment
 
 ## 7. Prazo
 
-O projeto tem um prazo de realização de 129 dias, ou seja, do dia 07/08/2017 ao dia 13/12/2017, sendo que este período possui dois grandes marcos, ou _Releases_, onde cada uma aborda uma metodologia diferente de desenvolvimento e gerenciamento. Sendo a primeira _Release_ no dia 16/09/2017 e a segunda _Release_ no dia 13/08/2017. Sendo que a primeira trará uma abordagem tradicional do RUP - _Rational Unified Process_ e a segunda abordará uma metodologia de desenvolvimento Ágil, _Scrum_ e _XP_.
+O projeto tem um prazo de realização de 129 dias, ou seja, do dia 07/08/2017 ao dia 13/12/2017, sendo que este período possui dois grandes marcos, ou _Releases_, onde cada uma aborda uma metodologia diferente de desenvolvimento e gerenciamento. Sendo a primeira _Release_ no dia 16/09/2017 e a segunda _Release_ no dia 13/08/2017. Sendo que a primeira parte do projeto será feita em uma abordagem tradicional do RUP - _Rational Unified Process_ e a segunda parte em uma metodologia de desenvolvimento Ágil, _Scrum_ e _XP_.
 
 ## 8. Custo
 ## 9. Estratégia de Comunicação
