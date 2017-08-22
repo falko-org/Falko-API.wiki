@@ -89,18 +89,22 @@ Os membros das disciplinas de GPP/MDS possuem uma carga de trabalho de 10h seman
 
 O custo por hora trabalhada de cada um dos membros da equipe é calculado da seguinte forma:
 
-<img src="http://www.sciweavers.org/tex2img.php?eq=C_%7Bh%7D%20%3D%20%20%5Cfrac%7B%20C_%7Ba%7D%20%7D%7B%20H_%7Ba%7D%20%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="C_{h} =  \frac{ C_{a} }{ H_{a} }" width="69" height="46" />,
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/eq_1.png),
 
-onde  <img src="http://www.sciweavers.org/tex2img.php?eq=%20C_%7Bh%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" border="0" alt=" C_{h}" width="25" height="18" /> o custo por hora de cada membro da equipe,  <img src="http://www.sciweavers.org/tex2img.php?eq=C_%7Ba%7D%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="C_{a}" width="25" height="18" /> o custo anual médio de um aluno da FGA, e  <img src="http://www.sciweavers.org/tex2img.php?eq=H_%7Ba%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="H_{a}" width="25" height="18" /> o número médio de horas anuais de um aluno cursando Engenharia de Software na UnB, que é calculado da seguinte maneira:
+onde ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/Ch.png) o custo por hora de cada membro da equipe, ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/Ca.png) o custo anual médio de um aluno da FGA, e ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/Ha.png) o número médio de horas anuais de um aluno cursando Engenharia de Software na UnB, que é calculado da seguinte maneira:
 
-<img src="http://www.sciweavers.org/tex2img.php?eq=H_%7Ba%7D%20%3D%20%20%28%20%5Cfrac%7B%20C_%7Br%7D%20%7D%7Bt%7D%20%29%20%5Ctimes%20%20H_%7Bc%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="H_{a} =  ( \frac{ C_{r} }{t} ) \times  H_{c}" width="124" height="43" />,
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/eq_2.png),
 
-onde <img src="http://www.sciweavers.org/tex2img.php?eq=C_%7Br%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="C_{r}" width="22" height="18" /> a quantidade total de créditos do curso de Engenharia de Software, **_t_** é o tempo necessário para conclusão do curso seguindo o fluxo, e <img src="http://www.sciweavers.org/tex2img.php?eq=H_%7Bc%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="H_{c} " width="24" height="18" /> o número de horas equivalentes a um crédito.
-De acordo com o Relatório de Gestão da UnB Exercício 2016 (FUB, 2017), o custo anual médio de um aluno da FGA ( <img src="http://www.sciweavers.org/tex2img.php?eq=C_%7Ba%7D%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0" align="center" border="0" alt="C_{a}" width="25" height="18" /> ) é de R$26.040,00. Já a quantidade total de créditos do curso de Engenharia de Software é 232, de acordo com o currículo* do curso, onde cada crédito equivale a 15 horas aula. Por fim, de acordo com o fluxo**, a graduação em Engenharia de software se dá em 10 períodos, ou 5 anos.
+onde ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/Cr.png) a quantidade total de créditos do curso de Engenharia de Software, **_t_** é o tempo necessário para conclusão do curso seguindo o fluxo, e ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/Hc.png) o número de horas equivalentes a um crédito.
+De acordo com o Relatório de Gestão da UnB Exercício 2016 (FUB, 2017), o custo anual médio de um aluno da FGA ( ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/Ca.png) ) é de R$26.040,00. Já a quantidade total de créditos do curso de Engenharia de Software é 232, de acordo com o currículo* do curso, onde cada crédito equivale a 15 horas aula. Por fim, de acordo com o fluxo**, a graduação em Engenharia de software se dá em 10 períodos, ou 5 anos.
 
 Com base nestas informações, temos:
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/eq_3.png) (1)
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/eq_4.png) (1)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Grupo8/images/eq_5.png) (1)
 
 ou seja, o custo por hora de cada membro da equipe é de R$ 37,41. Com isso, podemos calcular o custo total com recursos humanos do projeto:
 
