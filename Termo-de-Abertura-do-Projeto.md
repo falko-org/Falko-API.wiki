@@ -25,7 +25,9 @@
 
 ## 1. Introdução
 
-Sabemos que no contexto atual da Engenharia de Software, o gerenciamento de projetos pode se tornar uma tarefa bastante difícil, principalmente em equipes inexperientes e/ou não maduras. Isso acontece, na maioria das vezes, devido ao ferramental, ora escasso ora engessado, entre outros fatores podem se tornar um grande desafio para os que desejam manter a rastreabilidade dentro do seu projeto. Assim sendo, o sistema proposto no presente projeto tem a intenção de auxiliar gerentes de projetos, de maneira a desenvolver uma ferramenta livre - algo ainda inexistente no contexto de gerência de projetos - e também que seja capaz de integrar o ferramental identificado como necessário para o alinhamento, identificação e análise de riscos, interpretação de métricas de código, dentre outras que possibilitem a automatização de certas tarefas para o gerente.
+Sabemos que no contexto atual da Engenharia de Software, o gerenciamento de projetos pode se tornar uma tarefa bastante difícil, principalmente em equipes inexperientes e/ou não maduras. Isso acontece, na maioria das vezes, devido ao ferramental, ora escasso ora engessado, entre outros fatores podem se tornar um grande desafio para os que desejam manter a rastreabilidade dentro do seu projeto.
+ 
+Assim sendo, o sistema proposto no presente projeto tem a intenção de auxiliar gerentes de projetos, de maneira a desenvolver uma ferramenta livre - algo ainda inexistente no contexto de gerência de projetos - e também que seja capaz de integrar o ferramental identificado como necessário para o alinhamento, identificação e análise de riscos, interpretação de métricas de código, dentre outras que possibilitem a automatização de certas tarefas para o gerente.
 
 ## 2. Descrição do Projeto
 
