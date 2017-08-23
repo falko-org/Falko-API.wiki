@@ -11,7 +11,7 @@
 | 23/08 | 0.7 | Revisões Gerais | Matheus Richard |
 
 ------------------------------------
-
+## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
 2. [Descrição do Projeto](#2-descri%C3%A7%C3%A3o-do-projeto)
 3. [Propósito do Projeto](#3-propósito-do-projeto)
