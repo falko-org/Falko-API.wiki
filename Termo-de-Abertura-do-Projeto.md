@@ -8,6 +8,7 @@
 | 22/08 | 0.4 | Adicionando orçamento do Projeto | Lucas Martins |
 | 22/08 | 0.5 | Corrigindo equações | Lucas Martins |
 | 22/08 | 0.6 | Corrigindo e revisando documento | Álax Alves |
+| 23/08 | 0.7 | Revisões Gerais | Matheus Richard |
 
 ------------------------------------
 
@@ -163,9 +164,9 @@ Com base nos custos descritos anteriormente, o orçamento final para o projeto e
 
 ## 9. Estratégia de Comunicação
 
-Todas as decisões são tomadas a partir de um processo democrático dentro do time, onde cada membro pode exercer seu direito de votação. Para melhor rastreabilidade e alinhamento, foi decidida a instauração de reuniões presenciais às terças-feiras das 12h as 13:30h e às sextas-feiras das 14h às 18h. Sendo as primeiras necessárias apenas ao time de Gerência, sendo essa uma reunião voltada mais ao planejamento e as outras reuniões são necessárias a todo time, sendo mais voltadas para o desenvolvimento e produção de documentos, entre outros tópicos. Reuniões auxiliares não-presenciais via Hangouts são flexíveis e podem ser solicitadas a qualquer momento por qualquer membro, tendo este considerado necessária.
+Todas as decisões são tomadas a partir de um processo democrático dentro do time, onde cada membro pode exercer seu direito de votação. Para melhor rastreabilidade e alinhamento, foi decidida a instauração de reuniões presenciais às terças-feiras das 12h as 13:30h e às sextas-feiras das 14h às 18h. A primeira reunião é somente necessária ao time de Gerência, sendo esta uma reunião voltada ao planejamento das atividades semanais. A segunda reunião da semana é voltada a todo o time, com o foco no desenvolvimento e produção de documentos, entre outros tópicos. Reuniões auxiliares não-presenciais via Hangouts são flexíveis e podem ser solicitadas a qualquer momento por qualquer membro, tendo este considerado necessária.
 
-Além das reuniões presenciais e não-presenciais, ferramentas de comunicação como Slack e WhatsApp, foram criadas para maior rapidez, sendo o WhatsApp um canal de comunicação mais informal. Tais ferramentas serão utilizadas visando suportar um maior grau de interação e rastreabilidade dos assuntos relevantes discutidos.
+Além das reuniões presenciais e não-presenciais, ferramentas de comunicação como Slack e WhatsApp, serão utilizadas para maior rapidez, sendo o WhatsApp um canal de comunicação mais informal. Tais ferramentas serão utilizadas visando suportar um maior grau de interação e rastreabilidade dos assuntos relevantes discutidos.
 
 ## 10. Referências Bibliográficas
 
