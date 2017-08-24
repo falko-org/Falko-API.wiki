@@ -11,12 +11,12 @@
 19/08/2017 | 0.7| Perfis dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 20/08/2017 | 0.8| Perfis dos Envolvidos | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 20/08/2017 | 0.9| Introdução | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
-20/08/2017 | 1.0| Resumo dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
-20/08/2017 | 1.1| Ambiente do Usuário | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
-21/08/2017 | 1.2| Edição Posicionamento | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
-21/08/2017 | 1.3| Edição Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
-21/08/2017 | 1.4| Intervalos de Qualidade | Adrianne Alves, Mateus de Oliveira|
-22/08/2017 | 1.5| Alternativas e concorrência | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
+20/08/2017 | 0.10| Resumo dos Usuários | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
+20/08/2017 | 0.11| Ambiente do Usuário | Adrianne Alves, Matheus Roberto, Pedro Kelvin|
+21/08/2017 | 0.12| Edição Posicionamento | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
+21/08/2017 | 0.13| Edição Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
+21/08/2017 | 0.14| Intervalos de Qualidade | Adrianne Alves, Mateus de Oliveira|
+22/08/2017 | 0.15| Alternativas e concorrência | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 
 ------------------------------------
 
