@@ -9,7 +9,7 @@
 | 22/08 | 0.5 | Corrigindo equações | Lucas Martins |
 | 22/08 | 0.6 | Corrigindo e revisando documento | Álax Alves |
 | 23/08 | 0.7 | Revisões Gerais | Matheus Richard |
-
+| 23/08 | 0.7 | Adicionando Nome do Projeto | Matheus Richard |
 ------------------------------------
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -33,7 +33,7 @@ Assim sendo, o sistema proposto no presente projeto tem a intenção de auxiliar
 
 ## 2. Descrição do Projeto
 
-O <nome_do_projeto> é um projeto inicialmente idealizado por um aluno da Engenharia de Software da Universidade de Brasília, João Guilherme, este o propôs como parte do seu Trabalho de Conclusão de Curso e tem como objetivo integrar ferramentas de gerência de Software, por meio da utilização do aprendizado de máquina para auxiliar no processo de tomada de decisões. O sistema contará com um ambiente totalmente automatizado, contando com uma interface amigável para o gestor, buscando assim, principalmente, integrar as ferramentas necessárias a um gerente ágil e oferecer maior facilidade ao seu trabalho.
+O Falko é um projeto inicialmente idealizado por um aluno da Engenharia de Software da Universidade de Brasília, João Guilherme, este o propôs como parte do seu Trabalho de Conclusão de Curso e tem como objetivo integrar ferramentas de gerência de Software, por meio da utilização do aprendizado de máquina para auxiliar no processo de tomada de decisões. O sistema contará com um ambiente totalmente automatizado, contando com uma interface amigável para o gestor, buscando assim, principalmente, integrar as ferramentas necessárias a um gerente ágil e oferecer maior facilidade ao seu trabalho.
 
 ## 3. Propósito do Projeto
 
@@ -41,11 +41,11 @@ Em suma, o projeto tem como objetivo amenizar a sobrecarga imposta no cargo de g
 
 ## 4. Oportunidade de Negócio
 
-Dentro da grande área de Software, observa-se que muitas vezes a parte gerencial ou é esquecida ou simplesmente negligenciada, muitas vezes por ser um processo bastante engessado e trabalhoso. Nesse contexto, o <nome_da_aplicação> vem para solucionar alguns dos desafios e problemas da gerência de projetos ágeis, ou muitas vezes apenas facilitar o monitoramento, rastreamento, tomada de decisão e etc.
+Dentro da grande área de Software, observa-se que muitas vezes a parte gerencial ou é esquecida ou simplesmente negligenciada, muitas vezes por ser um processo bastante engessado e trabalhoso. Nesse contexto, o Falko vem para solucionar alguns dos desafios e problemas da gerência de projetos ágeis, ou muitas vezes apenas facilitar o monitoramento, rastreamento, tomada de decisão e etc.
 
 ## 5. Escopo do Projeto
 
-O objetivo inicial do <nome_do_projeto> consiste em automatizar e consequentemente facilitar as tarefas envolvidas no processo de gestão de projetos de software através de um sistema interativo que permita ao gerente, de maneira sistemática, planejar, monitorar e avaliar a sua gestão de projetos.
+O objetivo inicial do Falko consiste em automatizar e consequentemente facilitar as tarefas envolvidas no processo de gestão de projetos de software através de um sistema interativo que permita ao gerente, de maneira sistemática, planejar, monitorar e avaliar a sua gestão de projetos.
 
 A plataforma irá contar com um apanhado de funcionalidades que permitirão a visualização de métricas, análise dinâmica de código, indicadores, gerenciamento de custos, entre outros. Todos esses dados apanhados e unificados na mesma plataforma possibilitarão uma maior rastreabilidade, o que consequentemente facilitaria bastante a execução do trabalho gerencial.
 
