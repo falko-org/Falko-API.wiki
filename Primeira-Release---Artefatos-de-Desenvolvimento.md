@@ -1,7 +1,7 @@
 ## Listagem de Artefatos previstos para a Primeira Release
 
 * [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Grupo8/wiki/Documento-de-Vis%C3%A3o)
-* [Documento de Arquitetura]()
+* [Documento de Arquitetura](https://github.com/fga-gpp-mds/Falko-2017.2/wiki/Documento-de-Arquitetura)
 * [Diagrama de Casos de Uso]()
 * [Diagrama de Classes]()
 * [Especificação dos Casos de Uso]()
