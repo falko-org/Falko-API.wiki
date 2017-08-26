@@ -38,7 +38,7 @@ Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas 
 
 #### 1.2. Escopo
 
-A necessidade de desenvolvimento de software com flexibilidade na implementação dos requisitos tornou comum a aplicação da metodologia ágil. Em termos de projetos que utilizam a plataforma  GitHub na sua elaboração, o controle da aplicação desta metodologia tornou-se descentralizada, devido à tarefa de análise de diferentes métricas. Pensando em satisfazer a necessidade dos gestores de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada, idealizou-se a/o Falko. 
+A necessidade de desenvolvimento de software com flexibilidade na implementação dos requisitos tornou comum a aplicação da metodologia ágil. Em termos de projetos que utilizam a plataforma  GitHub na sua elaboração, o controle da aplicação desta metodologia tornou-se descentralizada, devido à tarefa de análise de diferentes métricas. Pensando em satisfazer a necessidade dos gestores de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada, idealizou-se o Falko. 
 A aplicação ofertada tem como objetivo apresentar as métricas estabelecidas, por meio dos dados coletados no GitHub, como informações relevantes e relatórios compactos. Assim, ela irá centralizar toda a informação necessária para a análise das equipes de desenvolvimento. Além do mais, o mecanismo possibilita que cada membro da equipe possa também visualizar o seu rendimento individual.
 
 #### 1.3. Referências Bibliográficas
