@@ -7,6 +7,21 @@
   #### 4.1. Atores
   #### 4.2. Diagrama de Casos de Uso
   #### 4.3. Descrição dos Casos de Uso
+  ####4.2.1 Manter Usuário
+
+      Essa funcionalidade será responsável pela realização do cadastro do usuário, assim como a edição do seu perfil na plataforma, permitindo que ele visualize ou exclua os dados salvos no banco de dados. Dessa maneira, o mesmo poderá manter informações sobre os projetos com os quais está ou esteve envolvido e informações pessoais como nome, formação, telefone para contato e empresa a qual pertence.
+
+  ####4.2.2 Listar projetos
+
+O usuário irá, por meio desta, visualizar todos os projetos que estão em andamento ou já foram concluídos. Entretanto, as informações e métricas expostas serão compactas, a fim de que demonstre uma visão geral do estado das suas aplicações.
+
+  ####4.2.3 Ver problemas
+
+	Tem como objetivo fornecer ao usuário dados relativos aos problemas que estão ocorrendo em cada projeto específico, destacando as métricas mais agravantes, a fim de tornar o processo de acompanhamento mais eficiente. Assim, por meio de apelos visuais chamativos para as métricas em mau estado o gerente poderá decidir mais facilmente qual projeto analisar no momento.
+
+  
+
+
 ### 5. Visão Lógica
   #### 5.1. Visão Geral
   #### 5.2. Diagrama de Classes
