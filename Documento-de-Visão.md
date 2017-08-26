@@ -17,7 +17,7 @@
 21/08/2017 | 0.13| Edição Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
 21/08/2017 | 0.14| Intervalos de Qualidade | Adrianne Alves, Mateus de Oliveira|
 22/08/2017 | 0.15| Alternativas e concorrência | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
-
+26/08/2017 | 0.16| Edição do documento: Inserção do nome | Adrianne Alves |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -33,12 +33,12 @@
 ### 1. Introdução
 #### 1.1. Finalidade
 
-Objetiva-se por meio deste documento apresentar a plataforma <NOME DA APLICAÇÃO>  e determinar a sua utilidade e funcionalidades. Com esse propósito, será realizada uma exposição detalhada do projeto, de modo a abranger as inovações ofertadas pela aplicação, através de tópicos relativos à descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto e outros.
+Objetiva-se por meio deste documento apresentar a plataforma Falko e determinar a sua utilidade e funcionalidades. Com esse propósito, será realizada uma exposição detalhada do projeto, de modo a abranger as inovações ofertadas pela aplicação, através de tópicos relativos à descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto e outros.
 Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas aplicabilidades, sendo este investidor ou usuário do sistema.
 
 #### 1.2. Escopo
 
-A necessidade de desenvolvimento de software com flexibilidade na implementação dos requisitos tornou comum a aplicação da metodologia ágil. Em termos de projetos que utilizam a plataforma  GitHub na sua elaboração, o controle da aplicação desta metodologia tornou-se descentralizada, devido à tarefa de análise de diferentes métricas. Pensando em satisfazer a necessidade dos gestores de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada, idealizou-se a/o <NOME DA APLICAÇÃO>. 
+A necessidade de desenvolvimento de software com flexibilidade na implementação dos requisitos tornou comum a aplicação da metodologia ágil. Em termos de projetos que utilizam a plataforma  GitHub na sua elaboração, o controle da aplicação desta metodologia tornou-se descentralizada, devido à tarefa de análise de diferentes métricas. Pensando em satisfazer a necessidade dos gestores de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada, idealizou-se a/o Falko. 
 A aplicação ofertada tem como objetivo apresentar as métricas estabelecidas, por meio dos dados coletados no GitHub, como informações relevantes e relatórios compactos. Assim, ela irá centralizar toda a informação necessária para a análise das equipes de desenvolvimento. Além do mais, o mecanismo possibilita que cada membro da equipe possa também visualizar o seu rendimento individual.
 
 #### 1.3. Referências Bibliográficas
@@ -53,7 +53,7 @@ A organização do documento dá-se de maneira a possibilitar ao leitor uma melh
 ### 2. Posicionamento
 #### 2.1. Oportunidade de Negócios
 
-O modelo de desenvolvimento de software denominado Ágil correlaciona a necessidade de respostas rápidas às possíveis mudanças de um projeto, à indispensabilidade de maior rapidez na análise da produtividade da equipe. Visto que isso se dá por meio da avaliação de métricas, o software [INSIRA O NOME] tende a reduzir o tempo gasto com esse processo. 
+O modelo de desenvolvimento de software denominado Ágil correlaciona a necessidade de respostas rápidas às possíveis mudanças de um projeto, à indispensabilidade de maior rapidez na análise da produtividade da equipe. Visto que isso se dá por meio da avaliação de métricas, o software Falko tende a reduzir o tempo gasto com esse processo. 
 
 Isso porque irá gerar dados métricos centralizados rapidamente, de maneira a torná-los visualmente mais acessíveis e fáceis de serem observados, tornando-se uma ferramenta gratuita de auxílio para gestores de projetos que buscam melhorar o rendimento de suas equipes.
 
@@ -72,7 +72,7 @@ Isso porque irá gerar dados métricos centralizados rapidamente, de maneira a t
 --------- | ------ |
 | Para | gestores de projetos que utilizam a metodologia Ágil.|
 | Que | desejam tornar o gerenciamento do projeto mais eficiente.|
-| O [INSIRA O NOME] | é uma aplicação Web de código aberto e gratuita.|
+| O Falko | é uma aplicação Web de código aberto e gratuita.|
 | Que | torna melhor as tomadas de decisões do gestor em relação às constantes mudanças decorrentes das sprints.|
 | Diferente de | sites de repositórios (GitHub, GitLab) que oferecem poucas métricas e de maneira descentralizada.|
 | Nosso Produto  | irá fornecer as métricas necessárias gratuitamente, de forma centralizada e de fácil entendimento, tornando todo o processo de reação às mudanças mais efetivo.|
