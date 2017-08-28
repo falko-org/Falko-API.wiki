@@ -6,10 +6,19 @@
 26/08/2017 | 0.2| Descrição de casos de uso : Manter Usuário | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
 26/08/2017 | 0.3| Descrição de casos de uso : Listar Projetos | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
 26/08/2017 | 0.4| Descrição de casos de uso : Ver Problemas | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
+27/08/2017 | 0.5| Introdução : Finalidade | Adrianne Alves |
+28/08/2017 | 0.5| Introdução : Escopo | Adrianne Alves |
 
 ### 1. Introdução
   #### 1.1. Finalidade
+
+Objetiva-se por meio deste documento exibir, de maneira detalhada, a arquitetura  a ser empregada na plataforma Falko. Isso porque, procura-se alcançar uma compreensão recíproca a todos os membros da equipe de desenvolvedores do projeto, a fim de que haja o entendimento da estrutura da aplicação, em termos de tecnologias utilizadas. Além disso, espera-se que os desenvolvedores sejam capazes de visualizar as consequências advindas da arquitetura escolhida.
+
   #### 1.2. Escopo
+
+Falko é uma plataforma desenvolvida para facilitar o processo de acompanhamento e gerência de projetos de desenvolvimento de software, que utilizam a metodologia ágil. Em termos técnicos, este documento abordará a arquitetura que será utilizada para a produção da aplicação, para que seja possível potencializar a assertividade do processo de desenvolvimento.
+Dessa forma, será exposta aqui toda a lógica de construção da plataforma, abordando os casos de uso, diagramas de classe, de pacote, informações técnicas a respeito do banco de dados, desempenho e qualidade.
+
 ### 2. Representação da Arquitetura
 ### 3. Restrições e Metas Arquiteturais
 ### 4. Visão de Casos de Uso
