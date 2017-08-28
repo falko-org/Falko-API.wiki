@@ -8,6 +8,7 @@
 26/08/2017 | 0.4| Descrição de casos de uso : Ver Problemas | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
 27/08/2017 | 0.5| Introdução : Finalidade | Adrianne Alves |
 28/08/2017 | 0.6| Introdução : Escopo | Adrianne Alves |
+28/08/2017 | 0.7| Visão de casos de uso: Atores | Mateus de Oliveira |
 
 ### 1. Introdução
   #### 1.1. Finalidade
@@ -23,8 +24,11 @@ Dessa forma, será exposta aqui toda a lógica de construção da plataforma, ab
 ### 3. Restrições e Metas Arquiteturais
 ### 4. Visão de Casos de Uso
   #### 4.1. Atores
-  #### 4.2. Diagrama de Casos de Uso
-  #### 4.3. Descrição dos Casos de Uso
+#### 4.1.1 Gerente de Projeto 
+
+Esse ator tem acesso a todas funcionalidades do sistema, sem restrições de dados.
+
+  #### 4.2. Descrição dos Casos de Uso
   #### 4.2.1 Manter Usuário
 
 Essa funcionalidade será responsável pela realização do cadastro do usuário, assim como a edição do seu perfil na plataforma, permitindo que ele visualize ou exclua os dados salvos no banco de dados. Dessa maneira, o mesmo poderá manter informações sobre os projetos com os quais está ou esteve envolvido e informações pessoais como nome, formação, telefone para contato e empresa a qual pertence.
@@ -37,6 +41,7 @@ O usuário irá, por meio desta, visualizar todos os projetos que estão em anda
 
 Tem como objetivo fornecer ao usuário dados relativos aos problemas que estão ocorrendo em cada projeto específico, destacando as métricas mais agravantes, a fim de tornar o processo de acompanhamento mais eficiente. Assim, por meio de apelos visuais chamativos para as métricas em mau estado o gerente poderá decidir mais facilmente qual projeto analisar no momento.
 
+#### 4.3. Diagrama de Casos de Uso
 ### 5. Visão Lógica
   #### 5.1. Visão Geral
   #### 5.2. Diagrama de Classes
