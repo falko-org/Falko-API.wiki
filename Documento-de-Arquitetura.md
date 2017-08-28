@@ -9,6 +9,7 @@
 27/08/2017 | 0.5| Introdução : Finalidade | Adrianne Alves |
 28/08/2017 | 0.6| Introdução : Escopo | Adrianne Alves |
 28/08/2017 | 0.7| Visão de casos de uso: Atores | Mateus de Oliveira |
+28/08/2017 | 0.8| Descrição de casos de uso | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
 
 ### 1. Introdução
   #### 1.1. Finalidade
@@ -40,6 +41,51 @@ O usuário irá, por meio desta, visualizar todos os projetos que estão em anda
   #### 4.2.3 Ver problemas
 
 Tem como objetivo fornecer ao usuário dados relativos aos problemas que estão ocorrendo em cada projeto específico, destacando as métricas mais agravantes, a fim de tornar o processo de acompanhamento mais eficiente. Assim, por meio de apelos visuais chamativos para as métricas em mau estado o gerente poderá decidir mais facilmente qual projeto analisar no momento.
+
+  #### 4.2.4 Filtrar 
+
+ Permite ao usuário selecionar quais são as métricas mais importantes a serem acompanhadas em seus projetos, de maneira que elas sejam apresentadas no dashboard. Dessa forma, não será necessário que o gerente aponte para um documento específico para visualizá-las.
+
+  #### 4.2.5 Pesquisar projetos
+
+A partir desta função o gerente poderá realizar a pesquisa de projetos específicos, dentre os cadastrados, facilitando e agilizando o processo de acompanhamento de produtividade.
+
+  #### 4.2.6 Manter Projeto
+	
+Responsável por adicionar um projeto à aplicação, informando as informações necessárias para o gerenciamento. Além disso, o usuário poderá ter uma visão prévia dos que estão disponíveis e acessá-los para obter mais detalhes. O gerente poderá ainda, em caso de cancelamento de um projeto, excluí-lo da plataforma. 
+
+  #### 4.2.7 Integrar GitHub
+
+Irá permitir ao usuário a obtenção de dados dos repositórios do GitHub que se deseja acompanhar.
+
+  #### 4.2.8 Listar integrantes
+
+Através desta função, o usuário poderá visualizar todos os membros de determinado projeto e informações sobre seu desempenho e produtividade como commits e issues resolvidas.
+
+  #### 4.2.9 Exibir Métricas
+ 
+Permite ao usuário verificar todas as métricas de determinado projeto, tais como: Issues, Burndown, Velocity, EVP e GPA. Entretanto, as métricas fornecidas dependerão do seu vínculo com a aplicação,  condicionadas à integração ou não com o GitHub.
+
+  #### 4.2.10 Expor Releases
+
+Ao acessar a funcionalidade de exposição das releases o gerente de projetos terá acesso às informações relativas ao que deveria ser apresentado, à data da entrega e aos resultados obtidos em cada uma.
+
+  #### 4.2.11 Criar Sprint 
+
+Tem como objetivo iniciar uma nova sprint, adicionando-a ao sistema, com informações sobre o tempo de execução, objetivos a serem alcançados e comentários. 
+
+  #### 4.2.12 Editar Sprint:
+
+O gerente poderá editar informações relacionadas ao tempo de duração, comentários e objetivos da Sprint.	
+
+  #### 4.2.13 Cancelar Sprint
+
+O usuário poderá cancelar a sprint, através de uma justificativa. Entretanto, essa não poderá ser excluída pelo gerente, pois é necessária para o acompanhamento do desempenho e produtividade da equipe.
+
+  #### 4.2.14 Ver Sprints
+
+Por meio desta funcionalidade o gerente terá à disposição todas as sprints criadas, a fim de observar o comportamento da equipe frente a determinada forma de condução expressa pelos objetivos e comentários de cada uma delas. 
+
 
 #### 4.3. Diagrama de Casos de Uso
 ### 5. Visão Lógica
