@@ -9,7 +9,8 @@
 27/08/2017 | 0.5| Introdução : Finalidade | Adrianne Alves |
 28/08/2017 | 0.6| Introdução : Escopo | Adrianne Alves |
 28/08/2017 | 0.7| Visão de casos de uso: Atores | Mateus de Oliveira |
-28/08/2017 | 0.8| Descrição de casos de uso | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
+28/08/2017 | 0.8| Descrição de casos de uso: Adicionando novos casos | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
+28/08/2017 | 0.9| Descrição de casos de uso: Finalizando últimos casos | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
 
 ### 1. Introdução
   #### 1.1. Finalidade
@@ -74,7 +75,7 @@ Ao acessar a funcionalidade de exposição das releases o gerente de projetos te
 
 Tem como objetivo iniciar uma nova sprint, adicionando-a ao sistema, com informações sobre o tempo de execução, objetivos a serem alcançados e comentários. 
 
-  #### 4.2.12 Editar Sprint:
+  #### 4.2.12 Editar Sprint
 
 O gerente poderá editar informações relacionadas ao tempo de duração, comentários e objetivos da Sprint.	
 
@@ -85,6 +86,46 @@ O usuário poderá cancelar a sprint, através de uma justificativa. Entretanto,
   #### 4.2.14 Ver Sprints
 
 Por meio desta funcionalidade o gerente terá à disposição todas as sprints criadas, a fim de observar o comportamento da equipe frente a determinada forma de condução expressa pelos objetivos e comentários de cada uma delas. 
+
+  #### 4.2.15 Ver Métricas de uma Sprint 
+
+O gerente terá acesso, por meio dessa função, às métricas referentes à sprint selecionada,  como Burndown e Velocity, de acordo às características do seu projeto, no quesito de integração com o GitHub.
+
+  #### 4.2.16 Revisar
+
+O usuário terá à sua disposição a possibilidade de revisar uma sprint, visualizando informações sobre o seu desempenho, a fim de detectar possíveis problemas e comportamentos que tenham sido produtivos para a equipe.
+
+  #### 4.2.17 Apresentar Retrospectiva
+
+O gerente poderá acessar uma retrospectiva de sprints, por meio da qual irá acompanhar a evolução, observando os pontos bons, ruins e o que é possível aprimorar para os próximos ciclos. 
+
+  #### 4.2.18 Planejar 
+
+A funcionalidade tem como objetivo apresentar para o usuário como foi feito o planejamento de determinada sprint e as características do mesmo.
+
+  #### 4.2.19 Ver Issues
+
+Funcionalidade por meio da qual o gerente terá acesso às informações a respeito de todas as issues, estando elas abertas ou fechadas.
+
+  #### 4.2.20 Atribuir Issues
+
+Possibilitará ao gerente demandar a um indivíduo a solução de determinada issue. 
+
+  #### 4.2.21 Pontuar Issues
+
+Utilizando-se desta funcionalidade o usuário poderá atribuir valores às issues de acordo a critérios próprios. 
+
+  #### 4.2.22 Avisar Usuário
+
+Utilizando Data Science, a função avisa o usuário caso a história do projeto esteja sem alterações por um determinado período de tempo.
+
+  #### 4.2.23 Planejar
+
+O aplicativo utiliza Data Science para realizar alguns planejamentos com base no passado do projeto, aprendendo assim com o mesmo.
+
+  #### 4.2.24 Acompanhar revisão
+
+Essa funcionalidade dará ao gerente um feedback das issues requisitadas, mostrando aquelas que já foram finalizadas e as que estão em andamento.
 
 
 #### 4.3. Diagrama de Casos de Uso
