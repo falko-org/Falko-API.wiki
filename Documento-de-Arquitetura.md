@@ -7,7 +7,7 @@
 26/08/2017 | 0.3| Descrição de casos de uso : Listar Projetos | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
 26/08/2017 | 0.4| Descrição de casos de uso : Ver Problemas | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
 27/08/2017 | 0.5| Introdução : Finalidade | Adrianne Alves |
-28/08/2017 | 0.5| Introdução : Escopo | Adrianne Alves |
+28/08/2017 | 0.6| Introdução : Escopo | Adrianne Alves |
 
 ### 1. Introdução
   #### 1.1. Finalidade
