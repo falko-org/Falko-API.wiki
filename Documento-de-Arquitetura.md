@@ -16,6 +16,7 @@
 28/08/2017 | 0.12| Restrições e Metas Arquiteturais: Adicionando mais conteúdo | Matheus Roberto, Pedro Kelvin, Vinícius Cantuária |
 28/08/2017 | 0.13| Desempenho | Adrianne Alves, Mateus de Oliveira |
 28/08/2017 | 0.14| Qualidade | Mateus de Oliveira | 
+28/08/2017 | 0.15| Diagrama de Caso de Uso | Adrianne Alves,Matheus Roberto, Pedro Kelvin, Vinícius Cantuária |
 ### 1. Introdução
   #### 1.1. Finalidade
 
@@ -154,6 +155,7 @@ Essa funcionalidade dará ao gerente um feedback das issues requisitadas, mostra
 
 
 #### 4.3. Diagrama de Casos de Uso
+![](https://pbs.twimg.com/media/DIal0sZUIAAPvia.jpg:large)
 ### 5. Visão Lógica
   #### 5.1. Visão Geral
   #### 5.2. Diagrama de Classes
