@@ -10,7 +10,8 @@
 28/08/2017 | 0.6| Introdução : Escopo | Adrianne Alves |
 28/08/2017 | 0.7| Visão de casos de uso: Atores | Mateus de Oliveira |
 28/08/2017 | 0.8| Descrição de casos de uso: Adicionando novos casos | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
-28/08/2017 | 0.9| Descrição de casos de uso: Finalizando últimos casos | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
+28/08/2017 | 0.9| Descrição de casos de uso: Finalizando últimos casos | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira |
+28/08/2017 | 0.10| Representação da Arquitetura | Adrianne Alves, Pedro Kelvin, Daniel Oda, Vinícius Cantuária | 
 
 ### 1. Introdução
   #### 1.1. Finalidade
@@ -23,6 +24,21 @@ Falko é uma plataforma desenvolvida para facilitar o processo de acompanhamento
 Dessa forma, será exposta aqui toda a lógica de construção da plataforma, abordando os casos de uso, diagramas de classe, de pacote, informações técnicas a respeito do banco de dados, desempenho e qualidade.
 
 ### 2. Representação da Arquitetura
+
+A arquitetura aqui exposta abrange os dois ambientes que serão desenvolvidos para a plataforma Falko, isto é, o ambiente de controle de dados e negócios que é denominado API e o ambiente para interação com o usuário, ou seja, frontend da aplicação.
+O framework Rails, que será usado na implementação da API, se baseia no modelo arquitetural MVC, que consiste em 3 camadas: Model, View e Controller.     Essa API será responsável por resguardar as informações mais relevantes e suas devidas regras de negócio, e ao receber alguma requisição de dados por parte de aplicações exteriores(View), ela repassa esses dados.
+Já para o frontend será utilizado o framework em javascript Vue, que se mostra uma ferramenta muito eficiente para o desenvolvimento de Single-Page Applications. 
+![](https://camo.githubusercontent.com/fb8ea46e4e1101ac6e4d38fce8207b88c130d7b5/687474703a2f2f696d616765736861636b2e636f6d2f612f696d673932332f313832382f4d57764461782e706e67)
+
+Para um melhor entendimento as camadas estão explicitadas a seguir:
+
+### 2.1 Model: 
+A partir de informações abstraídas do mundo real, a model é responsável pela representação e validação dos dados.
+### 2.2 View:
+Interface responsável pela interação com o usuário, renderizando páginas, gráficos, informações, etc. Não possui o processamento lógico de dados.
+### 2.1 Controller:
+Será a responsável por receber as requisições e interpretá-las, controlando a comunicação e os dados que serão fornecidos pela model para a view.
+
 ### 3. Restrições e Metas Arquiteturais
 ### 4. Visão de Casos de Uso
   #### 4.1. Atores
