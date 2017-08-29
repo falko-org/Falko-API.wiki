@@ -28,6 +28,7 @@ Dessa forma, será exposta aqui toda a lógica de construção da plataforma, ab
 A arquitetura aqui exposta abrange os dois ambientes que serão desenvolvidos para a plataforma Falko, isto é, o ambiente de controle de dados e negócios que é denominado API e o ambiente para interação com o usuário, ou seja, frontend da aplicação.
 O framework Rails, que será usado na implementação da API, se baseia no modelo arquitetural MVC, que consiste em 3 camadas: Model, View e Controller.     Essa API será responsável por resguardar as informações mais relevantes e suas devidas regras de negócio, e ao receber alguma requisição de dados por parte de aplicações exteriores(View), ela repassa esses dados.
 Já para o frontend será utilizado o framework em javascript Vue, que se mostra uma ferramenta muito eficiente para o desenvolvimento de Single-Page Applications. 
+
 ![](https://camo.githubusercontent.com/fb8ea46e4e1101ac6e4d38fce8207b88c130d7b5/687474703a2f2f696d616765736861636b2e636f6d2f612f696d673932332f313832382f4d57764461782e706e67)
 
 Para um melhor entendimento as camadas estão explicitadas a seguir:
