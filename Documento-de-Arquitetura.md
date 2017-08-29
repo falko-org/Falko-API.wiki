@@ -14,7 +14,8 @@
 28/08/2017 | 0.10| Representação da Arquitetura | Adrianne Alves, Pedro Kelvin, Daniel Oda, Vinícius Cantuária | 
 28/08/2017 | 0.11| Restrições e Metas Arquiteturais | Matheus Roberto, Pedro Kelvin, Vinícius Cantuária |
 28/08/2017 | 0.12| Restrições e Metas Arquiteturais: Adicionando mais conteúdo | Matheus Roberto, Pedro Kelvin, Vinícius Cantuária |
-28/08/2017 | 0.13| Desempenho | Adrianne Alves, Mateus de Oliveira | 
+28/08/2017 | 0.13| Desempenho | Adrianne Alves, Mateus de Oliveira |
+28/08/2017 | 0.14| Qualidade | Mateus de Oliveira | 
 ### 1. Introdução
   #### 1.1. Finalidade
 
@@ -161,3 +162,4 @@ Essa funcionalidade dará ao gerente um feedback das issues requisitadas, mostra
 ### 6. Desempenho
 O sistema, quando integrado com o github,  irá coletar um grande volume de dados a serem analisados, dessa forma,  a aplicação deve ser capaz de suportá-los e processá-los simultaneamente, estando sujeito à adição de novos dados. O desempenho também dependerá da velocidade da internet do usuário, assim como da capacidade de processamento do aparelho que estará utilizando o sistema através do navegador.
 ### 7. Qualidade
+O software descrito deve ser compatível com os principais sistemas operacionais, e sua interface de usuário deve ser projetada de maneira que seja autoexplicativa, não sendo assim necessário nenhum treinamento para utilização do sistema.
