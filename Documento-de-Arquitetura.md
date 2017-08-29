@@ -12,7 +12,7 @@
 28/08/2017 | 0.8| Descrição de casos de uso: Adicionando novos casos | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira | 
 28/08/2017 | 0.9| Descrição de casos de uso: Finalizando últimos casos | Adrianne Alves, Leonardo Dos Santos , Matheus Roberto, Pedro Kelvin, Daniel Oda, Vinícius Cantuária, Mateus de Oliveira |
 28/08/2017 | 0.10| Representação da Arquitetura | Adrianne Alves, Pedro Kelvin, Daniel Oda, Vinícius Cantuária | 
-
+28/08/2017 | 0.11| Restrições e Metas Arquiteturais | Matheus Roberto, Pedro Kelvin, Vinícius Cantuária |
 ### 1. Introdução
   #### 1.1. Finalidade
 
@@ -41,6 +41,9 @@ Interface responsável pela interação com o usuário, renderizando páginas, g
 Será a responsável por receber as requisições e interpretá-las, controlando a comunicação e os dados que serão fornecidos pela model para a view.
 
 ### 3. Restrições e Metas Arquiteturais
+
+A aplicação Falko terá como base de sua arquitetura a utilização do framework Rails, que é baseado na linguagem de programação Ruby. Tal framework proporciona uma melhor manipulação e organização do projeto em termos de arquitetura de software. O banco de dados utilizado será o padrão MySQLite, para o armazenamento de dados dos usuários e demais informações para o Falko, o que faz o acesso a internet obrigatório para o uso da aplicação.
+
 ### 4. Visão de Casos de Uso
   #### 4.1. Atores
 #### 4.1.1 Gerente de Projeto 
