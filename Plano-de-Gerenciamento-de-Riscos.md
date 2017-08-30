@@ -3,3 +3,22 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 30/08/2017 | 0.1| Criação do documento | Matheus Richard |
+30/08/2017 | 0.2| Adicionando inicio do documento | Matheus Bernardo |
+
+# 1. Introdução
+
+<p align="justify"> O plano de gerenciamento de riscos é um artefato gerado pela execução do processo planejar o gerenciamento de riscos, esse documento descreve como irão ser executadas as atividades relacionadas ao gerenciamento de riscos. O gerenciamento de riscos tem como objetivo aumentar a probabilidade e o impacto de eventos positivos e reduzir a probabilidade e o impacto de eventos negativos. (PMBOK)
+
+# 2. Metodologia
+
+<p align="justify"> Será adotado uma abordagem baseado no PMBOK, sendo assim as ferramentas que nos auxiliarão a gerenciar os riscos do projeto estão descritas no PMBOK, como exemplo temos a análise SWOT, estrutura analitica de riscos - EAR, uma grande fonte de dados será projetos anteriores realizados na disciplina.
+
+# 3. Papéis e responsabilidades
+
+<p align="justify">A responsabilidade das várias atividades realizadas no gerenciamento de riscos do projeto será compartilhado entre toda a equipe de gerência, será definido um líder para acompanhar as várias atividades.
+
+# 4. Prazos
+
+<p align="justify"> O processo de identificar os riscos será feito assim que o plano de gerenciamento de riscos estiver pronto, com os riscos identificados será feito a análise tanto quantitativa como qualitativa, desse ponto será feito um planejamento de respostas aos riscos, a partir desse momento o processo de controlar os riscos podem ser aplicados diariamente pelos membros da equipe de gerência.
+
+
