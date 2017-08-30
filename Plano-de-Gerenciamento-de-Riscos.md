@@ -26,7 +26,9 @@
 # 5. Categoria dos riscos
 
 <p align="justify"> Para categorizar os riscos será utilizado a EAR a seguir.
-(http://res.cloudinary.com/dwdnsnrrp/image/upload/v1504129191/Blank_Diagram_-_Page_1_qapamz.png)
+
+![EAR]
+(http://i.imgur.com/InQNYgV.png)
 
 # X. Acompanhamento
 
