@@ -4,7 +4,7 @@
 --------- | ------ | ------- | -------
 30/08/2017 | 0.1| Criação do documento | Matheus Richard |
 30/08/2017 | 0.2| Adicionando inicio do documento | Matheus Bernardo |
-
+30/08/2017 | 0.3| Adicionando topico acompanhamento no documento | Matheus Bernardo |
 # 1. Introdução
 
 <p align="justify"> O plano de gerenciamento de riscos é um artefato gerado pela execução do processo planejar o gerenciamento de riscos, esse documento descreve como irão ser executadas as atividades relacionadas ao gerenciamento de riscos. O gerenciamento de riscos tem como objetivo aumentar a probabilidade e o impacto de eventos positivos e reduzir a probabilidade e o impacto de eventos negativos. (PMBOK)
@@ -20,5 +20,9 @@
 # 4. Prazos
 
 <p align="justify"> O processo de identificar os riscos será feito assim que o plano de gerenciamento de riscos estiver pronto, com os riscos identificados será feito a análise tanto quantitativa como qualitativa, desse ponto será feito um planejamento de respostas aos riscos, a partir desse momento o processo de controlar os riscos podem ser aplicados diariamente pelos membros da equipe de gerência.
+
+# X. Acompanhamento
+
+<p align="justify"> O acompanhamento do projeto será documentado na wiki no documento relatório de gerenciamento de riscos, esse artefato terá as análises utilizadas para identificar os riscos, o registro dos riscos, as análises qualitativas e quantitativas dos riscos, as medidas de controle e também como elas foram aplicadas no projeto. É importante ressaltar que todas as atividades e suas saídas serão revisadas por outro membro da equipe de gerência.
 
 
