@@ -27,9 +27,7 @@
 
 <p align="justify"> Para categorizar os riscos será utilizado a EAR a seguir.
 
-![EAR]
-(http://i.imgur.com/InQNYgV.png)
-
+![EAR](http://i.imgur.com/InQNYgV.png)
 # X. Acompanhamento
 
 <p align="justify"> O acompanhamento do projeto será documentado na wiki no documento relatório de gerenciamento de riscos, esse artefato terá as análises utilizadas para identificar os riscos, o registro dos riscos, as análises qualitativas e quantitativas dos riscos, as medidas de controle e também como elas foram aplicadas no projeto. É importante ressaltar que todas as atividades e suas saídas serão revisadas por outro membro da equipe de gerência.
