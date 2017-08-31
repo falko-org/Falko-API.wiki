@@ -17,6 +17,9 @@
 28/08/2017 | 0.13| Desempenho | Adrianne Alves, Mateus de Oliveira |
 28/08/2017 | 0.14| Qualidade | Mateus de Oliveira | 
 28/08/2017 | 0.15| Diagrama de Caso de Uso | Adrianne Alves,Matheus Roberto, Pedro Kelvin, Vinícius Cantuária |
+31/08/2017 | 0.16| Visão Lógica | Adrianne Alves,Matheus Roberto, Vinícius Cantuária |
+31/08/2017 | 1.0| Revisão Geral | Pedro Kelvin |
+
 ### 1. Introdução
   #### 1.1. Finalidade
 
@@ -158,10 +161,47 @@ Essa funcionalidade dará ao gerente um feedback das issues requisitadas, mostra
 ![](https://pbs.twimg.com/media/DIal0sZUIAAPvia.jpg:large)
 ### 5. Visão Lógica
   #### 5.1. Visão Geral
-  #### 5.2. Diagrama de Classes
-  #### 5.3. Diagrama de Pacotes
-  #### 5.4. Banco de Dados
+    #### 5.1.2 Diagrama de Pacotes
+
+O diagrama de pacotes do projeto utiliza a arquitetura MVC(Model-View-Controller), sendo assim, ele é dividido da seguinte forma:
+
+
+A descrição das pastas expostas se dão da seguinte forma:
+
+App : A pasta nomeada App engloba os principais diretórios do sistema, como por exemplo, os documentos referentes ao MVC - Model, View e Controller.
+
+DB: Abrange os arquivos de configuração do banco de dados, o que inclui a representação das tabelas através das migrations.
+
+Config: Todas as configurações do programa ficarão nesse pasta. Nela ficará a descrição de como o programa irá se comportar.
+
+Test: Haverá três divisões de validação do projeto: da model, view e da controller. Esses testes de validação ficarão nesta pasta.
+
+#### 5.2. Pacotes de Design Significativos no Ponto de Vista da Arquitetura
+
+#### 5.2.1. View(Visão)
+
+A importância desse pacote advém da sua relação direta com o usuário do sistema, isso porque inclui toda a parte visual do mesmo. Em termos de arquitetura o sistema utilizará o rails que utiliza arquivos com extensão .html.derb, responsáveis por definir a forma como os dados serão expostos.
+
+#### 5.2.2 Model(Modelo)
+
+A pasta denominada modelo trará o conceito de abstração à situação apresentada no mundo real, identificando as entidades a serem utilizadas na aplicação. Ao se tratar da Falko, uma situação em que isso ocorre está na identificação da classe gerente que deverá fornecer nome e Rg como dados de identificação obrigatórios, por exemplo. Além disso, a modelo deverá garantir a comunicação com o banco de dados.
+
+#### 5.2.3 Controller(Controladora)
+
+A controladora será responsável por gerenciar os dados e os comportamentos da aplicação. Ela fará a ligação do modelo com a visão.
+
+#### 5.2.4 Database(Banco de Dados)
+
+Neste pacote haverá as configurações e o estado do banco de dados. Nela estará o responsável por manter, em tabelas, e fazer as alterações dos dados quando necessário.
+
+#### 5.2.5 Test (Teste) 
+
+A aplicação de testes durante a implementação de uma aplicação é de extrema importância, por esse motivo, haverá no projeto uma pasta teste a fim de englobar os arquivos desenvolvidos para tal atividade. Isso garantirá, por exemplo, que o gerente não armazene dados incorretos de login, ou que o mesmo não deixe de cadastrar informações relevantes.
+
 ### 6. Desempenho
+
 O sistema, quando integrado com o github,  irá coletar um grande volume de dados a serem analisados, dessa forma,  a aplicação deve ser capaz de suportá-los e processá-los simultaneamente, estando sujeito à adição de novos dados. O desempenho também dependerá da velocidade da internet do usuário, assim como da capacidade de processamento do aparelho que estará utilizando o sistema através do navegador.
+
 ### 7. Qualidade
+
 O software descrito deve ser compatível com os principais sistemas operacionais, e sua interface de usuário deve ser projetada de maneira que seja autoexplicativa, não sendo assim necessário nenhum treinamento para utilização do sistema.
