@@ -161,7 +161,7 @@ Essa funcionalidade dará ao gerente um feedback das issues requisitadas, mostra
 ![](https://pbs.twimg.com/media/DIal0sZUIAAPvia.jpg:large)
 ### 5. Visão Lógica
   #### 5.1. Visão Geral
-    #### 5.1.2. Diagrama de Pacotes
+  #### 5.1.2. Diagrama de Pacotes
 
 O diagrama de pacotes do projeto utiliza a arquitetura MVC(Model-View-Controller), sendo assim, ele é dividido da seguinte forma:
 
