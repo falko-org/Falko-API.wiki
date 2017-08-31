@@ -17,7 +17,7 @@
 21/08/2017 | 0.13| Edição Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
 21/08/2017 | 0.14| Intervalos de Qualidade | Adrianne Alves, Mateus de Oliveira|
 22/08/2017 | 0.15| Alternativas e concorrência | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
-26/08/2017 | 0.16| Edição do documento: Inserção do nome | Adrianne Alves |
+26/08/2017 | 1.0| Edição do documento: Inserção do nome | Adrianne Alves |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
