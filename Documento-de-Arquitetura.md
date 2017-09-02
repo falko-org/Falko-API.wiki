@@ -19,6 +19,7 @@
 28/08/2017 | 0.15| Diagrama de Caso de Uso | Adrianne Alves,Matheus Roberto, Pedro Kelvin, Vinícius Cantuária |
 31/08/2017 | 0.16| Visão Lógica | Adrianne Alves,Matheus Roberto, Vinícius Cantuária |
 31/08/2017 | 1.0| Revisão Geral | Pedro Kelvin |
+02/09/2017 | 1.1| Modificando Casos de Uso | Pedro Kelvin |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -110,59 +111,48 @@ Permite ao usuário verificar todas as métricas de determinado projeto, tais co
 
 Ao acessar a funcionalidade de exposição das releases o gerente de projetos terá acesso às informações relativas ao que deveria ser apresentado, à data da entrega e aos resultados obtidos em cada uma.
 
-  #### 4.2.11 Criar Sprint 
+  #### 4.2.11 Gerenciar Sprint 
 
-Tem como objetivo iniciar uma nova sprint, adicionando-a ao sistema, com informações sobre o tempo de execução, objetivos a serem alcançados e comentários. 
-
-  #### 4.2.12 Editar Sprint
-
-O gerente poderá editar informações relacionadas ao tempo de duração, comentários e objetivos da Sprint.	
-
-  #### 4.2.13 Cancelar Sprint
-
-O usuário poderá cancelar a sprint, através de uma justificativa. Entretanto, essa não poderá ser excluída pelo gerente, pois é necessária para o acompanhamento do desempenho e produtividade da equipe.
-
-  #### 4.2.14 Ver Sprints
-
-Por meio desta funcionalidade o gerente terá à disposição todas as sprints criadas, a fim de observar o comportamento da equipe frente a determinada forma de condução expressa pelos objetivos e comentários de cada uma delas. 
-
-  #### 4.2.15 Ver Métricas de uma Sprint 
+Tem como objetivo iniciar uma nova sprint, adicionando-a ao sistema, com informações sobre o tempo de execução, objetivos a serem alcançados e comentários. O gerente poderá editar informações relacionadas ao tempo de duração, comentários e objetivos da Sprint. Além disso, o usuário poderá cancelar a sprint, através de uma justificativa. Entretanto, essa não poderá ser excluída pelo gerente, pois é necessária para o acompanhamento do desempenho e produtividade da equipe.
+Por meio desta funcionalidade o gerente terá à disposição todas as sprints criadas, a fim de observar o comportamento da equipe frente a determinada forma de condução expressa pelos objetivos e comentários de cada uma delas.
+ 
+  #### 4.2.12 Ver Métricas de uma Sprint 
 
 O gerente terá acesso, por meio dessa função, às métricas referentes à sprint selecionada,  como Burndown e Velocity, de acordo às características do seu projeto, no quesito de integração com o GitHub.
 
-  #### 4.2.16 Revisar
+  #### 4.2.13 Revisar
 
 O usuário terá à sua disposição a possibilidade de revisar uma sprint, visualizando informações sobre o seu desempenho, a fim de detectar possíveis problemas e comportamentos que tenham sido produtivos para a equipe.
 
-  #### 4.2.17 Apresentar Retrospectiva
+  #### 4.2.14 Apresentar Retrospectiva
 
 O gerente poderá acessar uma retrospectiva de sprints, por meio da qual irá acompanhar a evolução, observando os pontos bons, ruins e o que é possível aprimorar para os próximos ciclos. 
 
-  #### 4.2.18 Planejar 
+  #### 4.2.15 Planejar 
 
 A funcionalidade tem como objetivo apresentar para o usuário como foi feito o planejamento de determinada sprint e as características do mesmo.
 
-  #### 4.2.19 Ver Issues
+  #### 4.2.16 Ver Issues
 
 Funcionalidade por meio da qual o gerente terá acesso às informações a respeito de todas as issues, estando elas abertas ou fechadas.
 
-  #### 4.2.20 Atribuir Issues
+  #### 4.2.17 Atribuir Issues
 
 Possibilitará ao gerente demandar a um indivíduo a solução de determinada issue. 
 
-  #### 4.2.21 Pontuar Issues
+  #### 4.2.18 Pontuar Issues
 
 Utilizando-se desta funcionalidade o usuário poderá atribuir valores às issues de acordo a critérios próprios. 
 
-  #### 4.2.22 Avisar Usuário
+  #### 4.2.19 Avisar Usuário
 
 Utilizando Data Science, a função avisa o usuário caso a história do projeto esteja sem alterações por um determinado período de tempo.
 
-  #### 4.2.23 Planejar
+  #### 4.2.20 Planejar
 
 O aplicativo utiliza Data Science para realizar alguns planejamentos com base no passado do projeto, aprendendo assim com o mesmo.
 
-  #### 4.2.24 Acompanhar revisão
+  #### 4.2.21 Acompanhar revisão
 
 Essa funcionalidade dará ao gerente um feedback das issues requisitadas, mostrando aquelas que já foram finalizadas e as que estão em andamento.
 
