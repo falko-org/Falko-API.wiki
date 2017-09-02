@@ -4,7 +4,7 @@
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/Falko-2017.2/wiki/Documento-de-Arquitetura)
 * [Diagrama de Casos de Uso]()
 * [Diagrama de Classes]()
-* [Especificação dos Casos de Uso]()
+* [Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/Falko-2017.2/wiki/Especificação-dos-Casos-de-Uso)
 * [Especificação dos Casos de Teste]()
 * [Relatório de Casos de Teste]()
 * [Protótipo de Alta Fidelidade]()
