@@ -28,17 +28,17 @@
 #### 2.5 Condições Posteriores
 #### 2.6 Regras de negócio
 
-### 2. UC03 - Ver Problemas
+### 3. UC03 - Ver Problemas
 
-#### 2.1 Breve Descrição
-#### 2.2 Ator Principal
-#### 2.3 Fluxo de Eventos
-##### 1.3.1 Fluxo Básico
-##### 1.3.2 Fluxos Alternativos
-##### 1.3.3 Fluxo de Exceção
-#### 2.4 Condições Prévias
-#### 2.5 Condições Posteriores
-#### 2.6 Regras de negócio
+#### 3.1 Breve Descrição
+#### 3.2 Ator Principal
+#### 3.3 Fluxo de Eventos
+##### 3.3.1 Fluxo Básico
+##### 3.3.2 Fluxos Alternativos
+##### 3.3.3 Fluxo de Exceção
+#### 3.4 Condições Prévias
+#### 3.5 Condições Posteriores
+#### 3.6 Regras de negócio
 
 ### 19. UC19 - Ver Issues
 
