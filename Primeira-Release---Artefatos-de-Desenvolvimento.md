@@ -5,6 +5,6 @@
 * [Diagrama de Casos de Uso]()
 * [Diagrama de Classes]()
 * [Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/Falko-2017.2/wiki/Especificação-dos-Casos-de-Uso)
-* [Especificação dos Casos de Teste]()
+* [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
 * [Relatório de Casos de Teste]()
 * [Protótipo de Alta Fidelidade]()
