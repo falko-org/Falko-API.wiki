@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 02/09/2017 | 0.1| Criação do documento | Pedro Kelvin |
-04/09/2017 | 0.1.1| Inserção do caso de uso integrar Github | Daniel Oda |
+04/09/2017 | 0.2| Inserção do caso de uso integrar Github | Daniel Oda |
 
 ### 1. UC01 - Manter Usuário
 
