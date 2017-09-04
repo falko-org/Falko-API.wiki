@@ -22,54 +22,54 @@ Gerente
 
 O fluxo básico inicia quando o gerente de projetos deseja realizar o cadastro no sistema.
 
-1-O gerente opta pelo botão "Nova conta". [FA01] [FA02]
-2-A página destinada ao cadastro de usuário requer o preenchimento dos campos : Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email.[FE01][FE02][FE03][FE04][FE05]
-3-O gerente preenche os campos.
-4-O sistema valida os campos.
-5-O cadastro é finalizado.
+1. O gerente opta pelo botão "Nova conta". [FA01] [FA02]
+2. A página destinada ao cadastro de usuário requer o preenchimento dos campos : Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email.[FE01][FE02][FE03][FE04][FE05]
+3. O gerente preenche os campos.
+4. O sistema valida os campos.
+5. O cadastro é finalizado.
 
 ##### 1.3.2 Fluxos Alternativos
 
-[FA01] Esse Fluxo inicia no momento em que o gerente decide alterar seu cadastro. 
+#####[FA01] Esse Fluxo inicia no momento em que o gerente decide alterar seu cadastro. 
 
-1- Gerente seleciona a opção “alterar cadastro”
-2- O gerente é direcionado à página de cadastro de usuário, em que estão dispostos todos os campos para edição. 
-3-O gerente altera as informações desejadas.
-4-O sistema realiza a validação das alterações.
-5-O cadastro é atualizado com sucesso.
+1. Gerente seleciona a opção “alterar cadastro”
+2. O gerente é direcionado à página de cadastro de usuário, em que estão dispostos todos os campos para edição. 
+3. O gerente altera as informações desejadas.
+4. O sistema realiza a validação das alterações.
+5. O cadastro é atualizado com sucesso.
 
-[FA02] Esse Fluxo inicia com a decisão do gerente de excluir o seu cadastro. 
+#####[FA02] Esse Fluxo inicia com a decisão do gerente de excluir o seu cadastro. 
 
-1- O gerente acessa a botão “ver perfil”.
-2- Na página do seu perfil seleciona a opção “excluir conta”.
-3- O gerente confirma a exclusão.
-4- O cadastro do gerente é excluído com sucesso.
+1. O gerente acessa a botão “ver perfil”.
+2. Na página do seu perfil seleciona a opção “excluir conta”.
+3. O gerente confirma a exclusão.
+4. O cadastro do gerente é excluído com sucesso.
 
 ##### 1.3.3 Fluxo de Exceção
 
-[FE01] Validação de Nome.
+#####[FE01]Validação de Nome.
 
 No passo 3  referente ao fluxo básico o gerente informa o nome de forma inválida ou não preenche. O sistema apresenta mensagem informando o erro e insiste o preenchimento exibindo o campo em branco novamente. 
 
-[FE02] Validação de Endereço.
+#####[FE02]Validação de Endereço.
 
 No passo 3 do fluxo básico o gerente não preenche o campo de endereço. O sistema apresenta uma mensagem informando o erro e exibe o campo em branco novamente para que ele possa preencher novamente. 
 
-[FE03] Validação de Telefone.
+#####[FE03]Validação de Telefone.
 
 No passo 3 do fluxo básico o gerente informa o telefone de forma inválida ou não preenche. O sistema mostra mensagem de erro e apresenta o campo vazio para que seja preenchido novamente.
 
-[FE04] Validação de Empresa/Organização
+#####[FE04]Validação de Empresa/Organização
 
 No passo 3 do fluxo básico o gerente preenche o campo relativo à Empresa/Organização de forma inválida ou não preenche. O sistema apresenta mensagem de erro e retorna o campo vazio para que possa ser informado novamente. sso 3.
 
-[FE05] Validação data de Nascimento.
+#####[FE05]Validação data de Nascimento.
 
 No passo 3 do fluxo básico o gerente fornece uma data de nascimento inválida ou não fornece. O sistema informa o erro e limpa o campo para que seja preenchido mais uma vez.
 
 #### 1.4 Condições Prévias
 
-1.4.1 Logar no Sistema
+##### 1.4.1 Logar no Sistema
 
 Estar logado no sistema como gerente de projetos.
 
