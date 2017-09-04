@@ -4,6 +4,7 @@
 --------- | ------ | ------- | -------
 02/09/2017 | 0.1| Criação do documento | Pedro Kelvin |
 04/09/2017 | 0.2| Inserção do caso de uso integrar Github | Daniel Oda |
+04/09/2017 | 0.3| Inserção do caso de uso listar integrantes | Daniel Oda |
 
 ### 1. UC01 - Manter Usuário
 
@@ -58,9 +59,9 @@ de informações sobre repositórios específicos.
   5. O sistema apresenta mensagem confirmando o sucesso da operação. [ME01]
   6. O caso de uso é encerrado.
 
-##### 7.2.1 Fluxos de Exceção 
+##### 7.3.1 Fluxos de Exceção [FE01]
 1. O usuário solicita a integração com conta do Github. 
-2. O sistema apresenta mensagem de erro notificando o usuário. [FE01] [ME02]
+2. O sistema apresenta mensagem de erro notificando o usuário. [ME02]
 3. O caso de uso é encerrado.
 
 #### 7.4 Condições Prévias
@@ -71,9 +72,39 @@ de informações sobre repositórios específicos.
 
 1. Os dados dos repositórios desejados foram recebidos e validados.
 
-#### 7.5. Mensagens
+#### 7.6 Mensagens
 1. [ME01] - “Conta integrada com sucesso”.
 2. [ME02] - “Falha ao integrar conta com Github”.
+
+### UC08 - Listar Integrantes
+
+#### 8.1 Breve Descrição
+Este caso de uso permite ao usuário listar os integrantes de cada projeto.
+
+#### 8.2 Ator Principal
+  1. Gerente
+
+#### 8.3 Fluxo de Eventos
+  1. O usuário acessa a página do projeto no Falko.
+  2. O usuário solicita a listagem de todos os integrantes do projeto. [FE01] [ME01]
+  4. O sistema lista os integrantes.
+  5. O caso de uso é encerrado.
+
+##### 8.3.1 Fluxos de Exceção [FE01]
+1. O usuário solicita a listagem do todos os integrantes do projeto.
+2. O sistema apresenta mensagem de erro notificando o usuário. [ME01]
+3. O caso de uso é encerrado.
+
+#### 8.4 Condições Prévias
+
+1. O usuário deve estar cadastrado e em sessão ativa.
+
+#### 8.5 Condições Posteriores
+
+1. Todos os integrantes do projeto devem estar listados na tela.
+
+#### 8.6 Mensagens
+1. [ME01] - “Falha na listagem de integrantes”.
 
 ### 19. UC19 - Ver Issues
 
