@@ -82,7 +82,7 @@ Um gerente já cadastrado será deletado.
 
 #### 1.6 Regras de negócio
 
-## 1.6.1 Criar Gerente
+#### 1.6.1 Criar Gerente
 
 | Campo | Formato | Obrigatoriedade | Valor |
 | --- | --- | --- | --- |
