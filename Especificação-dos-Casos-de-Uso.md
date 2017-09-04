@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 02/09/2017 | 0.1| Criação do documento | Pedro Kelvin |
+04/09/2017 | 0.1.1| Inserção do caso de uso integrar Github | Daniel Oda |
 
 ### 1. UC01 - Manter Usuário
 
@@ -39,6 +40,40 @@
 #### 3.4 Condições Prévias
 #### 3.5 Condições Posteriores
 #### 3.6 Regras de negócio
+
+### 7. UC07 - Integrar Github
+
+#### 7.1 Breve Descrição
+Este caso de uso permite ao usuário integrar sua conta no Falko com uma conta do Github para a obtenção
+de informações sobre repositórios específicos.
+
+#### 7.2 Ator Principal
+  1. Gerente
+ 
+#### 7.3 Fluxo de Eventos
+  1. O usuário acessa a página home do Falko.
+  2. O usuário solicita a integração com conta do Github. [FE01] [ME02]
+  3. O usuário solicita o recebimento dos dados para o sistema.
+  4. O sistema valida os dados recebidos.
+  5. O sistema apresenta mensagem confirmando o sucesso da operação. [ME01]
+  6. O caso de uso é encerrado.
+
+##### 7.2.1 Fluxos de Exceção 
+1. O usuário solicita a integração com conta do Github. 
+2. O sistema apresenta mensagem de erro notificando o usuário. [FE01] [ME02]
+3. O caso de uso é encerrado.
+
+#### 7.4 Condições Prévias
+
+1. O usuário deve estar cadastrado e em sessão ativa.
+
+#### 7.5 Condições Posteriores
+
+1. Os dados dos repositórios desejados foram recebidos e validados.
+
+#### 7.5. Mensagens
+1. [ME01] - “Conta integrada com sucesso”.
+2. [ME02] - “Falha ao integrar conta com Github”.
 
 ### 19. UC19 - Ver Issues
 
