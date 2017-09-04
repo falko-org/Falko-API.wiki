@@ -3,8 +3,9 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 02/09/2017 | 0.1| Criação do documento | Pedro Kelvin |
-04/09/2017 | 0.2| Inserção do caso de uso integrar Github | Daniel Oda |
-04/09/2017 | 0.3| Inserção do caso de uso listar integrantes | Daniel Oda |
+04/09/2017 | 0.2| Inserção dos casos de uso integrar Github, exibir métricas e listar integrantes | Daniel Oda |
+
+
 
 ### 1. UC01 - Manter Usuário
 
@@ -105,6 +106,41 @@ Este caso de uso permite ao usuário listar os integrantes de cada projeto.
 
 #### 8.6 Mensagens
 1. [ME01] - “Falha na listagem de integrantes”.
+
+### UC09 - Exibir Métricas
+
+#### 9.1 Breve Descrição
+Este caso de uso permite que o usuário seja capaz de visualizar métricas referentes ao um repositório específico.
+
+#### 9.2 Ator Principal
+  1. Gerente
+
+#### 9.3 Fluxo de Eventos
+  1. O usuário acessa a página do projeto.
+  2. O usuário seleciona a opção de EXIBIR MÉTRICAS.  [FE01]
+  3. O sistema realiza a leitura dos dados referentes ao repositório.
+  4. O sistema reliza o cálculo das métricas.   [ME01]
+  5. As métricas são exibidas na tela.
+  6. O caso de uso é encerrado.
+
+##### 9.2.1 Fluxos de Exceção
+1. O usuário solicita a exibição das métricas do projeto.
+2. O sistema apresenta mensagem de erro notificando o usuário. [ME02]
+3. O caso de uso é encerrado.
+
+#### 9.4 Condições Prévias
+
+1. O usuário deve estar cadastrado e em sessão ativa.
+2. O usuário deve possuir um repositório integrado ao Falko.
+
+#### 9.5 Condições Posteriores
+
+1. As métricas são exibidas na tela com sucesso.
+
+#### 9.5. Mensagens
+1. [ME01] - “Métricas Calculadas”.
+2. [ME02] - “Falha no cálculo das métricas”.
+
 
 ### 19. UC19 - Ver Issues
 
