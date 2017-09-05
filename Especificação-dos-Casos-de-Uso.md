@@ -320,16 +320,39 @@ Este caso de uso permite que o usuário seja capaz de visualizar métricas refer
 
 
 ### 19. UC19 - Ver Issues
-
 #### 19.1 Breve Descrição
+É responsável pela visualização de Issues atribuídas ao projeto que se está visualizando.
+
 #### 19.2 Ator Principal
+
+Gerente do projeto.
+
 #### 19.3 Fluxo de Eventos
+
 ##### 19.3.1 Fluxo Básico
+Esse caso se inicia quando o Gerente ou o Desenvolvedor deseja visualizar uma Issue.
+
+1- O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+2- Após o primeiro passo ele seleciona a opção “Issues”.<br />
+3- Seleciona a opção “Ver Issues”.<br />
+4- O sistema lista as Issues do projeto.<br />
+
 ##### 19.3.2 Fluxos Alternativos
+[FA01] Esse fluxo se inicia quando o usuário quer visualizar uma Issue vazia.
+
+1- O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+2- Após o primeiro passo ele seleciona a opção “Issues”.<br />
+3- Seleciona a opção “Ver Issues”.<br />
+4- O sistema retorna uma página uma página vazia informando “Não há Issues”.<br />
+
 ##### 19.3.3 Fluxo de Exceção
-#### 19.4 Condições Prévias
-#### 19.5 Condições Posteriores
-#### 19.6 Regras de negócio
+Não se aplica.
+##### 19.4 Condições Prévias
+Selecionar um determinado projeto para acessar.
+##### 19.5 Condições Posteriores
+Visualização de uma Issue.
+##### 19.6 Regras de negócio
+Não se aplica.
 
 ### 20. UC20 - Atribuir Issues
 
