@@ -13,13 +13,15 @@ docker pull imagemDesejada
 
 ## 2.2. Como Listar Imagens Existentes (localmente)
 ```
+docker images
 ```
 
 ## 2.3. Como Excluir Imagens
 ```
+
 ```
 
-## 2.4. Como Subir um Container
+## 2.4. Como Subir o Container
 ```
 ```
 
