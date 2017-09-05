@@ -5,6 +5,7 @@
 04/09/2017 | 0.1| Criação do Documento | Daniel Oda |
 04/09/2017 | 0.2| Inserção casos de Uso : Manter Usuário| Adrianne Alves |
 04/09/2017 | 0.3| Inserção casos de Uso : Listar Projetos| Adrianne Alves |
+05/09/2017 | 0.4| Inserção casos de Uso : Ver Problemas| Adrianne Alves |
 
 ## UC 01- Manter Usuário
 
@@ -153,6 +154,28 @@
 4. Dados Necessários:
 
 <p aling="justify"> nome do projeto </p>
+
+##  UC03 - Ver Problemas
+
+#### TC 01 - Erro no login 
+
+1. Descrição:
+
+<p aling="justify"> Este Caso de Teste verificará se o gerente possui cadastro no sistema</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O usuário deve estar na página de login e optar pela opção “Entrar”</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> Apenas o gerente de projetos cadastrado poderá visualizar os projetos listados com os problemas referentes a cada um </p>
+
+4. Dados Necessários:
+
+<p aling="justify"> login, senha </p>
+
+
 
 
 ### 7. UC07 - Integrar Github
