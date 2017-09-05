@@ -3,6 +3,117 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 04/09/2017 | 0.1| Criação do documento | Daniel Oda |
+04/09/2017 | 0.2| Inserção casos de Uso : Manter usuário| Adrianne Alves |
+
+# UC 01- Manter Usuário
+
+## TC 01 - Cadastrar gerente com sucesso
+
+1. Descrição:
+
+<p aling="justify"> Este Caso de Teste verificará se o gerente foi cadastrado no sistema corretamente</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O usuário deve estar na página de login e optar pela inserção de um novo cadastro</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> Apenas o gerente de projetos cadastrado poderá inserir projetos ou sincronizar com o github, assim como realizar a alteração ou descarte do seu perfil, visualização das informações sobre os projetos a serem gerenciados (issues, sprints, rendimento) e quaisquer outras atividades na plataforma. </p>
+
+4. Dados Necessários:
+
+<p aling="justify"> Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email. </p>
+
+## TC 02 - Falha ao cadastrar gerente
+
+1. Descrição:
+
+<p aling="justify"> Esse teste será responsável por verificar se houve insucesso no cadastro do gerente</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve solicitar o cadastro mas já possuir cadastro na plataforma ou fornecer algum campo inválido ou vazio</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O sistema indica a ocorrência do erro salientando os campos inválidos sem sair da página de cadastro.</p>
+
+4. Dados Necessários:
+
+<p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email. </p>
+
+## TC 03 - Editar perfil do professor com sucesso
+
+1. Descrição:
+
+<p aling="justify"> Esse teste verificará se foi possível editar o perfil de um gerente.</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve solicitar o cadastro, preencher todos os campos de maneira válida e finalizar o cadastro.</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> A alteração no perfil do gerente é feita com sucesso e ele é direcionado para uma página de visualização do perfil.</p>
+
+4. Dados Necessários:
+
+<p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email. </p>
+
+## TC 04 -Falha na alteração do perfil do gerente
+
+1. Descrição:
+
+<p aling="justify"> Este caso de teste irá detectar insucesso no processo de alteração dos dados do perfil do gerente</p>
+
+2. Pré-Condições:
+
+<p aling="justify">O gerente deve clicar em editar perfil e preencher os dados solicitados nos campos de maneira inválida ou não informá-los.</p>
+
+3. Pós-Condições:
+
+<p aling="justify">O sistema apresentará mensagem de erro mostrando os campos cujo preenchimento foi inválido e aguardará que o usuário preencha-os novamente e submeta a alteração.</p>
+
+4. Dados Necessários:
+
+<p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email.</p>
+
+## TC 05 -Deletar cadastro do aluno com sucesso
+
+1. Descrição:
+
+<p aling="justify"> Este caso de uso identificará sucesso em tentativas de exclusão do perfil pelo gerente.</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve estar logado em sua conta para solicitar a exclusão e confirmar a sua senha através de uma caixa de diálogo apresentada.</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O sistema informa que o cadastro do gerente foi deletado com sucesso e o redireciona para a página principal.</p>
+
+4. Dados Necessários:
+
+<p aling="justify">Senha</p>
+
+## TC 06 - Falha ao deletar o cadastro do gerente
+
+1. Descrição:
+
+<p aling="justify">Este caso de teste detecta insucesso na tentativa de deletar cadastro do gerente</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve estar logado no sistema, em sua página de perfil e no momento de confirmar a senha para exclusão da conta preencher de modo inválido a senha.</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O sistema apresenta uma mensagem informando que não foi possível deletar a conta do gerente e o redireciona à página de perfil.</p>
+
+4. Dados Necessários:
+
+<p aling="justify">Senha</p>
 
 
 ### 7. UC07 - Integrar Github
