@@ -5,9 +5,9 @@
 04/09/2017 | 0.1| Criação do documento | Daniel Oda |
 04/09/2017 | 0.2| Inserção casos de Uso : Manter usuário| Adrianne Alves |
 
-# UC 01- Manter Usuário
+## UC 01- Manter Usuário
 
-## TC 01 - Cadastrar gerente com sucesso
+#### TC 01 - Cadastrar gerente com sucesso
 
 1. Descrição:
 
@@ -43,7 +43,7 @@
 
 <p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email. </p>
 
-## TC 03 - Editar perfil do professor com sucesso
+#### TC 03 - Editar perfil do professor com sucesso
 
 1. Descrição:
 
@@ -61,7 +61,7 @@
 
 <p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email. </p>
 
-## TC 04 -Falha na alteração do perfil do gerente
+#### TC 04 -Falha na alteração do perfil do gerente
 
 1. Descrição:
 
@@ -79,7 +79,7 @@
 
 <p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email.</p>
 
-## TC 05 -Deletar cadastro do aluno com sucesso
+#### TC 05 -Deletar cadastro do aluno com sucesso
 
 1. Descrição:
 
@@ -97,7 +97,7 @@
 
 <p aling="justify">Senha</p>
 
-## TC 06 - Falha ao deletar o cadastro do gerente
+#### TC 06 - Falha ao deletar o cadastro do gerente
 
 1. Descrição:
 
