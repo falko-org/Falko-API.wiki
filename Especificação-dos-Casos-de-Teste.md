@@ -2,8 +2,9 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
-04/09/2017 | 0.1| Criação do documento | Daniel Oda |
-04/09/2017 | 0.2| Inserção casos de Uso : Manter usuário| Adrianne Alves |
+04/09/2017 | 0.1| Criação do Documento | Daniel Oda |
+04/09/2017 | 0.2| Inserção casos de Uso : Manter Usuário| Adrianne Alves |
+04/09/2017 | 0.3| Inserção casos de Uso : Listar Projetos| Adrianne Alves |
 
 ## UC 01- Manter Usuário
 
