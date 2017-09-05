@@ -18,16 +18,20 @@ docker images
 
 ## 2.3. Como Excluir Imagens
 ```
-
+docker rmi -f idDaimagem
 ```
 
 ## 2.4. Como Subir o Container
 ```
+docker build . 
 ```
 
 ## 2.5. Como Listar Containers
 ```
+docker ps
 ```
+
 ## 2.6. Como Excluir Containers
 ```
+docker rm -f idDoContainer
 ```
