@@ -8,6 +8,7 @@
 04/09/2017 | 0.4| Inserção do caso de uso Listar Projetos | Adrianne Alves |
 05/09/2017 | 0.5| Inserção do caso de uso Ver problemas | Adrianne Alves |
 05/09/2017 | 0.6| Inserção do caso de uso Ver Issue | Pedro Kelvin |
+05/09/2017 | 0.7| Inserção do caso de uso Revisar Sprint | Matheus Roberto |
 
 ### 1. UC01 - Manter Usuário
 
@@ -319,6 +320,44 @@ Este caso de uso permite que o usuário seja capaz de visualizar métricas refer
 1. [ME01] - “Métricas Calculadas”.
 2. [ME02] - “Falha no cálculo das métricas”.
 
+### 16. UC16 - Revisar
+
+#### 16.1 Breve Descrição
+
+O usuário terá à sua disposição a possibilidade de revisar uma sprint, visualizando informações sobre o desempenho da equipe, a fim de detectar possíveis problemas e comportamentos que tenham sido produtivos para a equipe.
+
+#### 16.2 Ator Principal
+
+1. Gerente
+
+#### 16.3 Fluxo de Eventos
+
+##### 16.3.1 Fluxo Básico
+
+1. O usuário acessa a página do projeto.
+2. O usuário seleciona a opção de sprints.
+3. O usuário acessa a sprint desejada.
+4. O usuário seleciona a opção de revisar sprint.
+
+##### 16.3.2 Fluxo Alternativo
+
+# [FA01] Este fluxo ocorre quando o usuário que acessar a opção de sprints e não existe sprints.
+
+1. O usuário acessa a página do projeto.
+2. O usuário seleciona a opção de sprints.
+3. O sistema irá informar que não existe sprint ("Não há sprints registradas").
+
+##### 16.3.3 Fluxo de Exceção
+
+Não se aplica.
+
+#### 16.4 Condições Prévias
+
+Selecionar um determinado projeto e uma determinada sprint para acessar.
+
+#### 16.5 Condições Posteriores
+
+Vizualização da sprint.
 
 ### 19. UC19 - Ver Issues
 #### 19.1 Breve Descrição
