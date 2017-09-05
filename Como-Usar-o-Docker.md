@@ -16,7 +16,7 @@ git clone https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd
 git clone https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd
 ```
 
-## 2.3. Em AMBOS os Repositórios, Entre na Branch <i>docker_environment</i>
+## 2.3. No Repositório de BackEnd, Entre na Branch <i>docker_environment</i>
 ```
 git checkout docker_environment
 ```
