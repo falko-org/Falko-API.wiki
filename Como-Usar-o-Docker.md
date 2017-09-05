@@ -5,33 +5,59 @@
 ## 1.2. Docker Compose
 * Faça o download e instalação do Docker Compose seguindo as instruções do [site oficial](https://docs.docker.com/compose/install/#master-builds).
 
-# 2. Utilização
-## 2.1. Como "Baixar" Uma Imagem
+# 2. Como Setar o Ambiente
+## 2.1. Clone o Repositório do BackEnd
+```
+git clone https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd
+```
+
+## 2.2. Clone o Repositório do FrontEnd
+```
+git clone https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd
+```
+
+## 2.3. Em AMBOS os Repositórios, Entre na Branch <i>docker_environment</i>
+```
+git checkout docker_environment
+```
+
+## 2.4. Construa os Containers
+```
+docker-compose build
+```
+
+## 2.5. Suba os Containers
+```
+docker-compose up
+```
+
+# 3. Comandos Úteis
+## 3.1. Como "Baixar" Uma Imagem
 ```
 docker pull imagemDesejada
 ```
 
-## 2.2. Como Listar Imagens Existentes (localmente)
+## 3.2. Como Listar Imagens Existentes (localmente)
 ```
 docker images
 ```
 
-## 2.3. Como Excluir Imagens
+## 3.3. Como Excluir Imagens
 ```
 docker rmi -f idDaimagem
 ```
 
-## 2.4. Como Subir o Container
+## 3.4. Como Subir o Container
 ```
 docker build . 
 ```
 
-## 2.5. Como Listar Containers
+## 3.5. Como Listar Containers
 ```
 docker ps
 ```
 
-## 2.6. Como Excluir Containers
+## 3.6. Como Excluir Containers
 ```
 docker rm -f idDoContainer
 ```
