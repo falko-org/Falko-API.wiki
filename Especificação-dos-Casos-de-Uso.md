@@ -6,7 +6,7 @@
 04/09/2017 | 0.2| Inserção dos casos de uso integrar Github, exibir métricas e listar integrantes | Daniel Oda |
 04/09/2017 | 0.3| Inserção do caso de uso Manter Usuário | Adrianne Alves |
 04/09/2017 | 0.4| Inserção do caso de uso Listar Projetos | Adrianne Alves |
-04/09/2017 | 0.5| Inserção do caso de uso Ver problemas | Adrianne Alves |
+05/09/2017 | 0.5| Inserção do caso de uso Ver problemas | Adrianne Alves |
 
 ### 1. UC01 - Manter Usuário
 
