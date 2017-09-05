@@ -333,7 +333,7 @@ Gerente do projeto.
 ##### 19.3.1 Fluxo Básico
 Esse caso se inicia quando o Gerente ou o Desenvolvedor deseja visualizar uma Issue.
 
-1- O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+1- O Gerente seleciona o projeto que ele deseja avaliar.<br />
 2- Após o primeiro passo ele seleciona a opção “Issues”.<br />
 3- Seleciona a opção “Ver Issues”.<br />
 4- O sistema lista as Issues do projeto.<br />
@@ -341,7 +341,7 @@ Esse caso se inicia quando o Gerente ou o Desenvolvedor deseja visualizar uma Is
 ##### 19.3.2 Fluxos Alternativos
 [FA01] Esse fluxo se inicia quando o usuário quer visualizar uma Issue vazia.
 
-1- O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+1- O Gerente seleciona o projeto que ele deseja avaliar.<br />
 2- Após o primeiro passo ele seleciona a opção “Issues”.<br />
 3- Seleciona a opção “Ver Issues”.<br />
 4- O sistema retorna uma página uma página vazia informando “Não há Issues”.<br />
