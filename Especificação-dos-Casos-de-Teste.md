@@ -25,7 +25,7 @@
 
 <p aling="justify"> Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email. </p>
 
-## TC 02 - Falha ao cadastrar gerente
+#### TC 02 - Falha ao cadastrar gerente
 
 1. Descrição:
 
@@ -114,6 +114,44 @@
 4. Dados Necessários:
 
 <p aling="justify">Senha</p>
+
+##  UC02 - Listar projetos
+
+#### TC 01 - Erro no login 
+
+1. Descrição:
+
+<p aling="justify"> Este Caso de Teste verificará se o gerente possui cadastro no sistema</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O usuário deve estar na página de login e optar pela opção “Entrar”</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> Apenas o gerente de projetos cadastrado poderá visualizar os projetos a serem listados </p>
+
+4. Dados Necessários:
+
+<p aling="justify"> login, senha </p>
+
+#### TC 02 - Pesquisar projeto
+
+1. Descrição:
+
+<p aling="justify"> Este Caso de Teste verificará se o sistema responde à pesquisa corretamente</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O usuário deve estar logado e solicitar a opção “pesquisar”</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> Apenas se a pesquisa for válida, ou seja, compreender apenas caracteres válidos, será retornado o projeto pesquisado </p>
+
+4. Dados Necessários:
+
+<p aling="justify"> nome do projeto </p>
 
 
 ### 7. UC07 - Integrar Github
