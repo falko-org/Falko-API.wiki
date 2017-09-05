@@ -164,14 +164,60 @@ Ao final do caso de uso:
 ### 3. UC03 - Ver Problemas
 
 #### 3.1 Breve Descrição
+
+Essa funcionalidade proporcionará a apresentação de problemas existentes nos projetos acompanhados pelo gerente de projeto por meio da apresentação de métricas em estado alarmante, de maneira que culminará na filtragem dos problemas a serem apresentados primeiramente na Dashboard.
+
 #### 3.2 Ator Principal
+
+Gerente
+
 #### 3.3 Fluxo de Eventos
+
 ##### 3.3.1 Fluxo Básico
+
+O fluxo básico inicia quando o gerente de projetos realiza o login na plataforma.
+
+1. O gerente abre a aplicação e preenche os campos de login e senha.
+2. O sistema valida os campos preenchidos.
+3. O gerente seleciona a opção “Entrar”.
+4. O sistema abre a página de visão geral de projetos ou Dashboard, listando todos os relacionados ao usuário logado. [FA01] [FA02] 
+5. O projetos com problemas compõem os primeiros projetos listados.
+
 ##### 3.3.2 Fluxos Alternativos
+
+##### [FA01] Este Fluxo inicia no momento em que o gerente decide configurar a ordem de visualização
+
+1. O gerente seleciona a opção “configurações”.
+2. O gerente é direcionado à página de configurações com a opção de ordenar os projetos da dashboard por : problema, data de criação, sprint perto do fim. 
+3. O usuário seleciona uma das opções no combo box. 
+4. A página da dashboard é aberta com a ordem escolhida.
+
 ##### 3.3.3 Fluxo de Exceção
+
+##### [FE02] Validação de login.
+
+No passo 1  referente ao fluxo básico o gerente informa o login de maneira inválida ou não preenche. O sistema apresenta uma mensagem de erro e limpa o campo a fim de que o usuário repita o preenchimento.  
+
+##### [FE02] Validação de senha.
+
+No passo 1 do fluxo básico o gerente não preenche o campo de senha ou informa uma senha inválida. O sistema apresenta uma mensagem informando o erro e exibe o campo em branco novamente para que ele possa preencher novamente. 
+
 #### 3.4 Condições Prévias
+
+O gerente deve estar logado no sistema.
+
 #### 3.5 Condições Posteriores
+
+Ao final do caso de uso:
+
+1. O gerente terá acesso às informações da Dashboard de acordo à opção de ordenação escolhida.
+
 #### 3.6 Regras de negócio
+
+| Campo | Formato | Obrigatoriedade | Valor |
+| --- | --- | --- | --- |
+| Login | String de 5 a 10 caracteres | Sim |    |
+| Senha | String 5 a 8 caracteres | Sim |    |
 
 ### 7. UC07 - Integrar Github
 
