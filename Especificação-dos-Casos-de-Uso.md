@@ -341,7 +341,7 @@ O usuário terá à sua disposição a possibilidade de revisar uma sprint, visu
 
 ##### 16.3.2 Fluxo Alternativo
 
-#####[FA01] Este fluxo ocorre quando o usuário que acessar a opção de sprints e não existe sprints.
+##### [FA01] Este fluxo ocorre quando o usuário que acessar a opção de sprints e não existe sprints.
 
 1. O usuário acessa a página do projeto.
 2. O usuário seleciona a opção de sprints.
