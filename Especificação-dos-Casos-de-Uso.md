@@ -5,7 +5,7 @@
 02/09/2017 | 0.1| Criação do documento | Pedro Kelvin |
 04/09/2017 | 0.2| Inserção dos casos de uso integrar Github, exibir métricas e listar integrantes | Daniel Oda |
 04/09/2017 | 0.3| Inserção do caso de uso Manter Usuário | Adrianne Alves |
-
+04/09/2017 | 0.4| Inserção do caso de uso Listar Projetos | Adrianne Alves |
 
 ### 1. UC01 - Manter Usuário
 
@@ -98,14 +98,68 @@ Um gerente já cadastrado será deletado.
 ### 2. UC02 - Listar projetos
 
 #### 2.1 Breve Descrição
+
+Esta funcionalidade compreende a listagem de todos  os projetos relacionados à um gerente, de maneira a representar uma visão geral da situação destes diante do processo de análise da produtividade das equipes. Além disso, essa funcionalidade proporcionará ao gerente a oportunidade de pesquisar um projeto específico.  
+
 #### 2.2 Ator Principal
+
+Gerente
+
 #### 2.3 Fluxo de Eventos
-##### 1.3.1 Fluxo Básico
-##### 1.3.2 Fluxos Alternativos
-##### 1.3.3 Fluxo de Exceção
+
+##### 2.3.1 Fluxo Básico
+
+O fluxo básico inicia quando o gerente de projetos realiza o login na plataforma.
+
+1. O gerente abre a aplicação e preenche os campos de login e senha.
+2. O sistema valida os campos preenchidos.
+3. O gerente seleciona a opção “Entrar”.
+4. O sistema abre a página de visão geral de projetos, listando todos os relacionados ao usuário logado. [FA01] [FA02] 
+
+##### 2.3.2 Fluxos Alternativos
+
+##### [FA01] Este Fluxo inicia no momento em que o gerente decide visualizar um dos projetos listados
+
+1. O gerente seleciona a o nome correspondente ao bloco de dados do projeto escolhido.
+2. O gerente é direcionado à página com informações detalhadas do projeto escolhido e visualiza : Membros do projeto, informações sobre commits feitos por cada um, issues resolvidas, métricas de desempenho do projeto - Burndown, velocity, Earned Value Management (EVM).
+3. Usuário visualiza as informações desejadas com sucesso. 
+
+##### [FA02] Esse Fluxo inicia com a decisão do gerente de realizar a pesquisa por um projeto dentre os listados . 
+
+1. O gerente acessa  o campo “pesquisar projeto”.
+2. O gerente preenche o campo com o nome do projeto desejado.
+3. O projeto pesquisado aparece na página de pesquisa, se existir, senão aparecem os projetos relacionados.
+4. O gerente visualiza o projeto procurado.
+
+##### 2.3.3 Fluxo de Exceção
+
+##### [FE01] Validação de login.
+
+No passo 1  referente ao fluxo básico o gerente informa o login de maneira inválida ou não preenche. O sistema apresenta uma mensagem de erro e limpa o campo a fim de que o usuário repita o preenchimento.  
+
+##### [FE02] Validação de senha.
+
+No passo 1 do fluxo básico o gerente não preenche o campo de senha ou informa uma senha inválida. O sistema apresenta uma mensagem informando o erro e exibe o campo em branco novamente para que ele possa preencher novamente. 
+
 #### 2.4 Condições Prévias
+
+O gerente deve estar logado no sistema.
+
 #### 2.5 Condições Posteriores
+
+Ao final do caso de uso:
+
+1. O gerente terá acesso às informações gerais sobre os projetos. 
+2. O gerente terá acesso à um projeto específico.
+
 #### 2.6 Regras de negócio
+
+#### 2.6.1 Logar no Sistema
+
+| Campo | Formato | Obrigatoriedade | Valor |
+| --- | --- | --- | --- |
+| Login | String de 5 a 10 caracteres | Sim |    |
+| Senha | String 5 a 8 caracteres | Sim |    |
 
 ### 3. UC03 - Ver Problemas
 
