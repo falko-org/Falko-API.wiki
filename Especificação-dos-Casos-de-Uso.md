@@ -11,6 +11,8 @@
 05/09/2017 | 0.7| Inserção do caso de uso Revisar Sprint | Matheus Roberto |
 06/09/2017 | 0.8| Inserção do caso de uso Avisar Usuário, Planejar e Acompanhar Revisão | Vinícius Cantuária |
 06/09/2017 | 0.9| Inserção do caso de uso Retrospectiva da Sprint | Matheus Roberto |
+06/09/2017 | 0.10| Inserção do caso de uso Planejar Sprint | Matheus Roberto |
+
 
 ### 1. UC01 - Manter Usuário
 
@@ -466,7 +468,46 @@ Visualização da retrospectiva de todas as sprints.
 | Ponto negativo | String 5 a 1000  caracteres | Não |    |
 | Melhoria | String 5 a 1000  caracteres | Não |    | |
 
-Vizualização da sprint.
+### 18. UC18 - Planejar
+
+#### 18.1 Breve Descrição
+
+O aplicativo realiza um planejamento com base nas sprints passadas do projeto, sugerindo os pontos que a equipe deve pegar e as issues que ficaram pendentes.
+
+#### 18.2 Ator Principal
+
+1. Gerente
+
+#### 18.3 Fluxo de Eventos
+
+##### 18.3.1 Fluxo Básico
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a opção planejar.
+4. Selecionar issues desejadas para a sprint.
+5. O sistema irá sugerir quais issues são mais adequadas para uma sprint, de acordo com a pontuação feita em sprints anteriores e com as issues pendentes.
+
+##### 18.3.2 Fluxo Alternativo
+
+Não se aplica.
+
+##### 18.3.3 Fluxo de Exceção
+
+Não se aplica.
+
+#### 18.4 Condições Prévias
+
+Ter um usuário cadastrado.
+
+#### 18.5 Condições Posteriores
+
+Criação de uma sprint.
+
+#### 18.6 Regras de modelo
+
+Não se aplica
+
 
 ### 19. UC19 - Ver Issues
 #### 19.1 Breve Descrição
