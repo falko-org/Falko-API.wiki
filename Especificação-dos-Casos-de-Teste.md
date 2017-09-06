@@ -6,6 +6,7 @@
 04/09/2017 | 0.2| Inserção casos de Uso : Manter Usuário| Adrianne Alves |
 04/09/2017 | 0.3| Inserção casos de Uso : Listar Projetos| Adrianne Alves |
 05/09/2017 | 0.4| Inserção casos de Uso : Ver Problemas| Adrianne Alves |
+06/09/2017 | 0.5| Inserção dos casos de Uso 19,20 e 21 | Pedro Kelvin |
 
 ## UC 01- Manter Usuário
 
@@ -178,116 +179,181 @@
 
 
 
-### 7. UC07 - Integrar Github
+## UC07 - Integrar Github
 
 #### TCXX - Github integrado com sucesso.
 
-##### 7.1 Descrição
+1.Descrição
 
 O sistema realiza a coleta de dados de repositórios de uma conta Github específica.
 
-##### 7.2 Pré-Condições
+2.Pré-Condições
  
 O cliente deve estar logado e deve informar o email e a senha utilizados no cadastro do Github do qual se deseja as informações dos repositórios.
 
-##### 7.3 Pós-Condições
+3.Pós-Condições
 
 O cliente consiguirá atribuir os repositórios a projetos onde ele sera capaz de acompanhar métricas, fazer a gestão de sprints e atribuir funcionários.
 
-##### 7.4 Dados necessários
+4.Dados necessários
 
 Email e senha do cadastro no Github.
 
 #### TCXX - Falha ao integrar com Github
 
-##### 7.5 Descrição
+1.Descrição
 
 O sistema não consgue realizar a obtenção de dados dos repositórios Github.
 
-##### 7.6 Pré-Condições
+2.Pré-Condições
  
 O cliente deve estar logado e deve informar o email e a senha diferentes das que constam no cadastro do Github do qual se deseja as informações dos repositórios.
 
-##### 7.7 Pós-Condições
+3.Pós-Condições
 
 O cliente receberá a mensagem lhe informando de que houve um erro no login do Github.
 
-##### 7.8 Dados necessários
+4.Dados necessários
 
 Email e senha do cadastro no Github.
 
-### 8. UC08 Listar Integrantes
+## UC08 Listar Integrantes
 
 #### TCXX - Lista de funcionários exibida com sucesso
 
-##### 8.1 Descrição
+1.Descrição
 
 O cliente consegue visualizar uma lista de todos os funcionários atrelados ao projeto.
 
-##### 8.2 Pré-Condições
+2.Pré-Condições
  
 O cliente deve estar logado e na página do projeto.
 
-##### 8.3 Pós-Condições
+3.Pós-Condições
 
 O cliente irá visualizar uma lista de todos os funcionários do projeto.
 
-##### 8.4 Dados necessários
+4.Dados necessários
 
 Repositório integrado ao Falko.
 
 #### TCXX - Falha ao exibir lista de funcionários.
 
-##### 8.5 Descrição
+1.Descrição
 
 O sistema falha ao tentar exibir a lista de funcionários.
 
-##### 8.6 Pré-Condições
+2.Pré-Condições
  
 O cliente deve estar logado e na página do projeto.
 
-##### 8.7 Pós-Condições
+3.Pós-Condições
 
 O cliente receberá a mensagem lhe informando um erro ao se carrragar a lista.
 
-##### 8.8 Dados necessários
+4.Dados necessários
 
 Repositório integrado ao Falko.
 
-### 9. UC09 - Exibir métricas
+## UC09 - Exibir métricas
 
 #### TCXX - Métricas exibidas com sucesso.
 
-##### 9.1 Descrição
+1.Descrição
 
 O cliente consegue visualizar as métricas referentes ao projeto integrado ao Falko.
 
-##### 9.2 Pré-Condições
+2.Pré-Condições
  
 O cliente deve estar logado e na página do projeto.
 
-##### 9.3 Pós-Condições
+3.Pós-Condições
 
 O cliente irá visualizar todas as métricas referentes ao projeto em um período de tempo.
 
-##### 9.4 Dados necessários
+4.Dados necessários
 
 Repositório integrado ao Falko.
 
-#### TCXX -  Falha ao exibir métricas
+#### TCXX - Falha ao exibir métricas
 
-##### 9.5 Descrição
+1.Descrição
 
 O cliente não consegue obter métricas referentes ao projeto integrado ao Falko.
 
-##### 9.6 Pré-Condições
+2. Pré-Condições
  
 O cliente deve estar logado e não possuir projeto integrado.
 
-##### 9.7 Pós-Condições
+3.Pós-Condições
 
 O cliente receberá uma mensagem lhe informando o erro ao obter métricas.
 
-##### 9.8 Dados necessários
+4.Dados necessários
 
 Login.
+
+## UC 19 - Ver Issues
+
+#### TC 01 - Ver Issue
+
+1. Descrição:
+
+<p aling="justify"> Visualizar as Issues do projeto</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O usuário deverá acessar o projeto desejado para ver a Issue e deverão existir Issues.</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> Visualização das Issues.</p>
+
+4. Dados necessários:
+<p aling="justify"> Issue desejada. </p>
+
+## UC 20 - Atribuir Issues
+
+#### TC 01 - Atribuir Issues
+
+1. Descrição:
+<p aling="justify"> Caso de Testes responsável por atribuir Issues a serem resolvidas por alguém da equipe. </p>
+
+2. Pré-Condições:
+<p aling="justify"> O usuário deverá acessar o projeto em que deseja atribuir a Issue. </p>
+
+3. Pós-Condições:
+<p aling="justify"> Uma ou mais Issues serão atribuidas para o projeto da equipe. </p>
+
+4. Dados necessários:
+<p aling="justify"> Issue desejada. </p>
+
+## UC 21 - Pontuar Issue
+
+#### TC 01 - Pontuar Issues
+
+1. Descrição:
+<p aling="justify"> Caso de Testes responsável por atribuir uma pontuação à uma Issue. </p>
+
+2. Pré-Condições:
+<p aling="justify"> O usuário deverá acessar o projeto em que deseja atribuir a pontuação da Issue. </p>
+
+3. Pós-Condições:
+<p aling="justify"> Uma ou mais Issues serão pontuadas. </p>
+
+4. Dados necessários:
+<p aling="justify"> Valor da pontuação da Issue. </p>
+
+#### TC 02 - Falha ao pontuar Issue
+
+1. Descrição:
+<p aling="justify"> Caso de Testes responsável tratar um valor inválido colocado pelo usuário na pontuação. </p>
+
+2. Pré-Condições:
+<p aling="justify"> O usuário deverá acessar a Issue e dar uma pontuação inválida para ela. </p>
+
+3. Pós-Condições:
+<p aling="justify"> O sistema irá indicar que o valor não é permitido. </p>
+
+4. Dados necessários:
+<p aling="justify"> Valor da pontuação da Issue. </p>
