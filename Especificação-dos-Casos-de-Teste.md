@@ -7,6 +7,9 @@
 04/09/2017 | 0.3| Inserção casos de Uso : Listar Projetos| Adrianne Alves |
 05/09/2017 | 0.4| Inserção casos de Uso : Ver Problemas| Adrianne Alves |
 06/09/2017 | 0.5| Inserção dos casos de Uso 19,20 e 21 | Pedro Kelvin |
+06/09/2017 | 0.6| Inserção casos de uso: Revisar Sprint | Matheus Roberto |
+06/09/2017 | 0.7| Inserção casos de uso: Apresentar Retrospectiva | Matheus Roberto |
+06/09/2017 | 0.8| Inserção casos de uso: Planejar Sprint | Matheus Roberto |
 
 ## UC 01- Manter Usuário
 
@@ -292,6 +295,103 @@ O cliente receberá uma mensagem lhe informando o erro ao obter métricas.
 4.Dados necessários
 
 Login.
+
+## UC16 - Revisar
+
+#### TC01 - Revisão feita com sucesso
+
+1. Descrição:
+
+Este caso de teste verificará se uma revisão é feita com sucesso.
+
+2. Pré-condições:
+
+O usuário deve estar logado, acessar uma sprint, selecionar a opção revisar, modificar estado de ao menos uma issue e enviar a revisão.
+
+3. Pós-condições:
+
+Será modificada na sprint as issues que foram avaliadas como cumpridas e em andamento.
+
+4. Dados necessários:
+
+Ter uma sprint em andamento.
+
+#### TC02 - Falha na revisão
+
+1. Descrição:
+
+Este caso de teste verificará o insucesso no processo de revisão.
+
+2. Pré-condições:
+
+O usuário deve estar logado, acessar uma sprint, selecionar a opção revisar e enviar a revisão, sem modificar nenhum campo.
+
+3. Pós-condições:
+
+Será apresentada uma mensagem de erro mostrando que não houve alteração nos estados das issues.
+
+4. Dados necessários:
+
+Modificar o estado de alguma issue.
+
+## UC17 - Apresentar Retrospectiva
+
+#### TC01 - Retrospectiva feita com sucesso
+
+1. Descrição:
+
+Este caso de teste verificará se uma retrospectiva foi feita com sucesso.
+
+2. Pré-condições:
+
+O usuário deve estar logado, acessar uma sprint,  selecionar a opção retrospectiva, preencher algum campo de texto e enviar a retrospectiva.
+
+3. Pós-condições:
+
+Será colocada na retrospectiva da sprint os pontos positivos, negativos e as melhorias.
+
+4. Dados necessários:
+
+Ter uma sprint finalizada.
+
+#### TC02 - Falha na retrospectiva
+
+1. Descrição:
+
+Este caso de teste verificará a falha na criação de uma retrospectiva.
+
+2. Pré-condições:
+
+O usuário deve estar logado, acessar uma sprint,  selecionar a opção retrospectiva e enviar a retrospectiva, sem preencher nenhum campo.
+
+3. Pós-condições:
+
+O sistema acusará que os campos estão vazios.
+
+4. Dados necessários:
+
+Alterar algum campo de pontos positivos, negativos ou melhorias.
+
+## UC18 - Planejar
+
+#### TC01 - Planejamento feito com sucesso
+
+1. Descrição:
+
+Este caso de teste verificará se o planejamento está sendo feito com sucesso.
+
+2. Pré-condições:
+
+O usuário deve estar logado e acessar o planejamento.
+
+3. Pós-condições:
+
+Será colocada na retrospectiva da sprint os pontos positivos, negativos e as melhorias.
+
+4. Dados necessários:
+
+Ser cadastrado no sistema.
+
 
 ## UC 19 - Ver Issues
 
