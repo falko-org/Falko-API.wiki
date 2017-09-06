@@ -10,6 +10,7 @@
 06/09/2017 | 0.6| Inserção casos de uso: Revisar Sprint | Matheus Roberto |
 06/09/2017 | 0.7| Inserção casos de uso: Apresentar Retrospectiva | Matheus Roberto |
 06/09/2017 | 0.8| Inserção casos de uso: Planejar Sprint | Matheus Roberto |
+06/09/2017 | 0.9| Inserção casos de uso: Avisar Usuário, Planejar, Acompanhar Revisão | Vinícius Cantuária |
 
 ## UC 01- Manter Usuário
 
@@ -457,3 +458,63 @@ Ser cadastrado no sistema.
 
 4. Dados necessários:
 <p aling="justify"> Valor da pontuação da Issue. </p>
+
+## UC 22 - Avisar Usuário
+
+#### TC 01 - Avisar Usuário
+
+1. Descrição:
+
+<p align="justify">Caso de teste responsável por avisar inatividades de projeto para o gerente.</p>
+
+2. Pré-Condições:
+
+<p align="justify">O gerente deverá ter cadastrado o período  de tempo de inatividade no projeto.</p>
+
+3. Pós-Condições:
+
+<p align="justify">O gerente será notificado sobre a inatividade da equipe.</p>
+
+4. Dados Necessários:
+
+<p align="justify">Projeto.</p>
+
+## UC 23 - Planejar
+
+#### TC 01 - Planejar
+
+1. Descrição:
+
+<p align="justify">Caso de teste responsável por sugerir objetivos para sprint seguinte.</p>
+
+2. Pré-Condições:
+
+<p align="justify">Já ter ocorrido pelo menos uma sprint.</p>
+
+3. Pós-Condições:
+
+<p align="justify">Sugerir ao gerente tópicos para a nova sprint.</p>
+
+4. Dados Necessários:
+
+<p align="justify">Sprint.</p>
+
+## UC 24 - Acompanhar Revisão
+
+#### TC 01 - Acompanhar Revisão
+
+1. Descrição:
+
+<p align="justify">Caso de teste responsável por mostrar status das issues.</p>
+
+2. Pré-Condições:
+
+<p align="justify">Ter pelo menos uma issue.</p>
+
+3. Pós-Condições:
+
+<p align="justify">Mostra ao gerente um feedback das issues.</p>
+
+4. Dados Necessários:
+
+<p align="justify">Issue.</p>
