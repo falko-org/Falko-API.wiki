@@ -10,6 +10,7 @@
 05/09/2017 | 0.6| Inserção do caso de uso Ver Issue | Pedro Kelvin |
 05/09/2017 | 0.7| Inserção do caso de uso Revisar Sprint | Matheus Roberto |
 06/09/2017 | 0.8| Inserção do caso de uso Avisar Usuário, Planejar e Acompanhar Revisão | Vinícius Cantuária |
+06/09/2017 | 0.9| Inserção do caso de uso Retrospectiva da Sprint | Matheus Roberto |
 
 ### 1. UC01 - Manter Usuário
 
@@ -320,12 +321,11 @@ Este caso de uso permite que o usuário seja capaz de visualizar métricas refer
 #### 9.5. Mensagens
 1. [ME01] - “Métricas Calculadas”.
 2. [ME02] - “Falha no cálculo das métricas”.
-
 ### 16. UC16 - Revisar
 
 #### 16.1 Breve Descrição
 
-O usuário terá à sua disposição a possibilidade de revisar uma sprint, visualizando informações sobre o desempenho da equipe, a fim de detectar possíveis problemas e comportamentos que tenham sido produtivos para a equipe.
+O usuário terá à sua disposição a possibilidade de revisar uma sprint, avaliando quais issues foram realizadas e quais estão pendentes.
 
 #### 16.2 Ator Principal
 
@@ -336,27 +336,135 @@ O usuário terá à sua disposição a possibilidade de revisar uma sprint, visu
 ##### 16.3.1 Fluxo Básico
 
 1. O usuário acessa a página do projeto.
-2. O usuário seleciona a opção de sprints.
-3. O usuário acessa a sprint desejada.
-4. O usuário seleciona a opção de revisar sprint.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de revisar sprint.
+5. Avalia quais issues foram concluídas e quais ainda estão pendentes.
+6. Seleciona a opção enviar alterações.
 
 ##### 16.3.2 Fluxo Alternativo
 
-##### [FA01] Este fluxo ocorre quando o usuário que acessar a opção de sprints e não existe sprints.
+##### [FA01] Excluir issue
 
 1. O usuário acessa a página do projeto.
-2. O usuário seleciona a opção de sprints.
-3. O sistema irá informar que não existe sprint ("Não há sprints registradas").
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de revisar sprint.
+5. Seleciona a opção excluir issue.
 
 ##### 16.3.3 Fluxo de Exceção
 
-Não se aplica.
+##### [FE01] Inexistência de sprints
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. O sistema irá informar que não existe sprint ("Não há sprints registradas").
+
+##### [FE02] Validação dos campos
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de revisar sprint.
+5. Não seleciona nenhuma issue.
+6. Seleciona a opção enviar alterações.
+7. O sistema irá acusar que não existem alterações.
+
+##### [FE03] Sprint finalizada
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de revisar sprint.
+5. O sistema irá acusar que está sprint já foi finalizada.
 
 #### 16.4 Condições Prévias
 
 Selecionar um determinado projeto e uma determinada sprint para acessar.
 
 #### 16.5 Condições Posteriores
+
+Ter uma revisão da sprint.
+
+#### 16.6 Regras de negócio
+
+Não se aplica.
+
+### 17. UC17 - Apresentar Retrospectiva
+
+#### 17.1 Breve Descrição
+
+O usuário poderá avaliar as sprints finalizadas, colocando os pontos negativos, positivos e melhorias.
+
+#### 17.2 Ator Principal
+
+1. Gerente
+
+#### 17.3 Fluxo de Eventos
+
+##### 17.3.1 Fluxo Básico
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de retrospectiva.
+5. Avalia a sprint preenchendo os campos de pontos positivos, negativos e melhorias.
+6. Seleciona o opção de adicionar avaliações.
+7. Validação da retrospectiva.
+
+##### 17.3.2 Fluxo Alternativo
+
+##### [FA01] Deletar uma avaliação
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de retrospectiva.
+5. Seleciona a opção apagar, ao lado de cada tópico.
+
+##### 17.3.3 Fluxo de Exceção
+
+##### [FE01] Inexistência de sprints
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. O sistema irá informar que não existe sprint ("Não há sprints registradas").
+
+##### [FE02] Validação dos campos
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de retrospectiva.
+5. Não altera nenhum dos campos.
+6. Seleciona a opção adicionar revisão.
+7. O sistema irá constar que os campos de avaliações estão vazios.
+
+##### [FE03] Sprint em andamento
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de retrospectiva.
+5. O sistema acusará a impossibilidade de criar uma retrospectiva para esta sprint.
+
+#### 17.4 Condições Prévias
+
+Selecionar um determinado projeto e uma sprint finalizada para acessar.
+
+#### 17.5 Condições Posteriores
+
+Visualização da retrospectiva de todas as sprints.
+
+#### 17.6 Regras de negócio
+
+#### 17.6.1 Criar ponto positivo ou negativo
+
+| Campo | Formato | Obrigatoriedade | Valor |
+| --- | --- | --- | --- |
+| Ponto positivo | String de 5 a 1000 caracteres | Não |    |
+| Ponto negativo | String 5 a 1000  caracteres | Não |    |
+| Melhoria | String 5 a 1000  caracteres | Não |    | |
 
 Vizualização da sprint.
 
