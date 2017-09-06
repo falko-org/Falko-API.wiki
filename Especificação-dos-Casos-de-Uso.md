@@ -10,6 +10,7 @@
 05/09/2017 | 0.6| Inserção do caso de uso Ver Issue | Pedro Kelvin |
 05/09/2017 | 0.7| Inserção do caso de uso Revisar Sprint | Matheus Roberto |
 06/09/2017 | 0.8| Inserção do caso de uso Avisar Usuário, Planejar e Acompanhar Revisão | Vinícius Cantuária |
+06/09/2017 | 0.6| Inserção dos casos de uso 19 e 20 | Pedro Kelvin |
 
 ### 1. UC01 - Manter Usuário
 
