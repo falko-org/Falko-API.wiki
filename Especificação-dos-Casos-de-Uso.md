@@ -10,7 +10,7 @@
 05/09/2017 | 0.6| Inserção do caso de uso Ver Issue | Pedro Kelvin |
 05/09/2017 | 0.7| Inserção do caso de uso Revisar Sprint | Matheus Roberto |
 06/09/2017 | 0.8| Inserção do caso de uso Avisar Usuário, Planejar e Acompanhar Revisão | Vinícius Cantuária |
-06/09/2017 | 0.6| Inserção dos casos de uso 19 e 20 | Pedro Kelvin |
+06/09/2017 | 0.9| Inserção dos casos de uso 19 e 20 | Pedro Kelvin |
 
 ### 1. UC01 - Manter Usuário
 
@@ -385,7 +385,7 @@ Esse caso se inicia quando o Gerente ou o Desenvolvedor deseja visualizar uma Is
 1- O Gerente seleciona o projeto que ele deseja avaliar.<br />
 2- Após o primeiro passo ele seleciona a opção “Issues”.<br />
 3- Seleciona a opção “Ver Issues”.<br />
-4- O sistema retorna uma página uma página vazia informando “Não há Issues”.<br />
+4- O sistema retorna uma mensagem informando “Não há Issues”.<br />
 
 ##### 19.3.3 Fluxo de Exceção
 Não se aplica.
@@ -397,28 +397,64 @@ Visualização de uma Issue.
 Não se aplica.
 
 ### 20. UC20 - Atribuir Issues
-
 #### 20.1 Breve Descrição
+Esse caso é responsável por atribuir uma nova Issue a ser resolvida pela equipe ou por determinado integrante.
 #### 20.2 Ator Principal
+Gerente do projeto.
 #### 20.3 Fluxo de Eventos
+
 ##### 20.3.1 Fluxo Básico
+Esse fluxo se inicia quando o Gerente deseja adicionar uma nova Issue ao projeto.<br />
+1- O Gerente seleciona o projeto ao qual ele deseja atribuir a Issue.<br />
+2- Seleciona a opção "Issues".<br />
+3- Seleciona a opção "Atribuir Issue".<br />
+4- Designa qual o problema a ser resolvido.<br />
+
 ##### 20.3.2 Fluxos Alternativos
+##### [FA01] Esse fluxo se inicia quando o usuário deseja atribuir e pontuar uma Issue
+1- O Gerente seleciona o projeto ao qual ele deseja atribuir a Issue.<br />
+2- Seleciona a opção "Issues".<br />
+3- Seleciona a opção "Atribuir Issue".<br />
+4- Designa qual o problema a ser resolvido.<br />
+5- Pontua a Issue de acordo com os padrões escolhidos. <br />
 ##### 20.3.3 Fluxo de Exceção
+Não se aplica.
 #### 20.4 Condições Prévias
+Acessar um determinado projeto.
 #### 20.5 Condições Posteriores
+Uma Issue é atribuida à equipe ou à um integrante em específico.
 #### 20.6 Regras de negócio
+Não se aplica.
 
 ### 21. UC21 - Pontuar Issues
-
 #### 21.1 Breve Descrição
+Será responsável por atribuir uma determinada pontuação para cada Issue.
 #### 21.2 Ator Principal
+Gerente do projeto.<br />
 #### 21.3 Fluxo de Eventos
 ##### 21.3.1 Fluxo Básico
+Esse fluxo se inicia quando o gerente deseja adicionar uma pontuação à determinada Issue.
+
+1- O Gerente seleciona o projeto ao qual ele deseja atribuir a pontuação.<br />
+2- Seleciona a opção "Issues".<br />
+3- Seleciona a Issue desejada.<br />
+4- Designa qual a pontuação para a Issue escolhida.<br />
 ##### 21.3.2 Fluxos Alternativos
+Não se aplica.
 ##### 21.3.3 Fluxo de Exceção
+##### [FE01] Valor de pontuação inválida.
+No passo 4 do Fluxo Básico o usuário informa um valor inválido para o sistema. O sistema então retorna uma mensagem de erro deixando o campo em branco novamente.
+
 #### 21.4 Condições Prévias
+Acessar o projeto e a Issue desejada.
 #### 21.5 Condições Posteriores
+Pontuação atribuída a determinada Issue no sistema.
 #### 21.6 Regras de negócio
+
+| Campo | Formato | Obrigatoriedade | Valor |
+| --- | --- | --- | --- |
+| Pontuação | Número inteiro de 1 à 100 | Sim ||    |
+
 
 ### 22. UC22 - Avisar Usuário
 #### 22.1 Breve Descrição
