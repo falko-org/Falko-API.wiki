@@ -280,7 +280,7 @@ Gerente do projeto e Desenvolvedores.
 
 ##### 8.3.1 Fluxo Básico
 O fluxo básico é composto de passos que o gerente ou desenvolvedor pode seguir para acessar: <br />
-1. O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+1. O Gerente ou desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
 2. Após o primeiro passo ele seleciona a opção “Integrantes”.<br />
 3. Seleciona a opção “Listar integrantes”.<br />
 4. O sistema irá listar todos os integrantes do projeto.<br />
@@ -288,16 +288,16 @@ O fluxo básico é composto de passos que o gerente ou desenvolvedor pode seguir
 ##### 8.3.2 Fluxos Alternativos
 Este fluxo se inicia quando o gerente/desenvolvedor segue os seguintes passos:<br />
 ##### Para adicionar:
-1. O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+1. O Gerente ou desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
 2. Após o primeiro passo ele seleciona a opção “Integrantes”.<br />
-3. O gerente/Desenvolvedor poderá selecionar a opção “Adicionar integrante”.<br />
+3. O gerente ou desenvolvedor poderá selecionar a opção “Adicionar integrante”.<br />
 4. Após o segundo passo o sistema irá apresentar a mensagem [ME01] e disponibilizar o ficheiro para cadastrar o novo integrante.<br />
 5. Após efetuar o cadastro, o sistema irá disponibilizar a lista dos integrantes, atualizada, do projeto que está  sendo visualizado.
 
 ##### Para excluir:
-1. O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+1. O Gerente ou desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
 2. Após o primeiro passo ele seleciona a opção “Integrantes”.<br />
-3. O gerente/Desenvolvedor poderá selecionar a opção “Excluir integrante”.<br />
+3. O gerente ou desenvolvedor poderá selecionar a opção “Excluir integrante”.<br />
 4. O sistema irá perguntar ao usuário se deseja realmente excluir aquele membro, exibindo a mensagem [ME02]<br />
 5. Após efetuar a exclusão, o sistema irá mostrar a mensagem [ME03] e disponibilizar a lista dos integrantes, atualizada, do projeto que está  sendo visualizado.
 
@@ -335,7 +335,7 @@ O gerente ou desenvolvedor irá Visualizar as métricas do projeto em que deseja
 ##### 9.3.1 Fluxo Básico
 
 O fluxo básico é composto de passos que o gerente/desenvolvedor pode seguir para acessar:
-1. O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+1. O Gerente ou desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
 2. Após o primeiro passo ele seleciona a opção “Métricas”.<br />
 3. Seleciona a opção “Visualizar métricas”.<br />
 4. O sistema irá listar todos as métricas do projeto.<br />
