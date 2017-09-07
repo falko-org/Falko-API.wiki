@@ -11,6 +11,7 @@
 06/09/2017 | 0.7| Inserção casos de uso: Apresentar Retrospectiva | Matheus Roberto |
 06/09/2017 | 0.8| Inserção casos de uso: Planejar Sprint | Matheus Roberto |
 06/09/2017 | 0.9| Inserção casos de uso: Avisar Usuário, Planejar, Acompanhar Revisão | Vinícius Cantuária |
+07/09/2017 | 0.10| Inserção casos de uso: Integrar Github, Listar integrantes, Exibir métricas | Leonardo dos Santos |
 
 ## UC 01- Manter Usuário
 
@@ -182,120 +183,120 @@
 
 
 
-
 ## UC07 - Integrar Github
 
-#### TCXX - Github integrado com sucesso.
+#### TC01 - Github integrado com sucesso.
 
-1.Descrição
+1. Descrição:
 
-O sistema realiza a coleta de dados de repositórios de uma conta Github específica.
+Ocorre sincronização dados de repositórios de uma conta que o usuário utiliza no Github com os dados do sistema Falko.  
 
-2.Pré-Condições
+2. Pré-Condições:
  
-O cliente deve estar logado e deve informar o email e a senha utilizados no cadastro do Github do qual se deseja as informações dos repositórios.
+O usuário deve estar logado e deve informar o e-mail e a senha utilizados no cadastro do Github para que ocorra a integração da conta do sistema Falko com a conta Github e para sincronização do repositório.
 
-3.Pós-Condições
+3. Pós-Condições:
 
-O cliente consiguirá atribuir os repositórios a projetos onde ele sera capaz de acompanhar métricas, fazer a gestão de sprints e atribuir funcionários.
+O usuário irá conseguir atribuir aos repositórios onde se encontra os projetos que deseja fazer acompanhamento com métricas, fazer a gestão de sprints e integrantes.
 
-4.Dados necessários
+4. Dados necessários:
 
 Email e senha do cadastro no Github.
 
-#### TCXX - Falha ao integrar com Github
+#### TC02 - Falha ao integrar com Github
 
-1.Descrição
+1. Descrição:
 
-O sistema não consgue realizar a obtenção de dados dos repositórios Github.
+O sistema não consegue realizar a sincronização e coleta de dados dos repositórios Github.
 
-2.Pré-Condições
+2. Pré-Condições:
  
-O cliente deve estar logado e deve informar o email e a senha diferentes das que constam no cadastro do Github do qual se deseja as informações dos repositórios.
+O usuário informa dados que estão fora de acordo com os dados do Github, podendo ser senha ou login. Desta forma o sistema irá informar que os dados preenchidos são inválidos. 
 
-3.Pós-Condições
+3. Pós-Condições:
 
-O cliente receberá a mensagem lhe informando de que houve um erro no login do Github.
+O usuário receberá a mensagem lhe informando de que houve um erro ao tentar sincronizar com o Github.
 
-4.Dados necessários
+4. Dados necessários:
 
-Email e senha do cadastro no Github.
+Login e senha do Github.
 
 ## UC08 Listar Integrantes
 
-#### TCXX - Lista de funcionários exibida com sucesso
+#### TC01 - Lista de integrantes exibida com sucesso
 
-1.Descrição
+1. Descrição:
 
-O cliente consegue visualizar uma lista de todos os funcionários atrelados ao projeto.
+O usuário consegue visualizar uma lista de todos os integrantes registrado ao projeto em que deseja avaliar.
 
-2.Pré-Condições
+2. Pré-Condições:
  
-O cliente deve estar logado e na página do projeto.
+O usuário deve estar com login efetuado no sistema Falko para poder ter acesso aos dados disponibilizados sobre os integrantes dos projetos.
 
-3.Pós-Condições
+3. Pós-Condições:
 
-O cliente irá visualizar uma lista de todos os funcionários do projeto.
+O usuário irá poder visualizar os integrantes de cada projeto.
 
-4.Dados necessários
+4. Dados necessários:
 
-Repositório integrado ao Falko.
+É necessário o usuário estar logado no sistema Falko e o repositório estar integrado.
 
-#### TCXX - Falha ao exibir lista de funcionários.
+#### TC02 - Falha ao exibir lista de funcionários.
 
-1.Descrição
+1. Descrição:
 
-O sistema falha ao tentar exibir a lista de funcionários.
+O sistema falha ao tentar exibir a lista de integrantes do projeto em que o gerente ou desenvolvedor deseja avaliar.
 
-2.Pré-Condições
+2. Pré-Condições:
  
-O cliente deve estar logado e na página do projeto.
+O repositório não está integrado ao github e o usuário do sistema falko não está com login efetuado.
 
-3.Pós-Condições
+3. Pós-Condições:
 
-O cliente receberá a mensagem lhe informando um erro ao se carrragar a lista.
+O usuário será informado de que não poderá ter acesso àquela informação, pois o mesmo se encontra com os pré-requisitos pendentes ou o repositório está de forma inadequada/desatualizada para se avaliar.
 
-4.Dados necessários
+4. Dados necessários:
 
-Repositório integrado ao Falko.
+Efetuado login no sistema Falko e possuir repositório sincronizado e integrado com Github.
 
 ## UC09 - Exibir métricas
 
-#### TCXX - Métricas exibidas com sucesso.
+#### TC01 - Métricas exibidas com sucesso.
 
-1.Descrição
+1. Descrição:
 
-O cliente consegue visualizar as métricas referentes ao projeto integrado ao Falko.
+O usuário terá permissão para visualizar as métricas que deseja avaliar no sistema Falko.
 
-2.Pré-Condições
+2. Pré-Condições:
  
-O cliente deve estar logado e na página do projeto.
+O usuário deve estar com login efetuado no sistema Falko para poder ter acesso aos dados disponibilizados sobre as métricas dos projetos.
 
-3.Pós-Condições
+3. Pós-Condições:
 
-O cliente irá visualizar todas as métricas referentes ao projeto em um período de tempo.
+O usuário irá visualizar todas as métricas do projeto que deseja avaliar.
 
-4.Dados necessários
+4. Dados necessários:
 
-Repositório integrado ao Falko.
+Repositório sincronizado com o sistema Falko e login efetuado.
 
-#### TCXX - Falha ao exibir métricas
+#### TC02 - Falha ao exibir métricas
 
-1.Descrição
+1. Descrição:
 
-O cliente não consegue obter métricas referentes ao projeto integrado ao Falko.
+O usuário não consegue visualizar as métricas desejadas.
 
-2. Pré-Condições
+2. Pré-Condições:
  
-O cliente deve estar logado e não possuir projeto integrado.
+O usuário pode não ter efetuado login e o repositório estar sincronizado ou o usuário pode ter efetuado login e o repositório não estar sincronizado ou o browser do usuário pode estar desatualizado.
 
-3.Pós-Condições
+3. Pós-Condições:
 
-O cliente receberá uma mensagem lhe informando o erro ao obter métricas.
+O usuário será informado de que não poderá obter acesso àqueles dados, pois não está de acordo com os requisitos mínimos para ter acesso.
 
-4.Dados necessários
+4. Dados necessários:
 
-Login.
+Efetuar login, repositório sincronizado browser atualizado. 
+
 
 ## UC16 - Revisar
 
