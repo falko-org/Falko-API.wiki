@@ -282,30 +282,14 @@ Gerente do projeto e Desenvolvedores.
 O fluxo básico é composto de passos que o gerente ou desenvolvedor pode seguir para acessar: <br />
 1. O Gerente ou desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
 2. Após o primeiro passo ele seleciona a opção “Integrantes”.<br />
-3. Seleciona a opção “Listar integrantes”.<br />
-4. O sistema irá listar todos os integrantes do projeto.<br />
+3. O sistema irá listar todos os integrantes do projeto.<br />
 		
 ##### 8.3.2 Fluxos Alternativos
-Este fluxo se inicia quando o gerente/desenvolvedor segue os seguintes passos:<br />
-##### Para adicionar:
-1. O Gerente ou desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
-2. Após o primeiro passo ele seleciona a opção “Integrantes”.<br />
-3. O gerente ou desenvolvedor poderá selecionar a opção “Adicionar integrante”.<br />
-4. Após o segundo passo o sistema irá apresentar a mensagem [ME01] e disponibilizar o ficheiro para cadastrar o novo integrante.<br />
-5. Após efetuar o cadastro, o sistema irá disponibilizar a lista dos integrantes, atualizada, do projeto que está  sendo visualizado.
-
-##### Para excluir:
-1. O Gerente ou desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
-2. Após o primeiro passo ele seleciona a opção “Integrantes”.<br />
-3. O gerente ou desenvolvedor poderá selecionar a opção “Excluir integrante”.<br />
-4. O sistema irá perguntar ao usuário se deseja realmente excluir aquele membro, exibindo a mensagem [ME02]<br />
-5. Após efetuar a exclusão, o sistema irá mostrar a mensagem [ME03] e disponibilizar a lista dos integrantes, atualizada, do projeto que está  sendo visualizado.
 
 ##### 8.3.3 Fluxo de Exceção
-Este fluxo se inicia quando o gerente ou desenvolvedor deseja visualizar os integrantes ou quando deseja cadastrar/excluir um membro ocorre a falha então será apresentada as mensagens para as respectivas ações: <br />
-1. Visualizar integrante [ME04].<br />
-2. Cadastrar integrante [ME05].<br />
-3. Excluir integrante [ME06].<br />
+Este fluxo se inicia quando o gerente ou desenvolvedor deseja visualizar os integrantes, então será apresentada as mensagens para a ação em caso de falha: <br />
+1. Visualizar integrante [ME01].<br />
+
 #### 8.4 Condições Prévias
 Acessar a um projeto.
 
@@ -315,12 +299,7 @@ Visualizar Lista de integrantes.
 #### 8.6 Regras de negócio
 | Tipo | Mensagem |
  ---- | ----
-| ME01 | Integrante cadastrado com sucesso! |
-| ME02 | Deseja excluir o Integrante? |
-| ME03 | Integrante Excluído com sucesso! |
-| ME04 | Falha ao cadastrar integrante, por favor tente novamente. |
-| ME05 | Falha ao excluir integrante, por favor tente novamente. | 
-| ME06 | Falha ao visualizar integrante, por favor tente novamente. |
+| ME01 | Falha ao visualizar integrantes, por favor tente novamente. |
 
 ### 9. UC09 - Exibir Métricas
 
