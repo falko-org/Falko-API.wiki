@@ -241,7 +241,7 @@ O usuário irá poder visualizar os integrantes de cada projeto.
 
 É necessário o usuário estar logado no sistema Falko e o repositório estar integrado.
 
-#### TC02 - Falha ao exibir lista de funcionários.
+#### TC02 - Falha ao exibir lista de integrantes.
 
 1. Descrição:
 
