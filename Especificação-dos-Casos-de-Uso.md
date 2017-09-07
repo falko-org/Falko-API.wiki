@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 02/09/2017 | 0.1| Criação do documento | Pedro Kelvin |
-04/09/2017 | 0.2| Inserção dos casos de uso integrar Github, exibir métricas e listar integrantes | Daniel Oda |
+04/09/2017 | 0.2| Inserção dos casos de uso filtrar, pesquisar projetos, manter projetos | Daniel Oda |
 04/09/2017 | 0.3| Inserção do caso de uso Manter Usuário | Adrianne Alves |
 04/09/2017 | 0.4| Inserção do caso de uso Listar Projetos | Adrianne Alves |
 05/09/2017 | 0.5| Inserção do caso de uso Ver problemas | Adrianne Alves |
@@ -11,6 +11,7 @@
 05/09/2017 | 0.7| Inserção do caso de uso Revisar Sprint | Matheus Roberto |
 06/09/2017 | 0.8| Inserção do caso de uso Avisar Usuário, Planejar e Acompanhar Revisão | Vinícius Cantuária |
 06/09/2017 | 0.9| Inserção dos casos de uso 19 e 20 | Pedro Kelvin |
+07/09/2017 | 0.10| Inserção dos casos de uso integrar Github, exibir métricas e listar integrantes | Leonardo Dos Santos |
 
 ### 1. UC01 - Manter Usuário
 
@@ -224,103 +225,143 @@ Ao final do caso de uso:
 | Login | String de 5 a 10 caracteres | Sim |    |
 | Senha | String 5 a 8 caracteres | Sim |    |
 
-### 7. UC07 - Integrar Github
+### 7. UC04 - Integrar GitHub
 
 #### 7.1 Breve Descrição
-Este caso de uso permite ao usuário integrar sua conta no Falko com uma conta do Github para a obtenção
-de informações sobre repositórios específicos.
+Esta funcionalidade irá fornecer a possibilidade de integrar a aplicação ao github a fim de coletar informações dos projetos desenvolvidos.
 
 #### 7.2 Ator Principal
-  1. Gerente
+Destinado ao gerente da aplicação.
 
 #### 7.3 Fluxo de Eventos
-  1. O usuário acessa a página home do Falko.
-  2. O usuário solicita a integração com conta do Github. [FE01] [ME02]
-  3. O usuário solicita o recebimento dos dados para o sistema.
-  4. O sistema valida os dados recebidos.
-  5. O sistema apresenta mensagem confirmando o sucesso da operação. [ME01]
-  6. O caso de uso é encerrado.
+1. O usuário irá solicitar integração entre a conta da aplicação Falko com Github.<br />
+2. A solicitação pode ser válida.<br />
+3. A solicitação pode ser negada.<br />
+ 
+##### 7.3.1 Fluxo Básico<br />
+O fluxo básico é composto por passos que o gerente/desenvolvedor pode seguir para acessar:<br />
+1. O usuário acessa a página inicial da aplicação Falko.<br />
+2. O usuário irá solicitar integração entre a conta da aplicação Falko com Github.<br />
+3. O usuário irá preencher os dados necessários do Github a fim de validar a integração.<br />
+4. Efetuado a integração, o sistema irá apresentar a mensagem [ME01].<br />
+	
+##### 7.3.2 Fluxos Alternativos
 
-##### 7.3.1 Fluxos de Exceção [FE01]
-1. O usuário solicita a integração com conta do Github.
-2. O sistema apresenta mensagem de erro notificando o usuário. [ME02]
-3. O caso de uso é encerrado.
-
-#### 7.4 Condições Prévias
-
-1. O usuário deve estar cadastrado e em sessão ativa.
+##### 7.3.3 Fluxo de Exceção<br />
+1. O usuário acessa a página inicial da aplicação Falko.<br />
+2. O usuário irá solicitar integração entre a conta da aplicação Falko com Github.<br />
+3. O usuário irá preencher os dados necessários do Github a fim de validar a integração.<br />
+4. O sistema irá negar a solicitação, apresentando [ME02].<br />
+ 
+#### 7.4 Condições Prévias<br />
+O usuário deverá estar logado no sistema.<br />
 
 #### 7.5 Condições Posteriores
+O usuário tem a possibilidade de acompanhar os projetos que estão alocados no Github. <br />
 
-1. Os dados dos repositórios desejados foram recebidos e validados.
+#### 7.6 Regras de negócio	
+| Tipo | Mensagem |
+ ---- | ---- 
+| ME01 | Integração realizada com sucesso. |
+| ME02 | Erro na Integração com Github, por favor tente novamente. |
 
-#### 7.6 Mensagens
-1. [ME01] - “Conta integrada com sucesso”.
-2. [ME02] - “Falha ao integrar conta com Github”.
-
-### UC08 - Listar Integrantes
-
+### 8. UC08 - Listar integrantes
 #### 8.1 Breve Descrição
-Este caso de uso permite ao usuário listar os integrantes de cada projeto.
+É responsável por mostrar todos os integrantes, em forma de lista, do projeto que esteja sendo visualizado. 
 
 #### 8.2 Ator Principal
-  1. Gerente
+Gerente do projeto e Desenvolvedores.
 
 #### 8.3 Fluxo de Eventos
-  1. O usuário acessa a página do projeto no Falko.
-  2. O usuário solicita a listagem de todos os integrantes do projeto. [FE01] [ME01]
-  4. O sistema lista os integrantes.
-  5. O caso de uso é encerrado.
+1. O gerente ou desenvolvedor irá listar integrantes do projeto em que deseja avaliar.<br />
+2. Poderá falhar em visualizar.<br />
+3. Poderá adicionar e excluir integrantes.<br />
+4. Poderá falhar na adição ou exclusão do integrante. <br />
 
-##### 8.3.1 Fluxos de Exceção [FE01]
-1. O usuário solicita a listagem do todos os integrantes do projeto.
-2. O sistema apresenta mensagem de erro notificando o usuário. [ME01]
-3. O caso de uso é encerrado.
+##### 8.3.1 Fluxo Básico
+O fluxo básico é composto de passos que o gerente ou desenvolvedor pode seguir para acessar: <br />
+1. O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+2. Após o primeiro passo ele seleciona a opção “Integrantes”.<br />
+3. Seleciona a opção “Listar integrantes”.<br />
+4. O sistema irá listar todos os integrantes do projeto.<br />
+		
+##### 8.3.2 Fluxos Alternativos
+Este fluxo se inicia quando o gerente/desenvolvedor segue os seguintes passos:<br />
+##### Para adicionar:
+1. O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+2. Após o primeiro passo ele seleciona a opção “Integrantes”.<br />
+3. O gerente/Desenvolvedor poderá selecionar a opção “Adicionar integrante”.<br />
+4. Após o segundo passo o sistema irá apresentar a mensagem [ME01] e disponibilizar o ficheiro para cadastrar o novo integrante.<br />
+5. Após efetuar o cadastro, o sistema irá disponibilizar a lista dos integrantes, atualizada, do projeto que está  sendo visualizado.
 
+##### Para excluir:
+1. O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+2. Após o primeiro passo ele seleciona a opção “Integrantes”.<br />
+3. O gerente/Desenvolvedor poderá selecionar a opção “Excluir integrante”.<br />
+4. O sistema irá perguntar ao usuário se deseja realmente excluir aquele membro, exibindo a mensagem [ME02]<br />
+5. Após efetuar a exclusão, o sistema irá mostrar a mensagem [ME03] e disponibilizar a lista dos integrantes, atualizada, do projeto que está  sendo visualizado.
+
+##### 8.3.3 Fluxo de Exceção
+Este fluxo se inicia quando o gerente ou desenvolvedor deseja visualizar os integrantes ou quando deseja cadastrar/excluir um membro ocorre a falha então será apresentada as mensagens para as respectivas ações: <br />
+1. Visualizar integrante [ME04].<br />
+2. Cadastrar integrante [ME05].<br />
+3. Excluir integrante [ME06].<br />
 #### 8.4 Condições Prévias
-
-1. O usuário deve estar cadastrado e em sessão ativa.
+Acessar a um projeto.
 
 #### 8.5 Condições Posteriores
+Visualizar Lista de integrantes.
 
-1. Todos os integrantes do projeto devem estar listados na tela.
+#### 8.6 Regras de negócio
+| Tipo | Mensagem |
+ ---- | ----
+| ME01 | Integrante cadastrado com sucesso! |
+| ME02 | Deseja excluir o Integrante? |
+| ME03 | Integrante Excluído com sucesso! |
+| ME04 | Falha ao cadastrar integrante, por favor tente novamente. |
+| ME05 | Falha ao excluir integrante, por favor tente novamente. | 
+| ME06 | Falha ao visualizar integrante, por favor tente novamente. |
 
-#### 8.6 Mensagens
-1. [ME01] - “Falha na listagem de integrantes”.
-
-### UC09 - Exibir Métricas
+### 9. UC09 - Exibir Métricas
 
 #### 9.1 Breve Descrição
-Este caso de uso permite que o usuário seja capaz de visualizar métricas referentes ao um repositório específico.
+É responsável por mostrar todas as métricas do projeto que está sendo avaliado.
 
 #### 9.2 Ator Principal
-  1. Gerente
+Gerente do projeto e desenvolvedores.
 
 #### 9.3 Fluxo de Eventos
-  1. O usuário acessa a página do projeto.
-  2. O usuário seleciona a opção de EXIBIR MÉTRICAS.  [FE01]
-  3. O sistema realiza a leitura dos dados referentes ao repositório.
-  4. O sistema reliza o cálculo das métricas.   [ME01]
-  5. As métricas são exibidas na tela.
-  6. O caso de uso é encerrado.
+O gerente ou desenvolvedor irá Visualizar as métricas do projeto em que deseja avaliar. <br />
+##### 9.3.1 Fluxo Básico
 
-##### 9.2.1 Fluxos de Exceção
-1. O usuário solicita a exibição das métricas do projeto.
-2. O sistema apresenta mensagem de erro notificando o usuário. [ME02]
-3. O caso de uso é encerrado.
+O fluxo básico é composto de passos que o gerente/desenvolvedor pode seguir para acessar:
+1. O Gerente/Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+2. Após o primeiro passo ele seleciona a opção “Métricas”.<br />
+3. Seleciona a opção “Visualizar métricas”.<br />
+4. O sistema irá listar todos as métricas do projeto.<br />
+
+##### 9.3.2 Fluxos Alternativos
+O gerente ou desenvolvedor poderá analisar cada métrica de forma isolada, a fim de obter mais detalhes sobre o que deseja avaliar.
+1. O Gerente ou Desenvolvedor seleciona o projeto que ele deseja avaliar.<br />
+2. Após o primeiro passo ele seleciona a opção “Métricas”.<br />
+3. Seleciona a opção “Visualizar métricas”.<br />
+4. O sistema irá listar todos as métricas do projeto.<br />
+5. Seleciona a métrica que deseja avaliar. <br />
+
+##### 9.3.3 Fluxo de Exceção
+Este fluxo se iniciará quando o gerente ou desenvolvedor no passo 2 não acessar as métricas, então a mensagem [ME01] será mostrada afim de informa-lo que ocorreu alguma falha. Caso ocorra no passo 3 o sistema também irá informa-lo com [ME02]. Se falhar no passo 4 aparecerá [ME01].  
 
 #### 9.4 Condições Prévias
-
-1. O usuário deve estar cadastrado e em sessão ativa.
-2. O usuário deve possuir um repositório integrado ao Falko.
+Acessar ao projeto a ser avaliado.
 
 #### 9.5 Condições Posteriores
+Visualizar métricas.
 
-1. As métricas são exibidas na tela com sucesso.
-
-#### 9.5. Mensagens
-1. [ME01] - “Métricas Calculadas”.
-2. [ME02] - “Falha no cálculo das métricas”.
+#### 9.6 Regras de negócio
+| Tipo | Mensagem |
+ ---- | ----
+| ME01 | Falha ao tentar acessar as métricas, por favor tente novamente. |
+| ME02 | Falha ao visualizar métricas, por favor tente novamente. |
 
 ### 16. UC16 - Revisar
 
