@@ -239,6 +239,11 @@ Gerente do projeto e Desenvolvedores.
 1. O usuário irá solicitar integração entre a conta da aplicação Falko com Github.<br />
 2. A solicitação pode ser válida.<br />
 3. A solicitação pode ser negada.<br />
+
+| Tipo | Mensagem |
+ ---- | ---- 
+| ME01 | Integração realizada com sucesso. |
+| ME02 | Erro na Integração com Github, por favor tente novamente. |
  
 ##### 7.3.1 Fluxo Básico<br />
 O fluxo básico é composto por passos que o gerente/desenvolvedor pode seguir para acessar:<br />
@@ -248,7 +253,7 @@ O fluxo básico é composto por passos que o gerente/desenvolvedor pode seguir p
 4. Efetuado a integração, o sistema irá apresentar a mensagem [ME01].<br />
 	
 ##### 7.3.2 Fluxos Alternativos
-
+Não se aplica.
 ##### 7.3.3 Fluxo de Exceção<br />
 1. O usuário acessa a página inicial da aplicação Falko.<br />
 2. O usuário irá solicitar integração entre a conta da aplicação Falko com Github.<br />
@@ -262,10 +267,11 @@ O usuário deverá estar logado no sistema.<br />
 O usuário tem a possibilidade de acompanhar os projetos que estão alocados no Github. <br />
 
 #### 7.6 Regras de negócio	
-| Tipo | Mensagem |
- ---- | ---- 
-| ME01 | Integração realizada com sucesso. |
-| ME02 | Erro na Integração com Github, por favor tente novamente. |
+
+| Campo | Formato | Obrigatoriedade |
+| --- | --- | --- |
+| Login | Login do Github | Sim | 
+| Senha | Senha do Github | Sim |
 
 ### 8. UC08 - Listar integrantes
 #### 8.1 Breve Descrição
@@ -277,8 +283,10 @@ Gerente do projeto e Desenvolvedores.
 #### 8.3 Fluxo de Eventos
 1. O gerente ou desenvolvedor irá listar integrantes do projeto em que deseja avaliar.<br />
 2. Poderá falhar em visualizar.<br />
-3. Poderá adicionar e excluir integrantes.<br />
-4. Poderá falhar na adição ou exclusão do integrante. <br />
+
+| Tipo | Mensagem |
+ ---- | ----
+| ME01 | Falha ao visualizar integrantes, por favor tente novamente. |
 
 ##### 8.3.1 Fluxo Básico
 O fluxo básico é composto de passos que o gerente ou desenvolvedor pode seguir para acessar: <br />
@@ -299,10 +307,7 @@ Acessar a um projeto.
 Visualizar Lista de integrantes.
 
 #### 8.6 Regras de negócio
-| Tipo | Mensagem |
- ---- | ----
-| ME01 | Falha ao visualizar integrantes, por favor tente novamente. |
-
+Não se aplica. <br />
 ### 9. UC09 - Exibir Métricas
 
 #### 9.1 Breve Descrição
@@ -312,7 +317,14 @@ Visualizar Lista de integrantes.
 Gerente do projeto e desenvolvedores.
 
 #### 9.3 Fluxo de Eventos
-O gerente ou desenvolvedor irá Visualizar as métricas do projeto em que deseja avaliar. <br />
+1. O gerente ou desenvolvedor irá Visualizar as métricas do projeto em que deseja avaliar. <br />
+2. A tentativa de visualizar métrica poderá falhar <br />
+
+| Tipo | Mensagem |
+ ---- | ----
+| ME01 | Falha ao tentar acessar as métricas, por favor tente novamente. |
+| ME02 | Falha ao visualizar métricas, por favor tente novamente. |
+
 ##### 9.3.1 Fluxo Básico
 
 O fluxo básico é composto de passos que o gerente/desenvolvedor pode seguir para acessar:
@@ -339,11 +351,7 @@ Acessar ao projeto a ser avaliado.
 Visualizar métricas.
 
 #### 9.6 Regras de negócio
-| Tipo | Mensagem |
- ---- | ----
-| ME01 | Falha ao tentar acessar as métricas, por favor tente novamente. |
-| ME02 | Falha ao visualizar métricas, por favor tente novamente. |
-
+Não se aplica. <br />
 ### 10. UC10 Expor Releases
 
 #### 10.1 Breve Descrição
