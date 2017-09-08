@@ -13,6 +13,7 @@
 06/09/2017 | 0.9| Inserção dos casos de uso 19 e 20 | Pedro Kelvin |
 07/09/2017 | 0.10| Inserção dos casos de uso integrar Github, exibir métricas e listar integrantes | Leonardo Dos Santos |
 07/09/2017 | 0.11| Inserção do caso de uso Expor Releases| Mateus de Oliveira |
+07/09/2017 | 0.12| Inserção do caso de uso Ver Métricas de uma Sprint| Mateus de Oliveira |
 ### 1. UC01 - Manter Usuário
 
 #### 1.1 Breve Descrição
@@ -354,9 +355,9 @@ Gerente de Projeto
 
 ##### 10.3.1 Fluxo Básico
 Esse fluxo se inicia quando o gerente de projeto deseja visualizar as releases referentes a um projeto previamente selecionado.
-1 - O Gerente seleciona um projeto.
-2 - Na página do projeto ele seleciona a opção de “Expor Releases”.
-3 - O sistema irá apresentar as releases referentes ao projeto.
+1. O Gerente seleciona um projeto.<br />
+2. Na página do projeto ele seleciona a opção de “Expor Releases”.<br />
+3. O sistema irá apresentar as releases referentes ao projeto.<br />
 
 ##### 10.3.2 Fluxos Alternativos
 Não se aplica.
@@ -367,13 +368,46 @@ Caso o projeto não possua nenhuma release o sistema apresentará uma mensagem d
 
 #### 10.4 Condições Prévias
 
-1- O usuário precisa estar logado no sistema.
-2- É necessário a existência de algum projeto no sistema.
+1. O usuário precisa estar logado no sistema.<br />
+2. É necessário a existência de algum projeto no sistema.<br />
 
 #### 10.5 Condições Posteriores
 Não há condições posteriores para esse caso de uso.
 
 #### 10.6 Regras de negócio
+Não se aplica.
+
+### UC12 Ver Métricas de uma Sprint
+
+#### 12.1 Breve Descrição
+Essa funcionalidade é utilizada para visualizar as métricas de uma sprint na qual o usuário seleciona.
+
+#### 12.2 Ator Principal
+Gerente de Projeto.
+
+#### 12.3 Fluxo de Eventos
+##### 12.4 Fluxo Básico
+Esse caso de uso se inicia quando o usuário deseja visualizar as métricas de uma determinada sprint.
+1. Ao clicar na opção 'Ver métricas de uma Sprint’, o arquivo é carregado.<br />
+2. O arquivo é aberto apresentando as métricas da Sprint.<br />
+3. Ao fechar o arquivo o membro é redirecionado a página inicial da Sprint.<br />
+4. O caso de uso se encerra.<br />
+##### 12.5 Fluxos Alternativos
+Não se aplica.
+
+##### 12.6 Fluxo de Exceção
+[FE01] Métricas não encontradas
+Caso a sprint ainda não possua nenhum dado no banco o sistema apresenta uma mensagem de erro e retorna para a página da sprint.
+
+#### 12.7 Condições Prévias
+
+#### 12.7.1 Sprint criada
+O projeto deve possuir alguma sprint cadastrada, e o usuário precisa selecionar de qual sprint deseja visualizar as métricas.
+
+#### 12.8 Condições Posteriores
+Não há condições posteriores para esse caso de uso.
+
+#### 12.9 Regras de negócio
 Não se aplica.
 
 
