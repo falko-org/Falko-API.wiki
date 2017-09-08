@@ -233,7 +233,7 @@ Ao final do caso de uso:
 Esta funcionalidade irá fornecer a possibilidade de integrar a aplicação ao github a fim de coletar informações dos projetos desenvolvidos.
 
 #### 7.2 Ator Principal
-Destinado ao gerente da aplicação.
+Gerente do projeto e Desenvolvedores.
 
 #### 7.3 Fluxo de Eventos
 1. O usuário irá solicitar integração entre a conta da aplicação Falko com Github.<br />
