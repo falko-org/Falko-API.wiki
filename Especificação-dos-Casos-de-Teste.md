@@ -12,6 +12,7 @@
 06/09/2017 | 0.8| Inserção casos de uso: Planejar Sprint | Matheus Roberto |
 06/09/2017 | 0.9| Inserção casos de uso: Avisar Usuário, Planejar, Acompanhar Revisão | Vinícius Cantuária |
 07/09/2017 | 0.10| Inserção casos de uso: Integrar Github, Listar integrantes, Exibir métricas | Leonardo dos Santos |
+07/09/2017 | 0.11| Inserção casos de uso: Expor Releases, Gerenciar Sprint, Ver métricas de uma Sprint | Mateus de Oliveira |
 
 ## UC 01- Manter Usuário
 
@@ -296,6 +297,178 @@ O usuário será informado de que não poderá obter acesso àqueles dados, pois
 4. Dados necessários:
 
 Efetuar login, repositório sincronizado browser atualizado. 
+
+## UC 10-Expor Releases
+
+#### TC 02 Visualização das Releases com sucesso
+1.Descrição:
+
+<p aling="justify"> Esse caso de testes tem como função checar se as releases  do projeto estão sendo expostas corretamente.</p>
+
+2.Pré-Condições:
+
+<p aling="justify"> O usuário deverá acessar o projeto desejado para ver suas Releases.</p>
+
+3.Pós-Condições:
+
+<p aling="justify"> O sistema apresenta todas as releases existentes no projeto.</p>
+
+#### TC 02 - Falha ao expor Releases
+
+1.Descrição:
+
+<p aling="justify">Esse caso de teste identifica o insucesso ao exibir expor releases de um projeto. </p>
+
+2.Pré-Condições:
+
+<p aling="justify"> O usuário deverá acessar o projeto desejado para ver suas releases, mas o projeto ainda não possui nenhuma release</p>
+
+3.Pós-Condições:
+
+<p aling="justify"> O sistema apresenta uma mensagem de erro informando que o projeto ainda não possui releases</p>
+
+
+## UC 11-Gerenciar Sprint
+
+#### TC 01 - Cadastrar Sprint com sucesso
+
+1. Descrição:
+
+<p aling="justify"> Este Caso de Teste verificará se a Sprint foi criada corretamente</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O usuário deve estar logado em algum projeto e clicar na opção de cadastrar uma nova sprinto</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> Apenas o gerente de projetos cadastrado poderá inserir projetos ou sincronizar com o github, assim como realizar a alteração ou descarte do seu perfil, visualização das informações sobre os projetos a serem gerenciados (issues, sprints, rendimento) e quaisquer outras atividades na plataforma. </p>
+
+4. Dados Necessários:
+
+<p aling="justify"> Data de início, Duração, Objetivos e Planejamento da Sprint. </p>
+
+#### TC 02 - Falha ao cadastrar Sprint
+
+1. Descrição:
+
+<p aling="justify"> Esse teste será responsável por verificar se houve alguma falha no cadastro da Sprint</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve solicitar o cadastro de uma nova Sprint mas fornecer algum campo inválido ou vazio</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O sistema apresenta uma mensagem de erro, destaca os campos inválidos, mas sem sair da página de cadastro.</p>
+
+4. Dados Necessários:
+
+<p aling="justify">Data de início, Duração, Objetivos e Planejamento da Sprint. </p>
+
+#### TC 03 - Editar Sprint com sucesso
+
+1. Descrição:
+
+<p aling="justify"> Esse teste verificará se foi possível editar o perfil da Sprint.</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve acessar a página de uma sprint e solicitar a edição da mesma.</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> A alteração da Sprint é feita com sucesso e o usuário é direcionado para a página da Sprint atualizada</p>
+
+4. Dados Necessários:
+
+<p aling="justify">Data de início, Duração, Objetivos e Planejamento da Sprint. </p>
+
+#### TC 04 -Falha na alteração do perfil do gerente
+
+1. Descrição:
+
+<p aling="justify"> Este caso de teste irá detectar insucesso no processo de alteração dos dados da Sprint</p>
+
+2. Pré-Condições:
+
+<p aling="justify">O gerente deve clicar em editar Sprint e preencher os dados solicitados nos campos de maneira inválida ou não informá-los.</p>
+
+3. Pós-Condições:
+
+<p aling="justify">O sistema apresentará mensagem de erro mostrando os campos cujo preenchimento foi inválido e aguardará que o usuário preencha-os novamente e submeta a alteração.</p>
+
+4. Dados Necessários:
+
+<p aling="justify">Data de início, Duração, Objetivos e Planejamento da Sprint.</p>
+
+#### TC 05 Cancelar Sprint
+
+1. Descrição:
+
+<p aling="justify"> Este caso de uso identificará sucesso em tentativas de cancelamento da Sprint pelo gerente.</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve estar logado em sua conta para solicitar o cancelamento e confirmar a sua senha através de uma caixa de diálogo apresentada.</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O sistema informa que a Sprint foi cancelada, porém os dados da mesma continuarão no banco de dados por motivos de avaliação de desempenho</p>
+
+4. Dados Necessários:
+
+<p aling="justify">Senha</p>
+
+#### TC 06 - Falha ao cancelar uma Sprint
+
+1. Descrição:
+
+<p aling="justify">Este caso de teste detecta insucesso na tentativa de cancelar uma Sprint</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve estar logado no sistema, em sua página de perfil e no momento de confirmar a senha para cancelamento da sprint preencher de modo inválido a senha.</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O sistema apresenta uma mensagem informando que não foi possível cancelar a sprint.</p>
+
+4. Dados Necessários:
+
+<p aling="justify">Senha</p>
+
+
+## UC 12  Ver Métricas de uma Sprint
+
+#### TC 01 - Ver métricas com sucesso.
+
+1.Descrição:
+
+<p aling="justify"> Esse caso de teste detecta se as métricas de uma Sprint estão sendo informadas com sucesso</p>
+
+2.Pré-Condições:
+
+<p aling="justify"> O usuário deverá acessar a Sprint desejada para ver suas Métricas..</p>
+
+3.Pós-Condições:
+
+<p aling="justify"> Apresentação das Métricas.</p>
+
+
+#### TC 02 - Falha ao exibir as métricas
+
+1.Descrição:
+
+<p aling="justify">Esse caso de teste identifica o insucesso ao exibir métricas de uma Sprint </p>
+
+2.Pré-Condições:
+
+<p aling="justify"> O usuário deverá acessar a Sprint desejada para ver suas Métricas, mas essa sprint não possui dados suficientes para o cálculo das métricas.</p>
+
+3.Pós-Condições:
+
+<p aling="justify"> O sistema apresenta uma mensagem de erro informando que não foi possível visualizar as métricas por falta de dados.</p>
 
 
 ## UC16 - Revisar
