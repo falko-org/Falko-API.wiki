@@ -13,7 +13,8 @@
 06/09/2017 | 0.9| Inserção dos casos de uso 19 e 20 | Pedro Kelvin |
 07/09/2017 | 0.10| Inserção dos casos de uso integrar Github, exibir métricas e listar integrantes | Leonardo Dos Santos |
 07/09/2017 | 0.11| Inserção do caso de uso Expor Releases| Mateus de Oliveira |
-07/09/2017 | 0.12| Inserção do caso de uso Ver Métricas de uma Sprint| Mateus de Oliveira |
+07/09/2017 | 0.12| Inserção do caso de uso Gerenciar Sprint| Mateus de Oliveira |
+07/09/2017 | 0.13| Inserção do caso de uso Ver Métricas de uma Sprint| Mateus de Oliveira |
 ### 1. UC01 - Manter Usuário
 
 #### 1.1 Breve Descrição
@@ -376,6 +377,91 @@ Não há condições posteriores para esse caso de uso.
 
 #### 10.6 Regras de negócio
 Não se aplica.
+
+### UC11 Gerenciar Sprint
+
+#### 11.1 Breve Descrição
+Esse caso de uso permite realizar as funções do CRUC de uma sprint. Isto é: Cadastrar, Ver, Editar e Cancelar (Create Read Update Cancel).
+
+#### 11.2 Ator Principal
+Gerente de Projeto.
+
+#### 11.3 Fluxo de Eventos
+
+##### 11.4 Fluxo Básico
+1. O gerente entra em um projeto.<br />
+2. O gerente clica na opção “Sprints”.<br />
+3. Ao clicar na pergunta enviada ao feed as seguintes opções aparecem para o membro:<br />
+i. Cadastrar Sprint[FA01]<br />
+ii. Ver Sprint[FA02]<br />
+iii. Editar Sprint[FA03]<br />
+iv. Cancelar Sprint[FA04]<br />
+4. O membro seleciona a opção e vai para a janela do fluxo desejado.<br />
+##### 11.5 Fluxos Alternativos
+[FA01] Cadastrar Sprint
+
+1. O gerente opta pelo botão "Criar Sprint".<br />
+2. Para cadastrar uma sprint é necessário o preenchimento dos campos : Data de início, Duração, Objetivos e Planejamento da Sprint.[FE01].<br />
+3. O gerente preenche os campos.<br />
+4. O sistema valida os campos.<br />
+5. O caso de uso se encerra.<br />
+
+[FA02] Ver Sprint
+
+1. O gerente escolhe a sprint que deseja visualizar e clica nela.<br />
+
+2. O sistema abre a página da sprint com suas referentes informações.<br />
+
+3. O caso de uso é encerrado.<br />
+
+[FA03] Editar Sprint
+
+1. O gerente escolhe a sprint que deseja editar.<br />
+2. Na página da sprint o gerente clica na opção “Editar” .<br />
+3. O gerente entra com as novas informações para a sprint e clica no botão para confirmar.<br />
+4. O sistema valida as informações por meio do fluxo de exceção referente das mesmas. <br />
+
+[FA04] Cancelar Sprint
+1. O gerente seleciona a sprint que deseja cancelar.<br />
+
+2. O usuário clica na opção “Cancelar Sprint”.<br />
+
+3. O usuário confirma o cancelamento da Sprint.<br />
+
+4. A sprint é dada como cancelada pelo sistema.<br />
+
+5. O sistema retorna para a página da Sprint.<br />
+
+##### 11.6 Fluxo de Exceção
+[FE01] Valida data
+O sistema valida se a data está de acordo com o modelo apresentado para o usuário DD/MM/YYYY.
+
+#### 11.7 Condições Prévias
+#### 11.7.1 Logar
+O usuário precisa estar logado no sistema.
+
+#### 11.7.2 Existir projeto
+É necessário a existência de algum projeto no sistema, e que o usuário escolha-o.
+
+#### 11.8 Condições Posteriores
+Ao final do caso de uso:
+
+1. Uma sprint sera criada.<br />
+
+2. Todas as sprints do projeto serão apresentadas para o usuário.<br />
+
+3. As informações referentes a sprint serão alteradas<br />
+
+4. A sprint será dada como cancelada pelo gerente.<br />
+
+#### 11.9 Regras de negócio
+
+| Campo | Formato | Obrigatoriedade | Valor |
+| --- | --- | --- | --- |
+| Data de início| Tipo Data de 10 caracteres | Sim |  dd/mm/yyyy  |
+| Duração | Inteiro de 1 a 10 caracteres | Sim |    |
+| Objetivos |  String de 5 á 140 caracteres | Sim |    |
+|  Planejamento da Sprint | String de 5 à 500 caracteres | Sim |    |
 
 ### UC12 Ver Métricas de uma Sprint
 
