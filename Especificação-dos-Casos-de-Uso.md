@@ -16,6 +16,7 @@
 07/09/2017 | 0.12| Inserção do caso de uso Gerenciar Sprint| Mateus de Oliveira |
 07/09/2017 | 0.13| Inserção do caso de uso Ver Métricas de uma Sprint| Mateus de Oliveira |
 10/09/2017 | 0.14| Inserção do caso de uso Filtrar Métricas| Daniel Oda |
+10/09/2017 | 0.14| Inserção do caso de uso Pesquisar projeto| Daniel Oda |
 
 ### 1. UC01 - Manter Usuário
 
@@ -262,6 +263,40 @@ no dashboard.
 #### 4.6. Mensagens
 1. [ME01] - “Dashboard atualizado”.
 2. [ME02] - “Falha ao atualizar dashboard”.
+
+
+### UC05 - Pesquisar projetos
+
+#### 5. Breve Descrição
+Este caso de uso permite ao usuário pesquisar no Falko o projeto desejado.
+
+#### 5.1 Ator Principal
+  1. Gerente
+
+#### 5.2 Fluxo de Eventos
+  1. O usuário acessa a página de home do Falko.
+  2. O usuário seleciona a opção de busca e digita o nome do projeto desejado.
+  3. O sistema apresenta o resultado de projetos relacionados ao nome digitado. [FE01]
+  4. O usuário seleciona o projeto desejado. 
+  5. O sistema exibe a página do projeto.
+  6. O caso de uso se encerra.
+
+##### 5.2.1 Fluxos de Exceção
+1. O usuário digita o nome do projeto desejado.
+2. O sistema apresenta mensagem de erro notificando o usuário. [ME02]
+3. O caso de uso é encerrado.
+
+#### 5.3 Condições Prévias
+
+1. O usuário deve estar cadastrado e em sessão ativa.
+
+#### 5.4 Condições Posteriores
+
+1. O sistema apresenta os projetos relacionados ao que foi digitado no campo de pesquisa.
+
+#### 5.5. Mensagens
+1. [ME01] - “Falha ao localizar projeto”.
+
 
 ### 7. UC04 - Integrar GitHub
 
