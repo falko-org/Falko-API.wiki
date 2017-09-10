@@ -16,7 +16,7 @@
 07/09/2017 | 0.12| Inserção do caso de uso Gerenciar Sprint| Mateus de Oliveira |
 07/09/2017 | 0.13| Inserção do caso de uso Ver Métricas de uma Sprint| Mateus de Oliveira |
 10/09/2017 | 0.14| Inserção do caso de uso Filtrar Métricas| Daniel Oda |
-10/09/2017 | 0.14| Inserção do caso de uso Pesquisar projeto| Daniel Oda |
+10/09/2017 | 0.15| Inserção do caso de uso Pesquisar projeto| Daniel Oda |
 
 ### 1. UC01 - Manter Usuário
 
