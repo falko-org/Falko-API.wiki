@@ -15,6 +15,8 @@
 07/09/2017 | 0.11| Inserção do caso de uso Expor Releases| Mateus de Oliveira |
 07/09/2017 | 0.12| Inserção do caso de uso Gerenciar Sprint| Mateus de Oliveira |
 07/09/2017 | 0.13| Inserção do caso de uso Ver Métricas de uma Sprint| Mateus de Oliveira |
+10/09/2017 | 0.14| Inserção do caso de uso Filtrar Métricas| Daniel Oda |
+
 ### 1. UC01 - Manter Usuário
 
 #### 1.1 Breve Descrição
@@ -226,6 +228,40 @@ Ao final do caso de uso:
 | --- | --- | --- | --- |
 | Login | String de 5 a 10 caracteres | Sim |    |
 | Senha | String 5 a 8 caracteres | Sim |    |
+
+
+### UC04 - Filtrar Métricas
+
+#### 4.1 Breve Descrição
+Este caso de uso permite ao usuário selecionar as métricas que considera mais relevantes para a exibição
+no dashboard.
+
+#### 4.2 Ator Principal
+  1. Gerente
+
+#### 4.3 Fluxo de Eventos
+  1. O usuário acessa a página de Projeto do Falko.
+  2. O usuário seleciona a opção de filtrar.
+  3. O usuário seleciona as opções de métricas desejadas . [FE01]
+  4. O sistema autualiza o dashboard do projeto de acordo com o novo filtro. [ME01]
+  5. O caso de uso é encerrado.
+
+##### 4.2.1 Fluxos de Exceção
+1. O usuário seleciona as opções de métricas desejadas.
+2. O sistema apresenta mensagem de erro notificando o usuário. [ME02]
+3. O caso de uso é encerrado.
+
+#### 4.4 Condições Prévias
+
+1. O usuário deve estar cadastrado e em sessão ativa.
+
+#### 4.5 Condições Posteriores
+
+1. O sistema atualiza o dashboard com as métricas mais relevantes para o usuário.
+
+#### 4.6. Mensagens
+1. [ME01] - “Dashboard atualizado”.
+2. [ME02] - “Falha ao atualizar dashboard”.
 
 ### 7. UC04 - Integrar GitHub
 
