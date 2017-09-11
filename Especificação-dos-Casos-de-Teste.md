@@ -182,7 +182,127 @@
 
 <p aling="justify"> login, senha </p>
 
+##  UC04 - Filtrar métricas
 
+#### TC 01 - Filtragem de métricas
+
+1. Descrição:
+
+<p aling="justify"> Este Caso de Teste verificará se o sistema responde ao filtro corretamente</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O usuário deve estar logado e solicitar a opção “filtrar métricas”</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O sistema exibirá as métricas selecionadas pelo usuário preferêncialmente.</p>
+
+#### TC 02 - Falha ao filtrar métricas
+
+1. Descrição:
+
+<p aling="justify"> Este Caso de Teste verificará se o sistema falha ao exibir as métricas de forma preferêncialmente.</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O usuário deve estar logado e solicitar a opção “filtrar métricas”</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O sistema ira informar o erro de obtenção de métricas </p>
+
+##  UC05 - Pesquisar projeto
+
+#### TC 01 - Pesquisar projeto
+
+1. Descrição:
+
+<p aling="justify"> Este Caso de Teste verificará se o sistema responde à pesquisa corretamente</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O usuário deve estar logado e solicitar a opção “pesquisar”</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> Apenas se a pesquisa for válida, ou seja, compreender apenas caracteres válidos, será retornado o projeto pesquisado </p>
+
+4. Dados Necessários:
+
+<p aling="justify"> nome do projeto </p>
+
+## UC 06 - Manter Sprint
+
+#### TC 01 - Cadastrar sprint com sucesso
+
+1. Descrição:
+
+<p aling="justify"> Este Caso de Teste verificará se a sprint foi cadastrada no sistema corretamente</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O usuário deve estar na página de login e possuir projeto no Falko</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O gerente será capaz de criar, vizualizar, editar e abortar uma sprint.  </p>
+
+#### TC 02 - Falha ao cadastrar sprint.
+
+1. Descrição:
+
+<p aling="justify"> Esse teste será responsável por verificar se houve insucesso no cadastro de sprint</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve solicitar a criação de uma sprint com dados inválidos. </p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O sistema indica a ocorrência do erro salientando os campos inválidos sem sair da página de cadastro.</p>
+
+#### TC 03 - Editar sprint com sucesso
+
+1. Descrição:
+
+<p aling="justify"> Esse teste verificará se foi possível editar os dados de uma sprint.</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve solicitar a edição, preencher todos os campos de maneira válida e finalizar.</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> A edição de sprint é feita com sucesso e ele é direcionado para uma página de visualização de sprint.</p>
+
+#### TC 04 -Falha na edição de sprint
+
+1. Descrição:
+
+<p aling="justify"> Este caso de teste irá detectar insucesso no processo de alteração dos dados de uma sprint</p>
+
+2. Pré-Condições:
+
+<p aling="justify">O gerente deve solicitar a edição de sprint e altera os dados de forma inválida. </p>
+
+3. Pós-Condições:
+
+<p aling="justify">O sistema apresentará mensagem de erro mostrando os campos cujo preenchimento foi inválido e aguardará que o usuário preencha-os novamente e submeta a alteração.</p>
+
+#### TC 05 - Abortar sprint com sucesso
+
+1. Descrição:
+
+<p aling="justify"> Este caso de uso identificará sucesso na abortagem de uma sprint.</p>
+
+2. Pré-Condições:
+
+<p aling="justify"> O gerente deve estar logado e possuir projeto em sua conta para solicitar a opção de abortar sprint.</p>
+
+3. Pós-Condições:
+
+<p aling="justify"> O sistema informa que a sprint foi abortada com sucesso e o redireciona para a página de projeto.</p>
 
 ## UC07 - Integrar Github
 
