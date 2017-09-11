@@ -297,6 +297,58 @@ Este caso de uso permite ao usuário pesquisar no Falko o projeto desejado.
 #### 5.5. Mensagens
 1. [ME01] - “Falha ao localizar projeto”.
 
+### UC06 - Manter Sprint
+
+#### 6.1 Breve Descrição
+
+A funcionalidade de manter sprint estabelece quase todas as operações CRUD, tendo a opção de deletar removida e subistituída pela funcionalidade abortar, visto que uma sprint pode ter seu
+planejamento interrompido, mas não pode ter seus dados apagados.
+
+#### 6.2 Ator Principal
+
+Gerente
+
+#### 6.3 Fluxo de Eventos
+##### 6.3.1 Fluxo Básico
+
+1. O gerente opta pela opção de ver sprint. [FA01] [FA02]
+2. Os dados da sprint são exibidos pelo sistema.
+3. O caso de uso é finalizado.
+
+##### 6.3.2 Fluxos Alternativos
+
+##### [FA01] Esse Fluxo inicia no momento em que o gerente decide alterar os dados de sua sprint.
+
+1. Gerente seleciona a opção “alterar sprint”
+2. O gerente é direcionado à página de cadastro de sprint, em que estão dispostos todos os campos para edição. [FE01]
+3. O gerente altera as informações desejadas.
+4. O sistema realiza a validação das alterações.
+5. O cadastro é atualizado com sucesso.
+
+##### [FA02] Esse Fluxo inicia com a decisão do gerente de abortar a sprint.
+
+1. O gerente acessa a botão “abortar sprint”.
+2. O gerente confirma a ação.
+3. A sprint é abortada.
+
+##### 6.3.3 Fluxo de Exceção
+
+##### [FE01]Validação de Nome.
+
+No passo 3  referente ao fluxo básico o gerente informa o nome de forma inválida ou não preenche. O sistema apresenta mensagem informando o erro e insiste o preenchimento exibindo o campo em branco novamente.
+nascimento inválida ou não fornece. O sistema informa o erro e limpa o campo para que seja preenchido mais uma vez.
+
+#### 6.4 Condições Prévias
+
+##### 6.4.1 Logar no Sistema
+
+Estar logado no sistema como gerente de projetos e possuir projeto no Falko.
+
+#### 6.5 Condições Posteriores
+
+Ao final do caso de uso:
+Uma sprint poderá ser criada, editada, vista e abortada.
+Dados de uma sprint existente serão alterados.
 
 ### 7. UC04 - Integrar GitHub
 
