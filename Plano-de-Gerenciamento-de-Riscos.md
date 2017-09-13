@@ -8,6 +8,7 @@
 30/08/2017 | 0.4| Adicionando topico referencias no documento | Matheus Bernardo |
 30/08/2017 | 0.5| Adicionando topico categoria dos riscos no documento | Matheus Bernardo |
 12/09/2017 | 1.0| Primeira versao atualizada| Matheus Bernardo |
+
 # 1. Introdução
 
 <p align="justify"> O plano de gerenciamento de riscos é um artefato gerado pela execução do processo planejar o gerenciamento de riscos, esse documento descreve como irão ser executadas as atividades relacionadas ao gerenciamento de riscos. O gerenciamento de riscos tem como objetivo aumentar a probabilidade e o impacto de eventos positivos e reduzir a probabilidade e o impacto de eventos negativos. (PMBOK)

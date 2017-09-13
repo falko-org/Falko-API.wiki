@@ -1,6 +1,7 @@
 ## Sobre
 
 ## Repositório de Trabalho
+Este repositório é destinado exclusivamente ao Back-End da aplicação. Para visualizar o Front-End acesso nosso [Segundo Repositório](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/).
 
 ## Equipe de Gerenciamento
 
