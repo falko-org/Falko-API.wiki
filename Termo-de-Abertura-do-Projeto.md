@@ -8,8 +8,7 @@
 | 22/08 | 0.4 | Adicionando orçamento do Projeto | Lucas Martins |
 | 22/08 | 0.5 | Corrigindo equações | Lucas Martins |
 | 22/08 | 0.6 | Corrigindo e revisando documento | Álax Alves |
-| 23/08 | 0.7 | Revisões Gerais | Matheus Richard |
-| 23/08 | 0.7 | Adicionando Nome do Projeto | Matheus Richard |
+| 23/08 | 0.7 | Revisões Gerais e adicionando o nome do projeto| Matheus Richard |
 ------------------------------------
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
