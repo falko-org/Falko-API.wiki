@@ -11,4 +11,4 @@
 ![](http://i64.tinypic.com/mn243s.jpg)
 
 * Versão 0.2
-![](http://i67.tinypic.com/2ih2oo7.png)
+![](http://i64.tinypic.com/ifvnt4.png)
