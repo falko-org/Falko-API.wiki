@@ -6,9 +6,9 @@
 
 Data de Elaboração: 04/09
 
-![EAP Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Falko/images/falko_EAP_v3.png)
+![EAP Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/falko_EAP_v3.png)
 
-[Clique aqui para uma visualização mais detalhada.](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Falko/images/falko_EAP_v3.png)
+[Clique aqui para uma visualização mais detalhada.](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/falko_EAP_v3.png)
 
 ## Versão 2.0
 
