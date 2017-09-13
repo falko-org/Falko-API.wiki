@@ -2,6 +2,22 @@ Na grande maioria das metodologias, o cronograma é um artefato de atualização
 
 # Versões 
 
+## Versão 3.0
+
+Data de Elaboração: 12/09
+
+![Cronograma Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/falko_cronograma_v3.png)
+
+[Clique aqui para uma visualização mais detalhada.](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/falko_cronograma_v3.png)
+
+## Versão 2.0
+
+Data de Elaboração: 08/09
+
+![Cronograma Versão 2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/falko_cronograma_v2.png)
+
+[Clique aqui para uma visualização mais detalhada.](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/falko_cronograma_v2.png)
+
 ## Versão 1.0
 
 Data de Elaboração: 29/08
