@@ -18,16 +18,18 @@ git clone https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd
 
 ## 2.3. No Repositório de BackEnd, Entre na Branch <i>docker_environment</i>
 ```
+cd Falko-2017.2-BackEnd/
 git checkout docker_environment
 ```
 
-## 2.4. Construa os Containers
+## 2.4. Suba o Container do BackEnd Primeiro
 ```
-docker-compose build
+docker-compose up
 ```
 
-## 2.5. Suba os Containers
+## 2.4. Suba o Container do FrontEnd 
 ```
+cd ../Falko-2017.2-FrontEnd
 docker-compose up
 ```
 
