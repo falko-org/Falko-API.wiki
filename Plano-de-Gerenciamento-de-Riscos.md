@@ -29,9 +29,9 @@
 
 <p align="justify"> Para categorizar os riscos será utilizado a EAR a seguir.
 
-![EAR](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Falko/images/falko_EAR.png)
+![EAR](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Falko/images/falko_EAR_v1.png)
 
-[Clique aqui para uma visualização mais detalhada.](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Falko/images/falko_EAR.png)
+[Clique aqui para uma visualização mais detalhada.](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Falko/images/falko_EAR_v1.png)
 
 # 6. Identificação dos riscos
 
