@@ -78,7 +78,7 @@ docker exec -it <nome_do_serviço> bash
 ```
 Dentro do Container:
 ```
-<nome_do_comando>
+# <nome_do_comando>
 ```
 Exemplo:
 ```
