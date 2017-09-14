@@ -17,6 +17,7 @@
 07/09/2017 | 0.13| Inserção do caso de uso Ver Métricas de uma Sprint| Mateus de Oliveira |
 10/09/2017 | 0.14| Inserção do caso de uso Filtrar Métricas| Daniel Oda |
 10/09/2017 | 0.15| Inserção do caso de uso Pesquisar projeto| Daniel Oda |
+14/09/2017 | 0.15| Correção do caso de uso 6| Daniel Oda |
 
 ### 1. UC01 - Manter Usuário
 
@@ -297,58 +298,63 @@ Este caso de uso permite ao usuário pesquisar no Falko o projeto desejado.
 #### 5.5. Mensagens
 1. [ME01] - “Falha ao localizar projeto”.
 
-### UC06 - Manter Sprint
+### UC06 - Manter Projeto 
 
-#### 6. Breve Descrição
+#### 6.1 Breve Descrição
 
-A funcionalidade de manter sprint estabelece quase todas as operações CRUD, tendo a opção de deletar removida e subistituída pela funcionalidade abortar, visto que uma sprint pode ter seu
-planejamento interrompido, mas não pode ter seus dados apagados.
+A funcionalidade de manter projeto estabelece as operações de CRUD, ou seja, criação, leitura, atualização e exclusão de dados relacionados ao objeto que representa a classe de projeto.Desse modo, um usuário sera capaz de criar, editar, listar e excluir um ou mais projetos.
 
-#### 6.1 Ator Principal
+#### 6.2 Ator Principal
 
 Gerente
 
-#### 6.2 Fluxo de Eventos
-##### 6.2.1 Fluxo Básico
+#### 6.3 Fluxo de Eventos
 
-1. O gerente opta pela opção de ver sprint. [FA01] [FA02]
-2. Os dados da sprint são exibidos pelo sistema.
-3. O caso de uso é finalizado.
+##### 6.3.1 Fluxo Básico
 
-##### 6.2.2 Fluxos Alternativos
+O fluxo básico inicia quando o gerente de projetos deseja criar ou integrar um projeto.
 
-##### [FA01] Esse Fluxo inicia no momento em que o gerente decide alterar os dados de sua sprint.
+1. O gerente opta pelo botão "Novo Projeto". [FA01] [FA02]
+2. A página destinada ao criação de um projeto requer o preenchimento dos campos. [FE01][FE02]
+3. O gerente preenche os campos.
+4. O sistema valida os campos.
+5. O projeto é criado.
 
-1. Gerente seleciona a opção “alterar sprint”
-2. O gerente é direcionado à página de cadastro de sprint, em que estão dispostos todos os campos para edição. [FE01]
-3. O gerente altera as informações desejadas.
-4. O sistema realiza a validação das alterações.
-5. O cadastro é atualizado com sucesso.
+##### 6.3.2 Fluxos Alternativos
 
-##### [FA02] Esse Fluxo inicia com a decisão do gerente de abortar a sprint.
+[FA01] Esse Fluxo inicia no momento em que o gerente decide editar seu projeto.
 
-1. O gerente acessa a botão “abortar sprint”.
-2. O gerente confirma a ação.
-3. A sprint é abortada.
+Gerente seleciona a opção “editar projeto”
+O gerente é direcionado à página de criação de projeto, em que estão dispostos todos os campos para edição.
+O gerente altera as informações desejadas.
+O sistema realiza a validação das alterações.
+O projeto é editado com sucesso.
 
-##### 6.2.3 Fluxo de Exceção
+[FA02] Esse Fluxo inicia com a decisão do gerente de excluir o seu projeto.
 
-##### [FE01]Validação de Nome.
+Na página do projeto o gerente seleciona a opção “excluir projeto”.
+O gerente confirma a exclusão.
+O projeto é excluído com sucesso.
 
-No passo 3  referente ao fluxo básico o gerente informa o nome de forma inválida ou não preenche. O sistema apresenta mensagem informando o erro e insiste o preenchimento exibindo o campo em branco novamente.
-nascimento inválida ou não fornece. O sistema informa o erro e limpa o campo para que seja preenchido mais uma vez.
+##### 6.3.3 Fluxo de Exceção
 
-#### 6.3 Condições Prévias
+[FE01]Validação de Nome.
 
-##### 6.3.1 Logar no Sistema
+No passo 3 referente ao fluxo básico o gerente informa o nome de forma inválida ou não preenche. O sistema apresenta mensagem informando o erro e insiste o preenchimento exibindo o campo em branco novamente.
 
-Estar logado no sistema como gerente de projetos e possuir projeto no Falko.
+[FE02]Validação de GitHub.
 
-#### 6.4 Condições Posteriores
+O sistema falha em integrar um repositório ao projeto e informa o usuário.
 
-Ao final do caso de uso:
-Uma sprint poderá ser criada, editada, vista e abortada.
-Dados de uma sprint existente serão alterados.
+#### 6.4 Condições Prévias
+
+##### 6.4.1 Logar no Sistema
+
+Estar logado no sistema como gerente de projetos.
+
+#### 6.5 Condições Posteriores
+
+Ao final do caso de uso: Um novo projeto será cadastrado no sistema. Dados de um projeto existente serão alterados. Um projeto já criado será deletado.
 
 ### 7. UC04 - Integrar GitHub
 
