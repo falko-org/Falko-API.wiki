@@ -232,77 +232,93 @@
 
 <p aling="justify"> nome do projeto </p>
 
-## UC 06 - Manter Sprint
+## UC 06- Manter Projeto
 
-#### TC 01 - Cadastrar sprint com sucesso
+#### TC 01 - Criar projeto com sucesso
 
 1. Descrição:
 
-<p aling="justify"> Este Caso de Teste verificará se a sprint foi cadastrada no sistema corretamente</p>
+<p aling="justify"> Este Caso de Teste verificará se o projeto foi criado corretamente</p>
 
 2. Pré-Condições:
 
-<p aling="justify"> O usuário deve estar na página de login e possuir projeto no Falko</p>
+<p aling="justify"> O usuário deverá estar logado e na página de projetos para selecionar a opção de criar projeto. </p>
 
 3. Pós-Condições:
 
-<p aling="justify"> O gerente será capaz de criar, vizualizar, editar e abortar uma sprint.  </p>
+<p aling="justify"> Apenas o gerente de projetos cadastrado poderá inserir projetos ou sincronizar com o github, assim como realizar a alteração ou descarte do seu perfil, visualização das informações sobre os projetos a serem gerenciados (issues, sprints, rendimento) e quaisquer outras atividades na plataforma. </p>
 
-#### TC 02 - Falha ao cadastrar sprint.
+4. Dados Necessários:
+
+<p aling="justify"> Nome, github. </p>
+
+#### TC 02 - Falha ao criar projeto
 
 1. Descrição:
 
-<p aling="justify"> Esse teste será responsável por verificar se houve insucesso no cadastro de sprint</p>
+<p aling="justify"> Esse teste será responsável por verificar se houve insucesso na criação de um projeto</p>
 
 2. Pré-Condições:
 
-<p aling="justify"> O gerente deve solicitar a criação de uma sprint com dados inválidos. </p>
+<p aling="justify"> O gerente deve solicitar o a criação de um projeto com algum campo inválido ou vazio</p>
 
 3. Pós-Condições:
 
-<p aling="justify"> O sistema indica a ocorrência do erro salientando os campos inválidos sem sair da página de cadastro.</p>
+<p aling="justify"> O sistema indica a ocorrência do erro salientando os campos inválidos sem sair da página de criação.</p>
 
-#### TC 03 - Editar sprint com sucesso
+4. Dados Necessários:
+
+<p aling="justify">Nome, github. </p>
+
+#### TC 03 - Editar projeto com sucesso
 
 1. Descrição:
 
-<p aling="justify"> Esse teste verificará se foi possível editar os dados de uma sprint.</p>
+<p aling="justify"> Esse teste verificará se foi possível editar um projeto.</p>
 
 2. Pré-Condições:
 
-<p aling="justify"> O gerente deve solicitar a edição, preencher todos os campos de maneira válida e finalizar.</p>
+<p aling="justify"> O gerente deve solicitar a edição, preencher todos os campos de maneira válida e finalizar a edição.</p>
 
 3. Pós-Condições:
 
-<p aling="justify"> A edição de sprint é feita com sucesso e ele é direcionado para uma página de visualização de sprint.</p>
+<p aling="justify"> A alteração do projeto é feita com sucesso e ele é direcionado para uma página de visualização do projeto.</p>
 
-#### TC 04 -Falha na edição de sprint
+4. Dados Necessários:
+
+<p aling="justify">Nome, github. </p>
+
+#### TC 04 -Falha na alteração do projeto
 
 1. Descrição:
 
-<p aling="justify"> Este caso de teste irá detectar insucesso no processo de alteração dos dados de uma sprint</p>
+<p aling="justify"> Este caso de teste irá detectar insucesso no processo de alteração dos dados do projeto. </p>
 
 2. Pré-Condições:
 
-<p aling="justify">O gerente deve solicitar a edição de sprint e altera os dados de forma inválida. </p>
+<p aling="justify">O gerente deve clicar em editar projeto e preencher os dados solicitados nos campos de maneira inválida ou não informá-los.</p>
 
 3. Pós-Condições:
 
 <p aling="justify">O sistema apresentará mensagem de erro mostrando os campos cujo preenchimento foi inválido e aguardará que o usuário preencha-os novamente e submeta a alteração.</p>
 
-#### TC 05 - Abortar sprint com sucesso
+4. Dados Necessários:
+
+<p aling="justify">Nome, github.</p>
+
+#### TC 05 -Excluir projeto com sucesso
 
 1. Descrição:
 
-<p aling="justify"> Este caso de uso identificará sucesso na abortagem de uma sprint.</p>
+<p aling="justify"> Este caso de uso identificará sucesso em tentativas de exclusão de um projeto.</p>
 
 2. Pré-Condições:
 
-<p aling="justify"> O gerente deve estar logado e possuir projeto em sua conta para solicitar a opção de abortar sprint.</p>
+<p aling="justify"> O gerente deve estar logado em sua conta para solicitar a exclusão.</p>
 
 3. Pós-Condições:
 
-<p aling="justify"> O sistema informa que a sprint foi abortada com sucesso e o redireciona para a página de projeto.</p>
+<p aling="justify"> O sistema informa que o projeto foi deletado com sucesso e o redireciona para a página principal.</p>
 
 ## UC07 - Integrar Github
 
