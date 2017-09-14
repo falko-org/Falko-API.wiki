@@ -20,7 +20,7 @@ Este repositório é destinado exclusivamente ao Back-End da aplicação. Para v
 |Adrianne Alves da Silva | moranguinhodri@gmail.com | [drianne](https://github.com/drianne) |
 |Daniel Ashton Oda | danieloda35@gmail.com | [danieloda](https://github.com/danieloda) |
 |Leonardo Dos Santos Silva Barreiros | leossb36@gmail.com | [leossb36](https://github.com/leossb36) |
-|Mateus de Oliveira Barbosa | maaaaateeeeeus@gmail.com | [MateusO97](https://github.com/MateusO97)|
+|Mateus de Oliveira Barbosa | mat97_@hotmail.com | [MateusO97](https://github.com/MateusO97)|
 |Matheus Roberto Alves da Silva | matheus456456@gmail.com | [Matheus456](https://github.com/Matheus456) |
 |Pedro Kelvin de Castro M Batista | pedrokelvin2006@gmail.com | [pedrokelvin](https://github.com/pedrokelvin) |
 |Vinícius de Castro Cantuária | cantuariavc@gmail.com | [cantuariavc](https://github.com/cantuariavc) |
