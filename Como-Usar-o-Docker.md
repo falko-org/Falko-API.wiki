@@ -63,3 +63,12 @@ docker ps
 ```
 docker rm -f idDoContainer
 ```
+
+## 3.7 Como Executar Comandos do Rails _Dockerizado_
+```
+docker exec <nome_do_serviço> <comando_desejado>
+```
+Exemplo:
+```
+docker exec falko-server bash rails generate model User name:string
+```
