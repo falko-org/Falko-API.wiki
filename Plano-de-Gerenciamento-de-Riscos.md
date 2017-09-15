@@ -9,6 +9,7 @@
 30/08/2017 | 0.5| Adicionando topico categoria dos riscos no documento | Matheus Bernardo |
 12/09/2017 | 1.0| Primeira versao atualizada| Matheus Bernardo |
 12/09/2017 | 1.1| Correções dos tópicos 1 a 4 | Matheus Richard |
+15/09/2017 | 1.2| Correções dos tópicos 5 a 12 | Matheus Richard |
 
 # 1. Introdução
 
@@ -36,7 +37,7 @@
 
 # 6. Identificação dos riscos
 
-<p align="justify">É um processo essencial na gerência de riscos pois permite ao time a entender melhor os riscos conhecido e assim se antecipar aos possíveis eventos que irão ocorrer durante o projeto. Para o projeto foi decidido a utilização de duas técnicas que estão listadas no PMBOK são elas, Brainstorming e Análise SWOT.
+<p align="justify">É um processo essencial na gerência de riscos pois permite ao time a entender melhor os riscos conhecido e assim se antecipar aos possíveis eventos que irão ocorrer durante o projeto. Para o projeto foi decidido a utilização de duas técnicas listadas no PMBOK, são elas: Brainstorming e Análise SWOT.
 <p align="justify">No brainstorming irá ocorrer uma reunião onde com o EAR será discutido pelo time todos os possíveis riscos e com a análise SWOT o projeto será avaliado em forças, oportunidades, fraquezas e ameaças.
 
 # 7. Registro dos Riscos
@@ -47,15 +48,16 @@
 --------- | ------ | ------- | ------- | -----------
 
 <p align="justify">Depois os riscos irão ser interpretados de forma a deixar claro como agir caso algum ocorra, por meio do modelo abaixo.
+
 | ID | Impacto |	Probabilidade  |	Prioridade	|  Estratégia  |	Responsável |
 -----| ------- | ----------------- | -------------- | -----------  |  ------------- |
  xxx | | | | |   
-Monitoramento | |
-Controle | |
+**Monitoramento** | |
+**Controle** | |
 
 # 8. Probabilidade e impacto dos riscos
 
-<p align="justify">Para uma análise confiável dos riscos e uma priorização dos mesmos é necessário uma definição de níveis de probabilidade e impacto dos riscos. Para isso será utilizado algumas escalas e depois por meio de uma matriz será definido a escala de prioridade.
+<p align="justify">Para uma análise confiável dos riscos e uma priorização dos mesmos é necessária uma definição de níveis de probabilidade e impacto dos riscos. Para isso serão utilizadas algumas escalas e depois por meio de uma matriz será definida a escala de prioridade.
 
 ## 8.1. Tabela de probabilidade
 
@@ -102,13 +104,13 @@ Com base nessa matriz o time definiu como categorizar por prioridade.
 
 # 10. Planejamento de respostas aos riscos
 
-<p align="justify">A atividade de resposta aos riscos tem como objetivo aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto. Como já falado os riscos serão classificados em dois tipos, riscos negativos e riscos positivos.
+<p align="justify">A atividade de resposta aos riscos tem como objetivo aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto. Como citado anteriormente, os riscos serão classificados em dois tipos: riscos negativos e riscos positivos.
 
 ## 10.1. Riscos negativos
-<p align="justify">São aqueles que caso ocorram podem afetar negativamente o projeto. Seguindo uma abordagem baseado no PMBOK será utilizada as seguintes atitudes diante esses riscos.
+<p align="justify">São aqueles que, caso ocorram, podem afetar negativamente o projeto. Seguindo uma abordagem baseado no PMBoK será utilizada as seguintes atitudes diante esses riscos.
 
 ### 10.1.1. Prevenir 
-<p align="justify">Estratégia de resposta ao risco  para eliminar a ameaça ou proteger o projeto do seu impacto. Envolve a alteração dos planejamentos do projeto de forma a por exemplo estender o cronograma ou reduzir o escopo.
+<p align="justify">Estratégia de resposta ao risco  para eliminar a ameaça ou proteger o projeto do seu impacto. Envolve a alteração dos planejamentos do projeto de forma a, por exemplo, estender o cronograma ou reduzir o escopo.
 
 ### 10.1.2. Transferir
 <p align="justify">Essa estratégia consiste em transferir o impacto e a responsabilidade de resposta da ameaça para terceiros. Nao elimina o risco, nem nega a existência desse risco. Esse esforço por meio de um acordo na maioria das vezes é tirado para terceiros.
@@ -120,16 +122,16 @@ Com base nessa matriz o time definiu como categorizar por prioridade.
 <p align="justify">Essa estratégia consiste em a equipe reconhecer o risco e não agir, a menos que ele ocorra. Quando qualquer método já exposto  é inviável então essa abordagem deve ser aplicada.
 
 ## 10.2. Riscos Positivos
-<p align="justify">São aqueles que caso ocorram podem afetar positivamente o projeto. Seguindo uma abordagem baseado no PMBOK será utilizada as seguintes atitudes diante esses riscos.
+<p align="justify">São aqueles que caso ocorram podem afetar positivamente o projeto. Seguindo uma abordagem baseada no PMBOK serão utilizadas as seguintes atitudes diante esses riscos.
 
 ### 10.2.1. Explorar
-<p align="justify">Essa estratégia tem como objetivo auxiliar a organização a garantir que aquela oportunidade seja concretizada, isso pode ser alcançado eliminando incertezas associadas aquele risco positivo
+<p align="justify">Essa estratégia tem como objetivo auxiliar a organização a garantir que aquela oportunidade seja concretizada. Isso pode ser alcançado eliminando incertezas associadas aquele risco positivo.
 
 ### 10.2.2.  Melhorar
-<p align="justify">Melhorar é utilizada para aumentar a probabilidade e/ou impacto de um risco positivo. Identificar e maximizar os principais fatores que contribuem com esse risco pode aumentar a probabilidade e/ou impacto
+<p align="justify">Melhorar é uma estratégia utilizada para aumentar a probabilidade e/ou impacto de um risco positivo. Identificar e maximizar os principais fatores que contribuem com esse risco pode aumentar a probabilidade e/ou impacto
 
 ### 10.2.3. Compartilhar
-<p align="justify">Compartilhar um risco significa de certa forma uma transferência, parcialmente ou integralmente, da responsabilidade daquele risco ao um terceiro que tenha mais capacidade de explorá-lo
+<p align="justify">Compartilhar um risco significa de certa forma uma transferência, parcialmente ou integralmente, da responsabilidade daquele risco ao um terceiro que tenha mais capacidade de explorá-lo.
 
 ### 10.2.4. Aceitar
 <p align="justify">Essa estratégia consiste em reconhecer que essa oportunidade existe porém não persegui-la.
@@ -137,7 +139,7 @@ Com base nessa matriz o time definiu como categorizar por prioridade.
 
 # 11. Controle dos riscos
 
-<p align="justify">Segundo o PMBOK, essa atividade consiste em implementar  o processo de resposta aos riscos previamente planejado, além de avaliar possíveis novos riscos e verificar se as respostas estão sendo eficazes. O projeto irá utilizar a opinião do time de gerência e reuniões de forma a alocar tempo  e atenção a essas atividades.
+<p align="justify">Segundo o PMBOK, essa atividade consiste em implementar  o processo de resposta aos riscos previamente planejado, além de avaliar possíveis novos riscos e verificar se as respostas estão sendo eficazes. O projeto irá utilizar a opinião do time de gerência e reuniões de forma a alocar tempo e atenção a essas atividades.
 
 
 # 12. Referência Bibliográfica
