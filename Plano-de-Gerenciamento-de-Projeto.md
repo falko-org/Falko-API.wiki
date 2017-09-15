@@ -4,7 +4,7 @@
 |:----:|:------:|:---------:|:-----:|
 |15/09/2017|0.1|Criação da estrutura do documento| Matheus Richard |
 |15/09/2017|0.2|Editando tópicos| Matheus Richard |
-|15/09/2017|0.2|Editando links| Matheus Richard |
+|15/09/2017|0.3|Editando links| Matheus Richard |
 
 ***
 
