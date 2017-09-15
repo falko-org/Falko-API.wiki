@@ -18,19 +18,22 @@
 10/09/2017 | 0.14| Inserção do caso de uso Filtrar Métricas| Daniel Oda |
 10/09/2017 | 0.15| Inserção do caso de uso Pesquisar projeto| Daniel Oda |
 14/09/2017 | 0.15| Correção do caso de uso 6| Daniel Oda |
+15/09/2017 | 0.16| Revisão dos casos de usos | Matheus Roberto e Pedro Kelvin |
 
-### 1. UC01 - Manter Usuário
+### 1. UC01 Login
 
-#### 1.1 Breve Descrição
+### 2. UC02 - Manter Usuário
+
+#### 2.1 Breve Descrição
 
 A funcionalidade de manter usuário estabelece as operações de CRUD, ou seja, criação, leitura, atualização e exclusão de dados relacionados ao objeto que representa a classe de usuário. Nesse sentido, ela define que o usuário poderá criar uma conta no sistema e, a partir disto, logar , atualizar as suas informações ou excluir os seus registros.
 
-#### 1.2 Ator Principal
+#### 2.2 Ator Principal
 
 Gerente
 
-#### 1.3 Fluxo de Eventos
-##### 1.3.1 Fluxo Básico
+#### 2.3 Fluxo de Eventos
+##### 2.3.1 Fluxo Básico
 
 O fluxo básico inicia quando o gerente de projetos deseja realizar o cadastro no sistema.
 
@@ -40,7 +43,7 @@ O fluxo básico inicia quando o gerente de projetos deseja realizar o cadastro n
 4. O sistema valida os campos.
 5. O cadastro é finalizado.
 
-##### 1.3.2 Fluxos Alternativos
+##### 2.3.2 Fluxos Alternativos
 
 ##### [FA01] Esse Fluxo inicia no momento em que o gerente decide alterar seu cadastro.
 
@@ -57,7 +60,7 @@ O fluxo básico inicia quando o gerente de projetos deseja realizar o cadastro n
 3. O gerente confirma a exclusão.
 4. O cadastro do gerente é excluído com sucesso.
 
-##### 1.3.3 Fluxo de Exceção
+##### 2.3.3 Fluxo de Exceção
 
 ##### [FE01]Validação de Nome.
 
@@ -79,22 +82,22 @@ No passo 3 do fluxo básico o gerente preenche o campo relativo à Empresa/Organ
 
 No passo 3 do fluxo básico o gerente fornece uma data de nascimento inválida ou não fornece. O sistema informa o erro e limpa o campo para que seja preenchido mais uma vez.
 
-#### 1.4 Condições Prévias
+#### 2.4 Condições Prévias
 
-##### 1.4.1 Logar no Sistema
+##### 2.4.1 Logar no Sistema
 
 Estar logado no sistema como gerente de projetos.
 
-#### 1.5 Condições Posteriores
+#### 2.5 Condições Posteriores
 
 Ao final do caso de uso:
 Um gerente será cadastrado no sistema.
 Dados de um gerente existente serão alterados.
 Um gerente já cadastrado será deletado.
 
-#### 1.6 Regras de negócio
+#### 2.6 Regras de negócio
 
-#### 1.6.1 Criar Gerente
+#### 2.6.1 Criar Gerente
 
 | Campo | Formato | Obrigatoriedade | Valor |
 | --- | --- | --- | --- |
@@ -107,77 +110,11 @@ Um gerente já cadastrado será deletado.
 | github | String de 10 a 20 caracteres | Sim |     |
 | email | String de 10 a 20 caracteres | Sim |     |
 
-### 2. UC02 - Listar projetos
-
-#### 2.1 Breve Descrição
-
-Esta funcionalidade compreende a listagem de todos  os projetos relacionados à um gerente, de maneira a representar uma visão geral da situação destes diante do processo de análise da produtividade das equipes. Além disso, essa funcionalidade proporcionará ao gerente a oportunidade de pesquisar um projeto específico.  
-
-#### 2.2 Ator Principal
-
-Gerente
-
-#### 2.3 Fluxo de Eventos
-
-##### 2.3.1 Fluxo Básico
-
-O fluxo básico inicia quando o gerente de projetos realiza o login na plataforma.
-
-1. O gerente abre a aplicação e preenche os campos de login e senha.
-2. O sistema valida os campos preenchidos.
-3. O gerente seleciona a opção “Entrar”.
-4. O sistema abre a página de visão geral de projetos, listando todos os relacionados ao usuário logado. [FA01] [FA02]
-
-##### 2.3.2 Fluxos Alternativos
-
-##### [FA01] Este Fluxo inicia no momento em que o gerente decide visualizar um dos projetos listados
-
-1. O gerente seleciona a o nome correspondente ao bloco de dados do projeto escolhido.
-2. O gerente é direcionado à página com informações detalhadas do projeto escolhido e visualiza : Membros do projeto, informações sobre commits feitos por cada um, issues resolvidas, métricas de desempenho do projeto - Burndown, velocity, Earned Value Management (EVM).
-3. Usuário visualiza as informações desejadas com sucesso.
-
-##### [FA02] Esse Fluxo inicia com a decisão do gerente de realizar a pesquisa por um projeto dentre os listados .
-
-1. O gerente acessa  o campo “pesquisar projeto”.
-2. O gerente preenche o campo com o nome do projeto desejado.
-3. O projeto pesquisado aparece na página de pesquisa, se existir, senão aparecem os projetos relacionados.
-4. O gerente visualiza o projeto procurado.
-
-##### 2.3.3 Fluxo de Exceção
-
-##### [FE01] Validação de login.
-
-No passo 1  referente ao fluxo básico o gerente informa o login de maneira inválida ou não preenche. O sistema apresenta uma mensagem de erro e limpa o campo a fim de que o usuário repita o preenchimento.  
-
-##### [FE02] Validação de senha.
-
-No passo 1 do fluxo básico o gerente não preenche o campo de senha ou informa uma senha inválida. O sistema apresenta uma mensagem informando o erro e exibe o campo em branco novamente para que ele possa preencher novamente.
-
-#### 2.4 Condições Prévias
-
-O gerente deve estar logado no sistema.
-
-#### 2.5 Condições Posteriores
-
-Ao final do caso de uso:
-
-1. O gerente terá acesso às informações gerais sobre os projetos.
-2. O gerente terá acesso à um projeto específico.
-
-#### 2.6 Regras de negócio
-
-#### 2.6.1 Logar no Sistema
-
-| Campo | Formato | Obrigatoriedade | Valor |
-| --- | --- | --- | --- |
-| Login | String de 5 a 10 caracteres | Sim |    |
-| Senha | String 5 a 8 caracteres | Sim |    |
-
-### 3. UC03 - Ver Problemas
+### 3. UC03 - Listar projetos
 
 #### 3.1 Breve Descrição
 
-Essa funcionalidade proporcionará a apresentação de problemas existentes nos projetos acompanhados pelo gerente de projeto por meio da apresentação de métricas em estado alarmante, de maneira que culminará na filtragem dos problemas a serem apresentados primeiramente na Dashboard.
+Esta funcionalidade compreende a listagem de todos  os projetos relacionados à um gerente, de maneira a representar uma visão geral da situação destes diante do processo de análise da produtividade das equipes. Além disso, essa funcionalidade proporcionará ao gerente a oportunidade de pesquisar um projeto específico.  
 
 #### 3.2 Ator Principal
 
@@ -192,21 +129,26 @@ O fluxo básico inicia quando o gerente de projetos realiza o login na plataform
 1. O gerente abre a aplicação e preenche os campos de login e senha.
 2. O sistema valida os campos preenchidos.
 3. O gerente seleciona a opção “Entrar”.
-4. O sistema abre a página de visão geral de projetos ou Dashboard, listando todos os relacionados ao usuário logado. [FA01] [FA02]
-5. O projetos com problemas compõem os primeiros projetos listados.
+4. O sistema abre a página de visão geral de projetos, listando todos os relacionados ao usuário logado. [FA01] [FA02]
 
 ##### 3.3.2 Fluxos Alternativos
 
-##### [FA01] Este Fluxo inicia no momento em que o gerente decide configurar a ordem de visualização
+##### [FA01] Este Fluxo inicia no momento em que o gerente decide visualizar um dos projetos listados
 
-1. O gerente seleciona a opção “configurações”.
-2. O gerente é direcionado à página de configurações com a opção de ordenar os projetos da dashboard por : problema, data de criação, sprint perto do fim.
-3. O usuário seleciona uma das opções no combo box.
-4. A página da dashboard é aberta com a ordem escolhida.
+1. O gerente seleciona a o nome correspondente ao bloco de dados do projeto escolhido.
+2. O gerente é direcionado à página com informações detalhadas do projeto escolhido e visualiza : Membros do projeto, informações sobre commits feitos por cada um, issues resolvidas, métricas de desempenho do projeto - Burndown, velocity, Earned Value Management (EVM).
+3. Usuário visualiza as informações desejadas com sucesso.
+
+##### [FA02] Esse Fluxo inicia com a decisão do gerente de realizar a pesquisa por um projeto dentre os listados .
+
+1. O gerente acessa  o campo “pesquisar projeto”.
+2. O gerente preenche o campo com o nome do projeto desejado.
+3. O projeto pesquisado aparece na página de pesquisa, se existir, senão aparecem os projetos relacionados.
+4. O gerente visualiza o projeto procurado.
 
 ##### 3.3.3 Fluxo de Exceção
 
-##### [FE02] Validação de login.
+##### [FE01] Validação de login.
 
 No passo 1  referente ao fluxo básico o gerente informa o login de maneira inválida ou não preenche. O sistema apresenta uma mensagem de erro e limpa o campo a fim de que o usuário repita o preenchimento.  
 
@@ -222,17 +164,19 @@ O gerente deve estar logado no sistema.
 
 Ao final do caso de uso:
 
-1. O gerente terá acesso às informações da Dashboard de acordo à opção de ordenação escolhida.
+1. O gerente terá acesso às informações gerais sobre os projetos.
+2. O gerente terá acesso à um projeto específico.
 
 #### 3.6 Regras de negócio
+
+#### 3.6.1 Logar no Sistema
 
 | Campo | Formato | Obrigatoriedade | Valor |
 | --- | --- | --- | --- |
 | Login | String de 5 a 10 caracteres | Sim |    |
 | Senha | String 5 a 8 caracteres | Sim |    |
 
-
-### UC04 - Filtrar Métricas
+### 4. UC04 - Filtrar Métricas
 
 #### 4.1 Breve Descrição
 Este caso de uso permite ao usuário selecionar as métricas que considera mais relevantes para a exibição
@@ -266,7 +210,7 @@ no dashboard.
 2. [ME02] - “Falha ao atualizar dashboard”.
 
 
-### UC05 - Pesquisar projetos
+### 5. UC05 - Pesquisar projetos
 
 #### 5. Breve Descrição
 Este caso de uso permite ao usuário pesquisar no Falko o projeto desejado.
@@ -298,7 +242,7 @@ Este caso de uso permite ao usuário pesquisar no Falko o projeto desejado.
 #### 5.5. Mensagens
 1. [ME01] - “Falha ao localizar projeto”.
 
-### UC06 - Manter Projeto 
+### 6. UC06 - Manter Projeto 
 
 #### 6.1 Breve Descrição
 
@@ -356,7 +300,7 @@ Estar logado no sistema como gerente de projetos.
 
 Ao final do caso de uso: Um novo projeto será cadastrado no sistema. Dados de um projeto existente serão alterados. Um projeto já criado será deletado.
 
-### 7. UC04 - Integrar GitHub
+### 7. UC07 - Integrar GitHub
 
 #### 7.1 Breve Descrição
 Esta funcionalidade irá fornecer a possibilidade de integrar a aplicação ao github a fim de coletar informações dos projetos desenvolvidos.
@@ -480,7 +424,8 @@ Acessar ao projeto a ser avaliado.
 Visualizar métricas.
 
 #### 9.6 Regras de negócio
-Não se aplica. <br />
+Não se aplica.
+
 ### 10. UC10 Expor Releases
 
 #### 10.1 Breve Descrição
@@ -515,7 +460,7 @@ Não há condições posteriores para esse caso de uso.
 #### 10.6 Regras de negócio
 Não se aplica.
 
-### UC11 Gerenciar Sprint
+### 11. UC11 Gerenciar Sprint
 
 #### 11.1 Breve Descrição
 Esse caso de uso permite realizar as funções do CRUC de uma sprint. Isto é: Cadastrar, Ver, Editar e Cancelar (Create Read Update Cancel).
@@ -600,7 +545,7 @@ Ao final do caso de uso:
 | Objetivos |  String de 5 á 140 caracteres | Sim |    |
 |  Planejamento da Sprint | String de 5 à 500 caracteres | Sim |    |
 
-### UC12 Ver Métricas de uma Sprint
+### 12. UC12 Ver Métricas de uma Sprint
 
 #### 12.1 Breve Descrição
 Essa funcionalidade é utilizada para visualizar as métricas de uma sprint na qual o usuário seleciona.
@@ -634,26 +579,26 @@ Não há condições posteriores para esse caso de uso.
 Não se aplica.
 
 
-### 16. UC16 - Revisar
+### 13. UC13 - Revisar
 
-#### 16.1 Breve Descrição
+#### 13.1 Breve Descrição
 
 O usuário terá à sua disposição a possibilidade de revisar uma sprint, visualizando informações sobre o desempenho da equipe, a fim de detectar possíveis problemas e comportamentos que tenham sido produtivos para a equipe.
 
-#### 16.2 Ator Principal
+#### 13.2 Ator Principal
 
 1. Gerente
 
-#### 16.3 Fluxo de Eventos
+#### 13.3 Fluxo de Eventos
 
-##### 16.3.1 Fluxo Básico
+##### 13.3.1 Fluxo Básico
 
 1. O usuário acessa a página do projeto.
 2. O usuário seleciona a opção de sprints.
 3. O usuário acessa a sprint desejada.
 4. O usuário seleciona a opção de revisar sprint.
 
-##### 16.3.2 Fluxo Alternativo
+##### 13.3.2 Fluxo Alternativo
 
 ##### [FA01] Este fluxo ocorre quando o usuário que acessar a opção de sprints e não existe sprints.
 
@@ -661,29 +606,146 @@ O usuário terá à sua disposição a possibilidade de revisar uma sprint, visu
 2. O usuário seleciona a opção de sprints.
 3. O sistema irá informar que não existe sprint ("Não há sprints registradas").
 
-##### 16.3.3 Fluxo de Exceção
+##### 13.3.3 Fluxo de Exceção
 
 Não se aplica.
 
-#### 16.4 Condições Prévias
+#### 13.4 Condições Prévias
 
 Selecionar um determinado projeto e uma determinada sprint para acessar.
 
-#### 16.5 Condições Posteriores
+#### 13.5 Condições Posteriores
 
 Vizualização da sprint.
 
-### 19. UC19 - Ver Issues
-#### 19.1 Breve Descrição
+### 14. UC14 - Apresentar Retrospectiva
+
+#### 14.1 Breve Descrição
+
+O usuário poderá avaliar as sprints finalizadas, colocando os pontos negativos, positivos e melhorias.
+
+#### 14.2 Ator Principal
+
+1. Gerente
+
+#### 14.3 Fluxo de Eventos
+
+##### 14.3.1 Fluxo Básico
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de retrospectiva.
+5. Avalia a sprint preenchendo os campos de pontos positivos, negativos e melhorias.
+6. Seleciona o opção de adicionar avaliações.
+7. Validação da retrospectiva.
+
+##### 14.3.2 Fluxo Alternativo
+
+##### [FA01] Deletar uma avaliação
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de retrospectiva.
+5. Seleciona a opção apagar, ao lado de cada tópico.
+
+##### 14.3.3 Fluxo de Exceção
+
+##### [FE01] Inexistência de sprints
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. O sistema irá informar que não existe sprint ("Não há sprints registradas").
+
+##### [FE02] Validação dos campos
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de retrospectiva.
+5. Não altera nenhum dos campos.
+6. Seleciona a opção adicionar revisão.
+7. O sistema irá constar que os campos de avaliações estão vazios.
+
+##### [FE03] Sprint em andamento
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a sprint desejada.
+4. Seleciona a opção de retrospectiva.
+5. O sistema acusará a impossibilidade de criar uma retrospectiva para esta sprint.
+
+#### 14.4 Condições Prévias
+
+Selecionar um determinado projeto e uma sprint finalizada para acessar.
+
+#### 14.5 Condições Posteriores
+
+Visualização da retrospectiva de todas as sprints.
+
+#### 14.6 Regras de negócio
+
+#### 14.6.1 Criar ponto positivo ou negativo
+
+| Campo | Formato | Obrigatoriedade | Valor |
+| --- | --- | --- | --- |
+| Ponto positivo | String de 5 a 1000 caracteres | Não |    |
+| Ponto negativo | String 5 a 1000  caracteres | Não |    |
+| Melhoria | String 5 a 1000  caracteres | Não |    | |
+
+### 15. UC15 - Planejar
+
+#### 15.1 Breve Descrição
+
+O aplicativo realiza um planejamento com base nas sprints passadas do projeto, sugerindo os pontos que a equipe deve pegar e as issues que ficaram pendentes.
+
+#### 15.2 Ator Principal
+
+1. Gerente
+
+#### 15.3 Fluxo de Eventos
+
+##### 15.3.1 Fluxo Básico
+
+1. O usuário acessa a página do projeto.
+2. Seleciona a opção de sprints.
+3. Acessa a opção planejar.
+4. Selecionar issues desejadas para a sprint.
+5. O sistema irá sugerir quais issues são mais adequadas para uma sprint, de acordo com a pontuação feita em sprints anteriores e com as issues pendentes.
+
+##### 15.3.2 Fluxo Alternativo
+
+Não se aplica.
+
+##### 15.3.3 Fluxo de Exceção
+
+Não se aplica.
+
+#### 15.4 Condições Prévias
+
+Ter um usuário cadastrado.
+
+#### 15.5 Condições Posteriores
+
+Criação de uma sprint.
+
+#### 15.6 Regras de modelo
+
+Não se aplica
+
+
+### 16. UC16 - Ver Issues
+#### 16.1 Breve Descrição
 É responsável pela visualização de Issues atribuídas ao projeto que se está visualizando.
 
-#### 19.2 Ator Principal
+#### 16.2 Ator Principal
 
 Gerente do projeto.
 
-#### 19.3 Fluxo de Eventos
+#### 16.3 Fluxo de Eventos
 
-##### 19.3.1 Fluxo Básico
+##### 16.3.1 Fluxo Básico
 Esse caso se inicia quando o Gerente ou o Desenvolvedor deseja visualizar uma Issue.
 
 1- O Gerente seleciona o projeto que ele deseja avaliar.<br />
@@ -691,7 +753,7 @@ Esse caso se inicia quando o Gerente ou o Desenvolvedor deseja visualizar uma Is
 3- Seleciona a opção “Ver Issues”.<br />
 4- O sistema lista as Issues do projeto.<br />
 
-##### 19.3.2 Fluxos Alternativos
+##### 16.3.2 Fluxos Alternativos
 [FA01] Esse fluxo se inicia quando o usuário quer visualizar uma Issue vazia.
 
 1- O Gerente seleciona o projeto que ele deseja avaliar.<br />
@@ -699,158 +761,158 @@ Esse caso se inicia quando o Gerente ou o Desenvolvedor deseja visualizar uma Is
 3- Seleciona a opção “Ver Issues”.<br />
 4- O sistema retorna uma mensagem informando “Não há Issues”.<br />
 
-##### 19.3.3 Fluxo de Exceção
+##### 16.3.3 Fluxo de Exceção
 Não se aplica.
-##### 19.4 Condições Prévias
+##### 16.4 Condições Prévias
 Selecionar um determinado projeto para acessar.
-##### 19.5 Condições Posteriores
+##### 16.5 Condições Posteriores
 Visualização de uma Issue.
-##### 19.6 Regras de negócio
+##### 16.6 Regras de negócio
 Não se aplica.
 
-### 20. UC20 - Atribuir Issues
-#### 20.1 Breve Descrição
+### 17. UC17 - Atribuir Issues
+#### 17.1 Breve Descrição
 Esse caso é responsável por atribuir uma nova Issue a ser resolvida pela equipe ou por determinado integrante.
-#### 20.2 Ator Principal
+#### 17.2 Ator Principal
 Gerente do projeto.
-#### 20.3 Fluxo de Eventos
+#### 17.3 Fluxo de Eventos
 
-##### 20.3.1 Fluxo Básico
+##### 17.3.1 Fluxo Básico
 Esse fluxo se inicia quando o Gerente deseja adicionar uma nova Issue ao projeto.<br />
 1- O Gerente seleciona o projeto ao qual ele deseja atribuir a Issue.<br />
 2- Seleciona a opção "Issues".<br />
 3- Seleciona a opção "Atribuir Issue".<br />
 4- Designa qual o problema a ser resolvido.<br />
 
-##### 20.3.2 Fluxos Alternativos
+##### 17.3.2 Fluxos Alternativos
 ##### [FA01] Esse fluxo se inicia quando o usuário deseja atribuir e pontuar uma Issue
 1- O Gerente seleciona o projeto ao qual ele deseja atribuir a Issue.<br />
 2- Seleciona a opção "Issues".<br />
 3- Seleciona a opção "Atribuir Issue".<br />
 4- Designa qual o problema a ser resolvido.<br />
 5- Pontua a Issue de acordo com os padrões escolhidos. <br />
-##### 20.3.3 Fluxo de Exceção
+##### 17.3.3 Fluxo de Exceção
 Não se aplica.
-#### 20.4 Condições Prévias
+#### 17.4 Condições Prévias
 Acessar um determinado projeto.
-#### 20.5 Condições Posteriores
+#### 17.5 Condições Posteriores
 Uma Issue é atribuida à equipe ou à um integrante em específico.
-#### 20.6 Regras de negócio
+#### 17.6 Regras de negócio
 Não se aplica.
 
-### 21. UC21 - Pontuar Issues
-#### 21.1 Breve Descrição
+### 18. UC18 - Pontuar Issues
+#### 18.1 Breve Descrição
 Será responsável por atribuir uma determinada pontuação para cada Issue.
-#### 21.2 Ator Principal
+#### 18.2 Ator Principal
 Gerente do projeto.<br />
-#### 21.3 Fluxo de Eventos
-##### 21.3.1 Fluxo Básico
+#### 18.3 Fluxo de Eventos
+##### 18.3.1 Fluxo Básico
 Esse fluxo se inicia quando o gerente deseja adicionar uma pontuação à determinada Issue.
 
 1- O Gerente seleciona o projeto ao qual ele deseja atribuir a pontuação.<br />
 2- Seleciona a opção "Issues".<br />
 3- Seleciona a Issue desejada.<br />
 4- Designa qual a pontuação para a Issue escolhida.<br />
-##### 21.3.2 Fluxos Alternativos
+##### 18.3.2 Fluxos Alternativos
 Não se aplica.
-##### 21.3.3 Fluxo de Exceção
+##### 18.3.3 Fluxo de Exceção
 ##### [FE01] Valor de pontuação inválida.
 No passo 4 do Fluxo Básico o usuário informa um valor inválido para o sistema. O sistema então retorna uma mensagem de erro deixando o campo em branco novamente.
 
-#### 21.4 Condições Prévias
+#### 18.4 Condições Prévias
 Acessar o projeto e a Issue desejada.
-#### 21.5 Condições Posteriores
+#### 18.5 Condições Posteriores
 Pontuação atribuída a determinada Issue no sistema.
-#### 21.6 Regras de negócio
+#### 18.6 Regras de negócio
 
 | Campo | Formato | Obrigatoriedade | Valor |
 | --- | --- | --- | --- |
 | Pontuação | Número inteiro de 1 à 100 | Sim ||    |
 
 
-### 22. UC22 - Avisar Usuário
-#### 22.1 Breve Descrição
+### 19. UC19 - Notificar Usuário
+#### 19.1 Breve Descrição
 Avisa o gerente caso a história de um determinado projeto esteja sem alterações por um determinado período de tempo.
 
-#### 22.2 Ator Principal
+#### 19.2 Ator Principal
 Gerente.
 
-#### 22.3 Fluxo de Eventos
-##### 22.3.1 Fluxo Básico
+#### 19.3 Fluxo de Eventos
+##### 19.3.1 Fluxo Básico
 Esse fluxo se inicia quando os desenvolvedores ficam sem alterar a história de um projeto.
 1. O sistema identifica que o projeto está sem alterações.
 2. Lança um alerta para o gerente.
 
-##### 22.3.2 Fluxos Alternativos
+##### 19.3.2 Fluxos Alternativos
 Não se aplica.
 
-##### 22.3.3 Fluxo de Exceção
+##### 19.3.3 Fluxo de Exceção
 Não se aplica.
 
-#### 22.4 Condições Prévias
+#### 19.4 Condições Prévias
 1. Período de tempo configurado.
 2. Projeto não ser modificado por um período de tempo.
 
-#### 22.5 Condições Posteriores
+#### 19.5 Condições Posteriores
 Gerente fica com uma alerta sobre o projeto.
 
-#### 22.6 Regras de negócio
+#### 19.6 Regras de negócio
 Não se aplica.
 
-### 23. UC23 - Planejar
-#### 23.1 Breve Descrição
+### 20. UC20 - Planejar
+#### 20.1 Breve Descrição
 Sugere ao gerente um planejamento para a sprint seguinte com base nas sprints anteriores.
 
-#### 23.2 Ator Principal
+#### 20.2 Ator Principal
 Gerente.
 
-#### 23.3 Fluxo de Eventos
-##### 23.3.1 Fluxo Básico
+#### 20.3 Fluxo de Eventos
+##### 20.3.1 Fluxo Básico
 Esse fluxo se inicia quando há uma transição de sprints.
 1. O sistema identifica a transição de sprints.
 2. Sugere ao gerente um planejamento para a sprint seguinte.
 
-##### 23.3.2 Fluxos Alternativos
+##### 20.3.2 Fluxos Alternativos
 Não se aplica.
 
-##### 23.3.3 Fluxo de Exceção
+##### 20.3.3 Fluxo de Exceção
 Não se aplica.
 
-#### 23.4 Condições Prévias
+#### 20.4 Condições Prévias
 Data Science configurado.
 
-#### 23.5 Condições Posteriores
+#### 20.5 Condições Posteriores
 Gerente fica com uma sugestão de planejamento para a sprint seguinte.
 
-#### 23.6 Regras de negócio
+#### 20.6 Regras de negócio
 Não se aplica.
 
 
-### 24. UC24 - Acompanhar Revisão
-#### 24.1 Breve Descrição
+### 21. UC21 - Acompanhar Revisão
+#### 21.1 Breve Descrição
 Dará ao gerente um feedback das issues requisitadas, mostrando as em andamento e as finalizadas.
 
-#### 24.2 Ator Principal
+#### 21.2 Ator Principal
 Gerente.
 
-#### 24.3 Fluxo de Eventos
-##### 24.3.1 Fluxo Básico
+#### 21.3 Fluxo de Eventos
+##### 21.3.1 Fluxo Básico
 Esse fluxo se inicia quando o gerente requisitar issues.
 1. O gerente selecionará as issues desejadas.
 2. O sistema avaliará as situações da issues.
 3. Mostrará ao gerente quais estão em andamento e quais estão fechadas.
 
-##### 24.3.2 Fluxos Alternativos
+##### 21.3.2 Fluxos Alternativos
 Não se aplica.
 
-##### 24.3.3 Fluxo de Exceção
+##### 21.3.3 Fluxo de Exceção
 Não se aplica.
 
-#### 24.4 Condições Prévias
+#### 21.4 Condições Prévias
 Possuir issues.
 
-#### 24.5 Condições Posteriores
+#### 21.5 Condições Posteriores
 Gerente fica com um feedback das issues requisitadas.
 
-#### 24.6 Regras de negócio
+#### 21.6 Regras de negócio
 Não se aplica.
