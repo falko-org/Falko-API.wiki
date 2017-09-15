@@ -10,15 +10,17 @@
 05/09/2017 | 0.6| Inserção do caso de uso Ver Issue | Pedro Kelvin |
 05/09/2017 | 0.7| Inserção do caso de uso Revisar Sprint | Matheus Roberto |
 06/09/2017 | 0.8| Inserção do caso de uso Avisar Usuário, Planejar e Acompanhar Revisão | Vinícius Cantuária |
-06/09/2017 | 0.9| Inserção dos casos de uso 19 e 20 | Pedro Kelvin |
-07/09/2017 | 0.10| Inserção dos casos de uso integrar Github, exibir métricas e listar integrantes | Leonardo Dos Santos |
-07/09/2017 | 0.11| Inserção do caso de uso Expor Releases| Mateus de Oliveira |
-07/09/2017 | 0.12| Inserção do caso de uso Gerenciar Sprint| Mateus de Oliveira |
-07/09/2017 | 0.13| Inserção do caso de uso Ver Métricas de uma Sprint| Mateus de Oliveira |
-10/09/2017 | 0.14| Inserção do caso de uso Filtrar Métricas| Daniel Oda |
-10/09/2017 | 0.15| Inserção do caso de uso Pesquisar projeto| Daniel Oda |
-14/09/2017 | 0.15| Correção do caso de uso 6| Daniel Oda |
-15/09/2017 | 0.16| Revisão dos casos de usos | Matheus Roberto e Pedro Kelvin |
+06/09/2017 | 0.9| Inserção do caso de uso Retrospectiva da Sprint | Matheus Roberto |
+06/09/2017 | 0.10| Inserção do caso de uso Planejar Sprint | Matheus Roberto |
+06/09/2017 | 0.11| Inserção dos casos de uso 19 e 20 | Pedro Kelvin |
+07/09/2017 | 0.12| Inserção dos casos de uso integrar Github, exibir métricas e listar integrantes | Leonardo Dos Santos |
+07/09/2017 | 0.13| Inserção do caso de uso Expor Releases| Mateus de Oliveira |
+07/09/2017 | 0.14| Inserção do caso de uso Gerenciar Sprint| Mateus de Oliveira |
+07/09/2017 | 0.15| Inserção do caso de uso Ver Métricas de uma Sprint| Mateus de Oliveira |
+10/09/2017 | 0.16| Inserção do caso de uso Filtrar Métricas| Daniel Oda |
+10/09/2017 | 0.17| Inserção do caso de uso Pesquisar projeto| Daniel Oda |
+14/09/2017 | 0.18| Correção do caso de uso 6| Daniel Oda |
+15/09/2017 | 0.19| Revisão dos casos de usos | Matheus Roberto e Pedro Kelvin |
 
 ### 1. UC01 Login
 
