@@ -1,3 +1,14 @@
+## Links que Faltam
+* Plano de Partes Interessadas
+* Plano de Escopo
+* Plano de Gerenciamento de Cronograma
+* Plano de Custos
+* GCS
+* Aquisições
+* Requisitos
+* Qualidade 
+* Partes interessadas
+
 ## Histórico de Revisões
 
 | Data | Versão | Descrição | Autor |
@@ -99,7 +110,7 @@ A linha de base de custos é uma versão aprovada do orçamento do projeto, divi
 
 ## 10. Planos de Gerenciamento
 
-* [Plano de Gerenciamento de Projeto]()
+* [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Projeto)
 
 * [Plano de Gerenciamento do Cronograma]()
 
@@ -109,7 +120,7 @@ A linha de base de custos é uma versão aprovada do orçamento do projeto, divi
 
 * [Plano de Gerenciamento e Configuração]()
 
-* [Plano de Gerenciamento de Recursos Humanos]()
+* [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 
 * [Plano de Gerenciamento das Aquisições]()
 
