@@ -21,6 +21,7 @@
 31/08/2017 | 1.0| Revisão Geral | Pedro Kelvin |
 02/09/2017 | 1.1| Modificando Casos de Uso | Pedro Kelvin |
 12/09/2017 | 1.2| Excluindo Caso de Uso: Ver Problemas | Pedro Kelvin |
+15/09/2017 | 1.3| Editando índices | Pedro Kelvin e Matheus Roberto |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -66,90 +67,91 @@ A aplicação Falko terá como base de sua arquitetura a utilização do framewo
 A utilização do modelo MVC que o framework Rails proporciona muitos benefícios. Além de manter integração entre os arquivos do projeto, facilitar a manutenção no código, como por exemplo a inclusão de novas funções, mantendo a padronização da estrutura do projeto.
 
 ### 4. Visão de Casos de Uso
-  #### 4.1. Atores
+#### 4.1. Atores
 #### 4.1.1 Gerente de Projeto 
 
 Esse ator tem acesso a todas funcionalidades do sistema, sem restrições de dados.
 
   #### 4.2. Descrição dos Casos de Uso
-  #### 4.2.1 Manter Usuário
+  #### 4.2.1 Login
+  #### 4.2.2 Manter Usuário
 
 Essa funcionalidade será responsável pela realização do cadastro do usuário, assim como a edição do seu perfil na plataforma, permitindo que ele visualize ou exclua os dados salvos no banco de dados. Dessa maneira, o mesmo poderá manter informações sobre os projetos com os quais está ou esteve envolvido e informações pessoais como nome, formação, telefone para contato e empresa a qual pertence.
 
-  #### 4.2.2 Listar projetos
+  #### 4.2.3 Listar projetos
 
 O usuário irá, por meio desta, visualizar todos os projetos que estão em andamento ou já foram concluídos. Entretanto, as informações e métricas expostas serão compactas, a fim de que demonstre uma visão geral do estado das suas aplicações.
 
-  #### 4.2.3 Filtrar 
+  #### 4.2.4 Filtrar Métricas
 
  Permite ao usuário selecionar quais são as métricas mais importantes a serem acompanhadas em seus projetos, de maneira que elas sejam apresentadas no dashboard. Dessa forma, não será necessário que o gerente aponte para um documento específico para visualizá-las.
 
-  #### 4.2.4 Pesquisar projetos
+  #### 4.2.5 Pesquisar projetos
 
 A partir desta função o gerente poderá realizar a pesquisa de projetos específicos, dentre os cadastrados, facilitando e agilizando o processo de acompanhamento de produtividade.
 
-  #### 4.2.5 Manter Projeto
+  #### 4.2.6 Manter Projeto
 	
 Responsável por adicionar um projeto à aplicação, informando as informações necessárias para o gerenciamento. Além disso, o usuário poderá ter uma visão prévia dos que estão disponíveis e acessá-los para obter mais detalhes. O gerente poderá ainda, em caso de cancelamento de um projeto, excluí-lo da plataforma. 
 
-  #### 4.2.6 Integrar GitHub
+  #### 4.2.7 Integrar GitHub
 
 Irá permitir ao usuário a obtenção de dados dos repositórios do GitHub que se deseja acompanhar.
 
-  #### 4.2.7 Listar integrantes
+  #### 4.2.8 Listar integrantes
 
 Através desta função, o usuário poderá visualizar todos os membros de determinado projeto e informações sobre seu desempenho e produtividade como commits e issues resolvidas.
 
-  #### 4.2.8 Exibir Métricas
+  #### 4.2.9 Exibir Métricas
  
 Permite ao usuário verificar todas as métricas de determinado projeto, tais como: Issues, Burndown, Velocity, EVP e GPA. Entretanto, as métricas fornecidas dependerão do seu vínculo com a aplicação,  condicionadas à integração ou não com o GitHub.
 
-  #### 4.2.9 Expor Releases
+  #### 4.2.10 Expor Releases
 
 Ao acessar a funcionalidade de exposição das releases o gerente de projetos terá acesso às informações relativas ao que deveria ser apresentado, à data da entrega e aos resultados obtidos em cada uma.
 
-  #### 4.2.10 Gerenciar Sprint 
+  #### 4.2.11 Gerenciar Sprint 
 
 Tem como objetivo iniciar uma nova sprint, adicionando-a ao sistema, com informações sobre o tempo de execução, objetivos a serem alcançados e comentários. O gerente poderá editar informações relacionadas ao tempo de duração, comentários e objetivos da Sprint. Além disso, o usuário poderá cancelar a sprint, através de uma justificativa. Entretanto, essa não poderá ser excluída pelo gerente, pois é necessária para o acompanhamento do desempenho e produtividade da equipe.
 Por meio desta funcionalidade o gerente terá à disposição todas as sprints criadas, a fim de observar o comportamento da equipe frente a determinada forma de condução expressa pelos objetivos e comentários de cada uma delas.
  
-  #### 4.2.11 Ver Métricas de uma Sprint 
+  #### 4.2.12 Ver Métricas de uma Sprint 
 
 O gerente terá acesso, por meio dessa função, às métricas referentes à sprint selecionada,  como Burndown e Velocity, de acordo às características do seu projeto, no quesito de integração com o GitHub.
 
-  #### 4.2.12 Revisar
+  #### 4.2.13 Revisar
 
 O usuário terá à sua disposição a possibilidade de revisar uma sprint, visualizando informações sobre o seu desempenho, a fim de detectar possíveis problemas e comportamentos que tenham sido produtivos para a equipe.
 
-  #### 4.2.13 Apresentar Retrospectiva
+  #### 4.2.14 Apresentar Retrospectiva
 
 O gerente poderá acessar uma retrospectiva de sprints, por meio da qual irá acompanhar a evolução, observando os pontos bons, ruins e o que é possível aprimorar para os próximos ciclos. 
 
-  #### 4.2.14 Planejar 
+  #### 4.2.15 Planejar 
 
 A funcionalidade tem como objetivo apresentar para o usuário como foi feito o planejamento de determinada sprint e as características do mesmo.
 
-  #### 4.2.15 Ver Issues
+  #### 4.2.16 Ver Issues
 
 Funcionalidade por meio da qual o gerente terá acesso às informações a respeito de todas as issues, estando elas abertas ou fechadas.
 
-  #### 4.2.16 Atribuir Issues
+  #### 4.2.17 Atribuir Issues
 
 Possibilitará ao gerente demandar a um indivíduo a solução de determinada issue. 
 
-  #### 4.2.17 Pontuar Issues
+  #### 4.2.18 Pontuar Issues
 
 Utilizando-se desta funcionalidade o usuário poderá atribuir valores às issues de acordo a critérios próprios. 
 
-  #### 4.2.18 Notificar Usuário
+  #### 4.2.19 Notificar Usuário
 
 Utilizando Data Science, a função avisa o usuário caso a história do projeto esteja sem alterações por um determinado período de tempo.
 
-  #### 4.2.19 Planejar
+  #### 4.2.20 Planejar
 
 O aplicativo utiliza Data Science para realizar alguns planejamentos com base no passado do projeto, aprendendo assim com o mesmo.
 
-  #### 4.2.20 Acompanhar revisão
+  #### 4.2.21 Acompanhar revisão
 
 Essa funcionalidade dará ao gerente um feedback das issues requisitadas, mostrando aquelas que já foram finalizadas e as que estão em andamento.
 
