@@ -40,6 +40,8 @@ As equipes dos projetos foram alocadas considerando apenas os alunos das discipl
 
 No contexto deste projeto, é possível que os membros das equipes podem desistir do projeto e saírem do projeto. Nestes casos, as atribuições do membro que desistiu será distribuída entre os demais.
 
+<h1> FALAR DO PLANO DE RISCOS </h1>
+
 ## 6 - Treinamento
 
 Deve-se realizar um mapeamento das características técnicas de cada membro do projeto de ambas as equipes. A partir disto, os gerentes do projeto devem elaborar uma proposta de treinamento a ser dado e executado principalmente pelos desenvolvedores.
