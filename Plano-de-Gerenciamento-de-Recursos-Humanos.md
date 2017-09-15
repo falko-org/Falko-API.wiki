@@ -1,3 +1,7 @@
+## Links que Faltam
+* Plano de Treinamento
+* Plano de Comunicação
+
 ## Histórico de Versões
 |Data|Versão|Descrição|Responsável|
 |----|------|---------|-----------|
