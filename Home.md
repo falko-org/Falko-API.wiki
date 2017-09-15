@@ -1,5 +1,7 @@
 ## Sobre
 
+[![Code Climate](https://codeclimate.com/github/fga-gpp-mds/Falko-2017.2-BackEnd/badges/gpa.svg)](https://codeclimate.com/github/fga-gpp-mds/Falko-2017.2-BackEnd)
+
 ## Repositório de Trabalho
 Este repositório é destinado exclusivamente ao Back-End da aplicação. Para visualizar o Front-End acesse o nosso [Segundo Repositório](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/).
 
