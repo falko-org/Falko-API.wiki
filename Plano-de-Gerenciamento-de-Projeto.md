@@ -51,12 +51,11 @@ Para que um projeto de software seja bem sucedido, é necessário que haja uma o
 
 ## 3. Resumo do escopo do projeto
 
-O projeto baseia-se no desenvolvimento de uma aplicação web responsiva, que tem como objetivo facilitar que alunos da Universidade de Brasilia encontrem a sala em que terão aula. 
-Devido ao tamanho da universidade, diversos alunos tem dificuldade de encontrar as suas salas durante as primeiras semanas de aula. Com esse problema em mente, a solução proposta consiste em um website que indicaria para é a rota do aluno até a sala destino.
+A plataforma Falko foi idealizada com o foco em satisfazer a necessidade dos gestores de projetos ágeis de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada. A aplicação tem como objetivo apresentar as métricas estabelecidas, por meio dos dados coletados no GitHub, como informações relevantes e relatórios compactos. Assim, ela irá centralizar toda a informação necessária para a análise das equipes de desenvolvimento.
 
 ## 4. Ciclo de Vida do Projeto
 
-O Ciclo de Vida definido para esse projeto é bastante específica para esse projeto, e provavelmente não será utilizado em outras situações. Isto deve-se ao fato de que o projeto situa-se dentro de duas disciplinas, uma focada no desenvolvimento do software e outra voltada a gerenciamento. Somado a isso, a metodologia de desenvolvimento será alterada no meio do projeto.
+O Ciclo de Vida definido para esse projeto é bastante específico, e provavelmente não será utilizado em outras situações. Isto deve-se ao fato de que o projeto situa-se dentro de duas disciplinas, uma focada no desenvolvimento do software e outra voltada a gerenciamento. Somado a isso, a metodologia de desenvolvimento será alterada no meio do projeto.
 
 Em ambas as etapas do projeto, serão utilizados ciclos de vida Iterativos e Incrementais. Porém, na primeira etapa do projeto, será utilizado um ciclo de vida que combina as fases do Processo Unificado (RUP) e de fases relacionadas ao gerenciamento do projeto baseado no PMBOK.
 
@@ -74,53 +73,53 @@ Já na segunda parte do projeto, o ciclo de vida será constituído por iteraç�
 O PMBOK será utilizado ao longo do projeto a fim de melhorar o Índice de Produtividade do projeto. Para isso, o foco da equipe de gerência será em minimizar os riscos e custo e tempo do projeto enquanto foca em maximizar a qualidade. Para isso, é fundamental que haja planejamento, monitoramento e controle do projeto, e nisso o PMBOK pode auxiliar-nos. Dessa forma é interessante o utilizarmos em nosso projeto.
 Dessa forma, os seguintes processos serão utilizados em nosso projeto:
 
-![](https://preview.ibb.co/i7Dy6F/pmbok_adaptadov2.png)
+<h1> Adicionar imagem </h1>
 
 Para melhor visualização, o arquivo pode ser acessado [aqui](https://ibb.co/di8WRF)
 
 ## 6. Comunicação entre as Partes Interessadas
 
-Toda a informação referente à comunicação entre as partes interessadas pode ser encontrada no [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas).
+Toda a informação referente à comunicação entre as partes interessadas pode ser encontrada no [Plano de Gerenciamento das Partes Interessadas]().
 
 ## 7. Linha de Base do Escopo
 
-A fim de alcançar o sucesso do projeto, foram definidos claramente os produtos que serão entregues. O escopo de trabalho pode ser encontrado no [Plano de Gerenciamento de Escopo]() e para uma melhor visualização do projeto e das entregas pelas partes interessadas,  foi criada a [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Estrutura-Analitica-do-Projeto) que organiza e define o escopo total do projeto.
+A fim de alcançar o sucesso do projeto, foram definidos claramente os produtos que serão entregues. O escopo de trabalho pode ser encontrado no [Plano de Gerenciamento de Escopo]() e para uma melhor visualização do projeto e das entregas pelas partes interessadas,  foi criada a [Estrutura Analítica do Projeto]() que organiza e define o escopo total do projeto.
 
 ## 8. Linha de Base do Cronograma
 
 Com a necessidade de organizar o desenvolvimento e controle do projeto de uma forma linear e cronológica a fim de facilitar o acompanhamento do andamento do projeto e evitar que haja atraso nas entregas, será utilizado um cronograma. Este documento será criado, avaliado, monitorado e adaptado, caso necessário, pela equipe de gerencia do projeto.
 O documento leva em conta o ciclo de vida do projeto, considerando a metodologia e processo de desenvolvimento a serem utilizados. Ele apoiará no controle de atividades a serem elaboradas ao longo do projeto.
-Uma explicação com um maior grau de detalhamento sobre esse tópico pode ser encontrada no [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-gerenciamento-do-cronograma).
+Uma explicação com um maior grau de detalhamento sobre esse tópico pode ser encontrada no [Plano de Gerenciamento do Cronograma]().
 
 ## 9. Linha de Base de Custo
 
-A linha de base de custos é uma versão aprovada do orçamento do projeto, dividida em fases, relacionando-se ao orçamento total do projeto em função do tempo e de entregas intermediárias. A linha de base de custo pode ser encontrada em detalhes no [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-Gerenciamento-de-Custos) e será utilizada como base para a comparação com os resultados reais.
+A linha de base de custos é uma versão aprovada do orçamento do projeto, dividida em fases, relacionando-se ao orçamento total do projeto em função do tempo e de entregas intermediárias. A linha de base de custo pode ser encontrada em detalhes no [Plano de Gerenciamento de Custos]() e será utilizada como base para a comparação com os resultados reais.
 
 ## 10. Planos de Gerenciamento
 
-* [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Plano-de-Gerenciamento-de-Projeto)
+* [Plano de Gerenciamento de Projeto]()
 
-* [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-gerenciamento-do-cronograma)
+* [Plano de Gerenciamento do Cronograma]()
 
-* [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-gerenciamento-do-escopo)
+* [Plano de Gerenciamento do Escopo]()
 
-* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+* [Plano de Gerenciamento de Comunicação]()
 
-* [Plano de Gerenciamento e Configuração](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-gerenciamento-e-configura%C3%A7%C3%A3o)
+* [Plano de Gerenciamento e Configuração]()
 
-* [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
+* [Plano de Gerenciamento de Recursos Humanos]()
 
-* [Plano de Gerenciamento das Aquisições](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
+* [Plano de Gerenciamento das Aquisições]()
 
-* [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-Gerenciamento-dos-Riscos)
+* [Plano de Gerenciamento dos Riscos]()
 
-* [Plano de Gerenciamento dos Requisitos](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-Gerenciamento-dos-Requisitos)
+* [Plano de Gerenciamento dos Requisitos]()
 
-* [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-Gerenciamento-de-Qualidade)
+* [Plano de Gerenciamento da Qualidade]()
 
-* [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
+* [Plano de Gerenciamento das Partes Interessadas]()
 
-* [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-Gerenciamento-de-Custos)
+* [Plano de Gerenciamento dos Custos]()
 
 
 ## 11. Referências Bibliográficas
