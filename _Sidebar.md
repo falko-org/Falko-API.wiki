@@ -23,7 +23,7 @@
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
   * [Planejamento de Treinamentos do Projeto]()
 * [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Riscos)
-  * [Registro de riscos]()
+  * [Registro de riscos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Registro-dos-Riscos)
 * [Plano de Gerenciamento de Configuração de Software]()
 * [Plano de Gerenciamento da Qualidade]()
   * [Relatório de Métricas]()
