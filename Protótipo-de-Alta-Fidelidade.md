@@ -2,8 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
-17/09/2017 | 0.1| Criação do documento | Daniel Oda , Mateus de Oliveira |
-17/09/2017 | 0.2| Adicionando telas de Dashboard e Sprint | Mateus de Oliveira |
+17/09/2017 | 1.0| Protótipo | Daniel Oda , Mateus de Oliveira |
+17/09/2017 | 1.0| Protótipo | Mateus de Oliveira |
 ------------------------------------
 
 1. [Login](#1-login)
@@ -29,15 +29,15 @@
 
 ### 2. Dashboard Aba 1
 
-![](https://imgur.com/o3I1sgn)
+![](https://pbs.twimg.com/media/DJ-2Tg2X0AAQKtd.jpg)
 
 ### 3. Dashboard Aba 2
 
-![](https://imgur.com/QJEKM0v)
+![](https://pbs.twimg.com/media/DJ-2ThMWAAk4pTW.jpg)
 
 ### 4. Dashboard Aba 3
 
-![](https://imgur.com/EcTtjwI)
+![](https://pbs.twimg.com/media/DJ-2Tg8XkAACRGO.jpg)
 
 ### 5. Projetos Aba 1
 
@@ -53,15 +53,15 @@
 
 ### 8. Sprint Aba 1
 
-![](https://imgur.com/LGXZ2Sw)
+![](https://pbs.twimg.com/media/DJ-2Tg8WAAAY2GM.jpg)
 
 ### 9. Sprint Aba 2
 
-![](https://imgur.com/znuFA39)
+![](https://pbs.twimg.com/media/DJ-3FxjXcAAcGnL.jpg)
 
 ### 10. Sprint Aba 3
 
-![](https://imgur.com/CfUs2mu)
+![](https://pbs.twimg.com/media/DJ-3FxwXoAAmH47.jpg)
 
 ### 11. Issue Aba 1
 
