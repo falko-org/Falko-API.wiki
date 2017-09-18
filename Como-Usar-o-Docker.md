@@ -66,11 +66,11 @@ docker rm -f idDoContainer
 
 ## 3.7 Como Executar Comandos do Rails _Dockerizado_
 ```
-docker exec <nome_do_serviço> bash <comando_desejado>
+docker exec <nome_do_serviço> <comando_desejado>
 ```
 Exemplo:
 ```
-docker exec falko-server bash rails generate model User name:string
+docker exec falko-server rails generate model User name:string
 ```
 #### 3.7.1 Como Executar Comandos do Rails _Dockerizado_ dentro de Container
 ```
