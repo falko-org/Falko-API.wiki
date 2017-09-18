@@ -1,5 +1,5 @@
 # Falko
-![Cronograma Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/log-text.png)
+![Cronograma Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/logo-complete.png)
 ***
 # Release 01
 
