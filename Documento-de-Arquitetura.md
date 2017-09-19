@@ -23,6 +23,7 @@
 12/09/2017 | 1.2| Excluindo Caso de Uso: Ver Problemas | Pedro Kelvin |
 15/09/2017 | 1.3| Editando índices | Pedro Kelvin e Matheus Roberto |
 19/09/2017 | 1.4| Descrição caso de uso Login | Matheus Roberto |
+19/09/2017 | 1.5| Atualização do diagrama UC | Leonardo Dos Santos |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -161,7 +162,7 @@ Essa funcionalidade dará ao gerente um feedback das issues requisitadas, mostra
 
 
 #### 4.3. Diagrama de Casos de Uso
-![](https://pbs.twimg.com/media/DIal0sZUIAAPvia.jpg:large)
+![](http://i64.tinypic.com/e0iykj.png)
 ### 5. Visão Lógica
   #### 5.1. Visão Geral
   #### 5.1.2. Diagrama de Pacotes
