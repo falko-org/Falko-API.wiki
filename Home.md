@@ -11,7 +11,7 @@ O projeto utiliza-se dos frameworks Ruby on Rails API (BackEnd) e Vue.js (FrontE
 
 <div align="center" >
   <a href="http://rubyonrails.org/"><img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/rails.png" width=200 height=200></img></a>
-  <a href="https://vuejs.org/"><img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/vue.png" width=200 height=200></img></a>
+  <a href="https://vuejs.org/"><img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/vue.png" width=200 height=250></img></a>
 </div>
 
 ## Repositório de Trabalho
