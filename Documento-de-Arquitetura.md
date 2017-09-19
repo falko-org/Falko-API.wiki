@@ -22,6 +22,7 @@
 02/09/2017 | 1.1| Modificando Casos de Uso | Pedro Kelvin |
 12/09/2017 | 1.2| Excluindo Caso de Uso: Ver Problemas | Pedro Kelvin |
 15/09/2017 | 1.3| Editando índices | Pedro Kelvin e Matheus Roberto |
+19/09/2017 | 1.4| Descrição caso de uso Login | Matheus Roberto |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -74,6 +75,9 @@ Esse ator tem acesso a todas funcionalidades do sistema, sem restrições de dad
 
   #### 4.2. Descrição dos Casos de Uso
   #### 4.2.1 Login
+
+Tem como objetivo fazer com que o cliente se identifique para o sistema, para que o sistema possa fornecer as informações corretamente a cada cliente.
+
   #### 4.2.2 Manter Usuário
 
 Essa funcionalidade será responsável pela realização do cadastro do usuário, assim como a edição do seu perfil na plataforma, permitindo que ele visualize ou exclua os dados salvos no banco de dados. Dessa maneira, o mesmo poderá manter informações sobre os projetos com os quais está ou esteve envolvido e informações pessoais como nome, formação, telefone para contato e empresa a qual pertence.
