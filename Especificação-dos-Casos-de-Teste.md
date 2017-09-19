@@ -13,8 +13,66 @@
 06/09/2017 | 0.9| Inserção casos de uso: Avisar Usuário, Planejar, Acompanhar Revisão | Vinícius Cantuária |
 07/09/2017 | 0.10| Inserção casos de uso: Integrar Github, Listar integrantes, Exibir métricas | Leonardo dos Santos |
 07/09/2017 | 0.11| Inserção casos de uso: Expor Releases, Gerenciar Sprint, Ver métricas de uma Sprint | Mateus de Oliveira |
+19/09/2017 | 0.12| Inserção casos de uso: Login | Matheus Roberto |
 
-## UC 01- Manter Usuário
+## UC1 - Login
+
+#### TC01 - Login feito com sucesso
+
+1. Descrição:
+
+Este caso de teste verificará se um login é feito com sucesso.
+
+2. Pré-condições:
+
+O usuário deve estar deslogado.
+
+3. Pós-condições:
+
+O usuário deverá estar logado no sistema.
+
+4. Dados necessários:
+
+Ter um usuário cadastrado.
+
+#### TC02 - Login com senha errada
+
+1. Descrição:
+
+Este caso de teste verificará se a senha do login está correta, de acordo com a cadastrada.
+
+2. Pré-condições:
+
+O usuário deve estar deslogado.
+
+3. Pós-condições:
+
+O usuário deverá ser avisado de que a senha está errada.
+
+4. Dados necessários:
+
+Ter um usuário cadastrado.
+
+#### TC03 - Login sem conta cadastrada
+
+1. Descrição:
+
+Este caso de teste verificará se o email colocado no login existe no banco de dados.
+
+2. Pré-condições:
+
+Estar na página de login do site.
+
+3. Pós-condições:
+
+O usuário deverá ser avisado de que não existe conta cadastrada com aquele login.
+
+4. Dados necessários:
+
+Não se aplica.
+
+
+## UC 02- Manter Usuário
 
 #### TC 01 - Cadastrar gerente com sucesso
 
@@ -124,7 +182,7 @@
 
 <p aling="justify">Senha</p>
 
-##  UC02 - Listar projetos
+##  UC03 - Listar projetos
 
 #### TC 01 - Erro no login 
 
@@ -162,7 +220,7 @@
 
 <p aling="justify"> nome do projeto </p>
 
-##  UC03 - Ver Problemas
+##  UC04 - Ver Problemas
 
 #### TC 01 - Erro no login 
 
@@ -182,7 +240,7 @@
 
 <p aling="justify"> login, senha </p>
 
-##  UC04 - Filtrar métricas
+##  UC05 - Filtrar métricas
 
 #### TC 01 - Filtragem de métricas
 
@@ -212,7 +270,7 @@
 
 <p aling="justify"> O sistema ira informar o erro de obtenção de métricas </p>
 
-##  UC05 - Pesquisar projeto
+##  UC06 - Pesquisar projeto
 
 #### TC 01 - Pesquisar projeto
 
@@ -232,7 +290,7 @@
 
 <p aling="justify"> nome do projeto </p>
 
-## UC 06- Manter Projeto
+## UC07- Manter Projeto
 
 #### TC 01 - Criar projeto com sucesso
 
@@ -320,7 +378,7 @@
 
 <p aling="justify"> O sistema informa que o projeto foi deletado com sucesso e o redireciona para a página principal.</p>
 
-## UC07 - Integrar Github
+## UC08 - Integrar Github
 
 #### TC01 - Github integrado com sucesso.
 
@@ -358,7 +416,7 @@ O usuário receberá a mensagem lhe informando de que houve um erro ao tentar si
 
 Login e senha do Github.
 
-## UC08 Listar Integrantes
+## UC09 Listar Integrantes
 
 #### TC01 - Lista de integrantes exibida com sucesso
 
@@ -396,7 +454,7 @@ O usuário será informado de que não poderá ter acesso àquela informação, 
 
 Efetuado login no sistema Falko e possuir repositório sincronizado e integrado com Github.
 
-## UC09 - Exibir métricas
+## UC10 - Exibir métricas
 
 #### TC01 - Métricas exibidas com sucesso.
 
@@ -434,7 +492,7 @@ O usuário será informado de que não poderá obter acesso àqueles dados, pois
 
 Efetuar login, repositório sincronizado browser atualizado. 
 
-## UC 10-Expor Releases
+## UC 11-Expor Releases
 
 #### TC 02 Visualização das Releases com sucesso
 1.Descrição:
@@ -464,7 +522,7 @@ Efetuar login, repositório sincronizado browser atualizado.
 <p aling="justify"> O sistema apresenta uma mensagem de erro informando que o projeto ainda não possui releases</p>
 
 
-## UC 11-Gerenciar Sprint
+## UC12 -Gerenciar Sprint
 
 #### TC 01 - Cadastrar Sprint com sucesso
 
@@ -575,7 +633,7 @@ Efetuar login, repositório sincronizado browser atualizado.
 <p aling="justify">Senha</p>
 
 
-## UC 12  Ver Métricas de uma Sprint
+## UC13  Ver Métricas de uma Sprint
 
 #### TC 01 - Ver métricas com sucesso.
 
@@ -607,7 +665,7 @@ Efetuar login, repositório sincronizado browser atualizado.
 <p aling="justify"> O sistema apresenta uma mensagem de erro informando que não foi possível visualizar as métricas por falta de dados.</p>
 
 
-## UC16 - Revisar
+## UC14 - Revisar
 
 #### TC01 - Revisão feita com sucesso
 
@@ -645,7 +703,7 @@ Será apresentada uma mensagem de erro mostrando que não houve alteração nos 
 
 Modificar o estado de alguma issue.
 
-## UC17 - Apresentar Retrospectiva
+## UC15 - Apresentar Retrospectiva
 
 #### TC01 - Retrospectiva feita com sucesso
 
@@ -683,7 +741,7 @@ O sistema acusará que os campos estão vazios.
 
 Alterar algum campo de pontos positivos, negativos ou melhorias.
 
-## UC18 - Planejar
+## UC16 - Planejar
 
 #### TC01 - Planejamento feito com sucesso
 
@@ -704,7 +762,7 @@ Será colocada na retrospectiva da sprint os pontos positivos, negativos e as me
 Ser cadastrado no sistema.
 
 
-## UC 19 - Ver Issues
+## UC17 - Ver Issues
 
 #### TC 01 - Ver Issue
 
@@ -723,7 +781,7 @@ Ser cadastrado no sistema.
 4. Dados necessários:
 <p aling="justify"> Issue desejada. </p>
 
-## UC 20 - Atribuir Issues
+## UC18 - Atribuir Issues
 
 #### TC 01 - Atribuir Issues
 
@@ -739,7 +797,7 @@ Ser cadastrado no sistema.
 4. Dados necessários:
 <p aling="justify"> Issue desejada. </p>
 
-## UC 21 - Pontuar Issue
+## UC19 - Pontuar Issue
 
 #### TC 01 - Pontuar Issues
 
@@ -769,7 +827,7 @@ Ser cadastrado no sistema.
 4. Dados necessários:
 <p aling="justify"> Valor da pontuação da Issue. </p>
 
-## UC 22 - Avisar Usuário
+## UC20 - Avisar Usuário
 
 #### TC 01 - Avisar Usuário
 
@@ -789,7 +847,7 @@ Ser cadastrado no sistema.
 
 <p align="justify">Projeto.</p>
 
-## UC 23 - Planejar
+## UC21 - Planejar
 
 #### TC 01 - Planejar
 
@@ -809,7 +867,7 @@ Ser cadastrado no sistema.
 
 <p align="justify">Sprint.</p>
 
-## UC 24 - Acompanhar Revisão
+## UC22 - Acompanhar Revisão
 
 #### TC 01 - Acompanhar Revisão
 
