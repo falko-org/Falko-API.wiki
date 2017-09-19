@@ -21,8 +21,79 @@
 10/09/2017 | 0.17| Inserção do caso de uso Pesquisar projeto| Daniel Oda |
 14/09/2017 | 0.18| Correção do caso de uso 6| Daniel Oda |
 15/09/2017 | 0.19| Revisão dos casos de usos | Matheus Roberto e Pedro Kelvin |
+19/09/2017 | 0.20| Inserção do caso de uso Login | Matheus Roberto |
 
-### 1. UC01 Login
+### 1. UC25 - Logar
+
+#### 1.1 Breve Descrição
+
+Tem como objetivo fazer com que o cliente se identifique para o sistema, para que o sistema possa fornecer as informações corretamente a cada cliente.
+
+#### 1.2 Ator Principal
+
+1. Gerente
+
+#### 1.3 Fluxo de Eventos
+
+##### 1.3.1 Fluxo Básico
+
+1. O usuário preenche a caixa de texto login com o seu email.[FA01][FE01][FE02][FE03][FE04]
+2. Preenche a caixa senha com a senha definida.
+3. Clica em "Entrar".
+4. Terá acesso ao banco de dados do sistema contido no usuário.
+
+##### 1.3.2 Fluxo Alternativo
+
+##### [FA01] Esqueceu a senha
+
+1. O usuário irá clicar na opção "Esqueceu a senha?".
+2. Será redirecionado para uma página.
+3. Irá colocar o email no campo de email.
+4. Clicar na tecla enviar.
+
+##### 1.3.3 Fluxo de Exceção
+
+##### [FE01] Login Vazio
+
+1. O usuário preenche a caixa de texto da senha e não preenche a caixa de texto do login.
+2. O usuário clica em "Entrar".
+3. O sistema irá acusar que o usuário não preencheu o campo de login.
+
+##### [FE02] Senha Vazia
+1. O usuário preenche a caixa de texto da login e não preenche a caixa de texto da senha.
+
+2. O usuário clica em "Entrar".
+3. O sistema irá acusar que o usuário não preencheu o campo de login.
+
+##### [FE03] Login inexistente
+
+1. O usuário preenche a caixa de texto da login.
+2. O usuário preenche a caixa de texto da senha.
+2. O usuário clica em "Entrar".
+3. O sistema irá acusar que o "Email de acesso" não existe.
+
+##### [FE03] Senha incorreta
+
+1. O usuário preenche a caixa de texto da login.
+2. O usuário preenche a caixa de texto da senha.
+2. O usuário clica em "Entrar".
+3. O sistema irá acusar que a "Senha está incorreta".
+
+
+#### 1.4 Condições Prévias
+
+Ter um usuário cadastrado.
+
+#### 1.5 Condições Posteriores
+
+Acesso ao sistema com o banco de dados do usuário logado.
+
+#### 1.6 Regras de modelo
+
+| Campo | Formato | Obrigatoriedade | Valor |
+| --- | --- | --- | --- |
+| Login | String de 5 a 20 caracteres | Sim |    |
+| Senha | String 5 a 20  caracteres | Sim |    |  |
 
 ### 2. UC02 - Manter Usuário
 
