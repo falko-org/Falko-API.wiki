@@ -3,7 +3,6 @@
 
 <p align="justify">A plataforma Falko foi idealizada com o foco em satisfazer a necessidade dos gestores de projetos ágeis de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada. A aplicação tem como objetivo apresentar as métricas estabelecidas, por meio dos dados coletados no GitHub, como informações relevantes e relatórios compactos. Assim, ela irá centralizar toda a informação necessária para a análise e tomada de decisão do gestor.
 
-[![Code Climate](https://codeclimate.com/github/fga-gpp-mds/Falko-2017.2-BackEnd/badges/gpa.svg)](https://codeclimate.com/github/fga-gpp-mds/Falko-2017.2-BackEnd)
 
 ### Tecnologias Utilizadas
 O projeto utiliza-se dos frameworks Ruby on Rails API (BackEnd) e Vue.js (FrontEnd). 
