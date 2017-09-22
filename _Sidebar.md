@@ -1,10 +1,13 @@
 # Falko
 ![Cronograma Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/log-text.png)
 ***
-# Release 01
 
+# Equipe
 * [Folha de Estilo]()
 * [Política de Trabalho]()
+* [Como Usar o Docker]https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Como-Usar-o-Docker()
+
+# Release 01
 
 ### Gerenciamento do Projeto
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Termo-de-Abertura-do-Projeto)
