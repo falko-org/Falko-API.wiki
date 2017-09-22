@@ -43,7 +43,7 @@
 
 <p align="justify">Os relacionamentos entre as partes interessadas está ilustrada abaixo:</p>
 
-* <b>Trezentos</b>: Representa a "organização" do cliente, ou seja, a parte da equipe que não lida com a construção dos processos de <i>software</i>.
+* <b>Falko</b>: Representa a "organização" do cliente, ou seja, a parte da equipe que não lida com a construção dos processos de <i>software</i>.
 * <b>UnB</b>: Representa a organização UnB (Universidade de Brasília) que engloba as partes interessadas de números 1-4 e 7-18.
 * <b>GPP</b>: Representa a equipe de gerência, identificadas pelas partes interessadas de números 7-11.
 * <b>MDS</b>: Representa a equipe de desenvolvimento, identificados pelas partes interessadas de números 12-18.
@@ -55,24 +55,23 @@
 
 | ID |                 Nome                 |   Tipo  | Organização | Posição na organização | Principal papel no projeto | Principal responsabilidade no projeto     |
 |:--:|:------------------------------------:|:-------:|:-----------:|:----------------------:|:--------------------------:|-------------------------------------------|
-| 1 | Ricardo Ramos Fragelli              | Externo |     UnB     | Professor             | Cliente                    | Levantar e validar necessidades e requisitos |
+| 1 | João Guilherme              | Externo |     Falko     | Idealizador             | Cliente                    | Levantar e validar necessidades e requisitos |
 | 2 | Carla Silva Rocha Aguiar              | Externo |     UnB    | Professor              | Orientadora                    | Orientar e guiar a equipe sobre a metodologia e gerência. |
-| 3 | Mateus Manuel Rodrigues Bezerra      | Externo |     MDS     | Estudante              | Monitor                    | Arquitetura e desenvolvimento do projeto. |
-| 4 | João Vitor Araujo Moura              | Externo |     GPP     | Estudante              | Monitor                    | Arquitetura e desenvolvimento do projeto. |
-| 5  |  Alunos |     Externo     | **             | **  | Usuário do aplicativo        | Usar o produto entregue.            |
-| 6  |  Professores |     Externo     | **              | **  | Usuário do aplicativo        | Usar o produto entregue.            |
-| 7  | Cecilia França Dib de Oliveira Bessa | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
-| 8  | Elmar Roberto Caixeta Filho          | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
-| 9  | Gabriel de Souza Clímaco             | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
-| 10  | Júlio César Xavier Portela de Souza  | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
-| 11  | Maria Carolina Machado Ferreira      | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
-| 12  | Ana Carolina Carvalho da Silva       | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 13  | Arthur Barbosa Diniz                 | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 14  | Bruna Pinos de Oliveira              | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 15  | Guilherme Augusto Nunes Silva        | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 16 | Guilherme Guimarães Lacerda          | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 17 | Ícaro Pereira de Oliveira            | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
-| 18 | Weyler Almeida Gomes                 | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 3 | Victor Henrique Fernandes     | Externo |     GPP     | Estudante              | Monitor                    | Arquitetura e desenvolvimento do projeto. |
+| 4 | Monitores de MDS              | Externo |     MDS     | Estudantes              | Monitores                    | Arquitetura e desenvolvimento do projeto. |
+| 5 |  Gerentes de Projetos |     Externo     | **             | **  | Usuários do aplicativos        | Usar o produto entregue.            |
+| 6  Álax Alves de Carvalho  | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 7 | Lucas de Araújo Martins | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 8 | Matheus de Sousa Bernardo | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 9 | Matheus Richard Torres Gomes de Melo | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 10 | Thalisson Barreto de Melo Silva | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 11 | Adrianne Alves da Silva | Interno |     MDS     | Estudante              | Desenvolvedor                    | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 12 | Daniel Ashton Oda | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 13 | Leonardo Dos Santos Silva Barreiros | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 14 | Mateus de Oliveira Barbosa | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 15 | Matheus Roberto Alves da Silva | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 16 | Pedro Kelvin de Castro M Batista | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
+| 17 | Vinícius de Castro Cantuária | Interno |     MDS     | Estudante              | Desenvolvedor              | Arquitetura e desenvolvimento do projeto. |
 
 # 5. Processos de Gerenciamento das Partes Interessadas
 
