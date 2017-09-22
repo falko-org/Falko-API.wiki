@@ -2,7 +2,6 @@
 * Plano de Partes Interessadas
 * Plano de Escopo
 * Plano de Gerenciamento de Cronograma
-* Plano de Custos
 * GCS
 * Aquisições
 * Requisitos
@@ -106,7 +105,7 @@ Uma explicação com um maior grau de detalhamento sobre esse tópico pode ser e
 
 ## 9. Linha de Base de Custo
 
-A linha de base de custos é uma versão aprovada do orçamento do projeto, dividida em fases, relacionando-se ao orçamento total do projeto em função do tempo e de entregas intermediárias. A linha de base de custo pode ser encontrada em detalhes no [Plano de Gerenciamento de Custos]() e será utilizada como base para a comparação com os resultados reais.
+A linha de base de custos é uma versão aprovada do orçamento do projeto, dividida em fases, relacionando-se ao orçamento total do projeto em função do tempo e de entregas intermediárias. A linha de base de custo pode ser encontrada em detalhes no [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos) e será utilizada como base para a comparação com os resultados reais.
 
 ## 10. Planos de Gerenciamento
 
@@ -132,7 +131,7 @@ A linha de base de custos é uma versão aprovada do orçamento do projeto, divi
 
 * [Plano de Gerenciamento das Partes Interessadas]()
 
-* [Plano de Gerenciamento dos Custos]()
+* [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos)
 
 
 ## 11. Referências Bibliográficas
