@@ -8,19 +8,19 @@
 # Sumário
 
 
-1. [Objetivos]()
-2. [Referências]()
-3. [Planejar o Gerenciamento de Custos]()
-4. [Estimar Custos]()
-   1. [Estimativa de 3 Pontos]()
-5. [Controlar Custos]()
+1. [Objetivos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#1-objetivo)
+2. [Referências](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias)
+3. [Planejando o Gerenciamento de Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#3-planejando-o-gerenciamento-dos-custos)
+4. [Estimando Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#4-estimando-custos)
+   1. [Estimativa de 3 Pontos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#i-estimativa-de-3-pontos)
+5. [Controlando Custos]()
    1. [Variação de Custos]()
    1. [Variação de Prazos]()
    1. [Índice de Desempenho de Custos]()
    1. [Índice de Desempenho de Prazos]()
 6. [Análise Tempo X Orçamento]()
 
-# 1. Objetivo
+# 1. Objetivos
 
 <p align="justify"><b>Custo</b> corresponde ao esforço econômico que se deve fazer para realizar um objetivo operativo.
 Portanto,o Plano de Gerenciamento de Custos é um documento que visa descrever os processos incluídos no planejamento, financiamentos, estimativas, orçamentos e controle dos custos necessários para executar as atividades do projeto, de modo que o projeto possa ser terminado dentro do orçamento aprovado. </p>
@@ -59,7 +59,7 @@ Portanto,o Plano de Gerenciamento de Custos é um documento que visa descrever o
 
 <p align="justify"> O cálculo da <i>PERT</i> será realizado individualmente para todas as atividades da primeira etapa do projeto; isso para que o tempo fosse calculado e avaliado com o custo das pessoas envolvidas naquela atividade. As horas e custos do projeto podem ser observados <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos">aqui</a>. </p>
 
-# 5. Controlar Custos
+# 5. Controlando Custos
 
 <p align="justify"> É o processo de monitoramento do progresso do projeto para atualização do seu orçamento e gerenciamento das mudanças feitas na linha de base dos custos (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias">PMBOK</a>, pág. 215). </p>
 
