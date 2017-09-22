@@ -27,7 +27,7 @@
 * [Plano de Gerenciamento de Configuração de Software]()
 * [Plano de Gerenciamento da Qualidade]()
   * [Relatório de Métricas]()
-* [Plano de Gerenciamento dos Custos]()
+* [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos)
   * [Registro de Custos]()
   * [Relatório de Desempenho das Iterações]()
 
