@@ -1,3 +1,6 @@
+# Links que Faltam
+* Plano de comunicação
+
 # Histórico de Revisão
 
 |    Data    | Versão |        Descrição        |       Autor     |
