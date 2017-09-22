@@ -78,8 +78,8 @@
 - <b>Identificar as partes interessadas:</b> Identificação de todas as partes interessadas no projeto.
 - <b>Registrar as partes interessadas:</b> Registro de acordo com os dados explicitados no tópico de Registro das Partes Interessadas.</b>
 - <b>Planejar as comunicações entre as partes interessadas:</b> Identificação de necessidades de comunicação e relacionamentos dessas com as partes interessadas.
-- <b>Planejar engajamento:</b> Elaboração de estratégias para manter e/ou aumentar o engajamento das partes interessadas descritas no [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos).
-- <b>Planejar estratégia para quebra de resistências:</b> Planejamento de estratégias para controlar e sanar riscos, presentes no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Registro-de-Riscos).
+- <b>Planejar engajamento:</b> Elaboração de estratégias para manter e/ou aumentar o engajamento das partes interessadas descritas no [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos).
+- <b>Planejar estratégia para quebra de resistências:</b> Planejamento de estratégias para controlar e sanar riscos, presentes no [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Riscos).
 - <b>Controlar:</b> Monitorar o relacionamento, a comunicação e o engajamento das partes interessadas.
 
 # 6. Referências
