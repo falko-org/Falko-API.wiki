@@ -1,12 +1,11 @@
 ## Links que Faltam
-* Plano de Partes Interessadas
 * Plano de Escopo
 * Plano de Gerenciamento de Cronograma
 * GCS
 * Aquisições
 * Requisitos
 * Qualidade 
-* Partes interessadas
+
 
 ## Histórico de Revisões
 
@@ -91,7 +90,7 @@ Para melhor visualização, o arquivo pode ser acessado [aqui](https://ibb.co/di
 
 ## 6. Comunicação entre as Partes Interessadas
 
-Toda a informação referente à comunicação entre as partes interessadas pode ser encontrada no [Plano de Gerenciamento das Partes Interessadas]().
+Toda a informação referente à comunicação entre as partes interessadas pode ser encontrada no [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas).
 
 ## 7. Linha de Base do Escopo
 
@@ -129,7 +128,7 @@ A linha de base de custos é uma versão aprovada do orçamento do projeto, divi
 
 * [Plano de Gerenciamento da Qualidade]()
 
-* [Plano de Gerenciamento das Partes Interessadas]()
+* [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 
 * [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos)
 
