@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 21/09/2017 | 0.1 | Criação do documento | Matheus Richard |
+| 21/09/2017 | 1.0 | Adicionando links | Matheus Richard |
 
 
 # Sumário
@@ -13,12 +14,12 @@
 3. [Planejando o Gerenciamento de Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#3-planejando-o-gerenciamento-dos-custos)
 4. [Estimando Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#4-estimando-custos)
    1. [Estimativa de 3 Pontos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#i-estimativa-de-3-pontos)
-5. [Controlando Custos]()
-   1. [Variação de Custos]()
-   1. [Variação de Prazos]()
-   1. [Índice de Desempenho de Custos]()
-   1. [Índice de Desempenho de Prazos]()
-6. [Análise Tempo X Orçamento]()
+5. [Controlando Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#5-controlando-custos)
+   1. [Variação de Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#i-varia%C3%A7%C3%A3o-de-custos)
+   1. [Variação de Prazos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#ii-varia%C3%A7%C3%A3o-de-prazos)
+   1. [Índice de Desempenho de Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#iii-%C3%8Dndice-de-desempenho-de-custos)
+   1. [Índice de Desempenho de Prazos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#iv-%C3%8Dndice-de-desempenho-de-prazos)
+6. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
 
 # 1. Objetivos
 
