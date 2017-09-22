@@ -60,7 +60,7 @@
 | 3 | Victor Henrique Fernandes     | Externo |     GPP     | Estudante              | Monitor                    | Arquitetura e desenvolvimento do projeto. |
 | 4 | Monitores de MDS              | Externo |     MDS     | Estudantes              | Monitores                    | Arquitetura e desenvolvimento do projeto. |
 | 5 |  Gerentes de Projetos |     Externo     | **             | **  | Usuários do aplicativos        | Usar o produto entregue.            |
-| 6  Álax Alves de Carvalho  | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
+| 6 | Álax Alves de Carvalho  | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
 | 7 | Lucas de Araújo Martins | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
 | 8 | Matheus de Sousa Bernardo | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
 | 9 | Matheus Richard Torres Gomes de Melo | Interno |     GPP     | Estudante              | Gerente                    | Gerenciar o projeto e a equipe.           |
