@@ -1,0 +1,160 @@
+## Histórico de modificações
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|24/09/2017| 0.1 | Criação da estrutura do documento | Matheus Richard |
+
+## Sumário
+
+1. [Introdução](#1---introdu%C3%A7%C3%A3o)
+1. [Objetivos das séries de treinamentos](#2---objetivos-das-s%C3%A9ries-de-treinamentos)
+1. [Primeira série de treinamentos: Heroi-Mirim](#3---primeira-s%C3%A9rie-de-treinamentos---treino-her%C3%B3i-mirim)
+1. [Segunda série de treinamentos: Heroi](#4---segunda-s%C3%A9rie-de-treinamentos---treino-de-her%C3%B3i)
+1. [Estratégia do treinamento](#5---estrat%C3%A9gia-do-treinamento)
+1. [Estrutura dos treinamentos](#6---estrutura-dos-treinamentos)
+1. [Treinamentos](#7---treinamentos)
+     1. [Treino Heroi-Mirim](#71---treino-heroi-mirim)
+     1. [Treino Heroi](#72---treino-de-heroi)
+1. [Referências](#8---refer%C3%AAncias)
+
+## 1 - Introdução
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento tem como objetivo de registrar o planejamento dos treinamentos que serão realizados para propiciar que conhecimentos técnicos e boas práticas possam possibilitar uma maior produtividade dos membros na execução do projeto.
+
+## 2 - Objetivos das séries de treinamentos
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Será realizado duas séries de treinamentos, para capacitação dos membros da equipe. Por parte da gestão, utilizaremos estes treinamentos para identificar dificuldades e facilidades dos membros de MDS. Com esta medida pretendemos diminuir a curva de aprendizado dos membros, em relação aos temas apresentados nos treinamentos, introduzi-los às tecnologias com mais rapidez e facilitar a identificação de dificuldades da equipe.
+
+## 3 - Primeira série de treinamentos - Treino Herói-Mirim
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A primeira série de treinamentos tem como objetivo introduzir os membros de MDS ao desenvolvimento de software. Tratando em seus treinamentos temas como Metodologias de desenvolvimento de software, documentação de software. Juntamente, com essa ideia pretendemos nivelar o conhecimento de certas ferramentas que serão úteis ao longo do desenvolvimento do projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Determinaremos a série de treinamentos Treino Herói-Mirim obteve sucesso quando os todos os objetivos de cada treinamento tenha sido alcançados, estes objetivos estão explicitados na descrição do tema. Caso, não sejam alcançados deverá ser identificados os motivos e preparado um novo treinamento, corrigindo possíveis falhas do treinamento anterior.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Temas relacionados a primeira série de treinamentos:
+
+* Introdução às metodologias de software e documentação de software
+* Orientação à objetos
+* Git básico e avançado
+
+
+## 4 - Segunda série de treinamentos - Treino de Herói
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A segunda série de treinamentos tem como objetivo capacitar, tecnicamente, os membros das equipes de MDS e GPP, à utilizarem as ferramentas necessárias para o desenvolvimento do projeto. Tratando em seus treinamentos, temas relacionados às tecnologias que serão utilizadas na produção da solução de software.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Determinaremos a série de treinamentos Treino Herói obteve sucesso quando os todos os objetivos de cada treinamento tenha sido alcançados, estes objetivos estão explicitados na descrição do tema. Caso, não sejam alcançados deverá ser identificados os motivos e preparado um novo treinamento, corrigindo possíveis falhas do treinamento anterior.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Temas relacionados a segunda série de treinamentos:
+* Python
+* Django, Html e CSS
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A segunda série de treinamentos terá tempo total de 8h
+
+## 5 - Estratégia do treinamento
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os treinamentos serão divididos em duas principais vertentes, parte teórica e prática. A parte teórica é caracterizado por introduzir, por meio de palestra, teorias e informações a respeito do conteúdo proposto que será ministrado. A parte prática, para sua execução, será necessário a elaboração de exercícios para fixação do conteúdo, apresentado na parte teórica. Sendo que, para a resolução dos exercícios, serão realizadas dinâmicas, com base na proposta do responsável pelo treinamento, poderá ser individual ou coletiva.
+
+## 6 - Estrutura dos treinamentos
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para a identificação do escopo e a viabilidade dos treinamentos optamos por estruturar um template para a descrição dos treinamentos, utilizando como base a NBR ISO 10015:2001.
+
+## 7 - Treinamentos
+
+### 7.1 - Treino Heroi-Mirim
+
+#### 7.1.1 - **Tema**: Introdução ao Git - comandos básicos e avançados
+
+| | |
+|-|-|
+|**Será feito no dia**|13/03/2017|
+|**A necessidade desse treinamento é**|Preparar os membros do grupo, de modo que estejam aptos a desenvolver o projeto colaborativamente e com um correto controle de versões deste.|
+|**Na parte teórica**|Foi desenvolvido uma lista de comandos a serem abordados durante o treinamento, esta foi dividida em duas partes principais: Comandos básicos e Comandos avançados|
+|**Na parte prática**|Será feito um treinamento expositivo e conjunto, em que serão mostrados na prática exemplos da utilização dos comandos|
+|**Para testar se o treinamento obteve o sucesso**|O treinamento obterá êxito se ao final de sua realização todos os membros forem capazes de criar, configurar e utilizar um repositório git, bem como utilizar-se de gerenciamento de branches, remotos e modificações|
+|**Tempo estimado**|00h30m|
+|**Tempo realizado**|00h45m|
+|**Responsável pelo treinamento**|Arthur Temporim e Matheus Miranda|
+
+#### 7.1.2 - **Tema**: Introdução às Metodologias de Software e a importância dos artefatos de documentação
+
+| | |
+|-|-|
+|**Será feito no dia**|13/03/2017|
+|**A necessidade desse treinamento é**|Explicar aos membros uma visão inicial das principais metodologias de desenvolvimento de software, e dentro do contexto do RUP, explicar a importância dos artefatos iniciais a serem desenvolvidos|
+|**Na parte teórica**|Foi desenvolvido uma série de slides interativos com citações teóricas importantes a respeito das metodologias|
+|**Na parte prática**|Um treinamento expositivo e conjunto, em que serão explicados os aspectos básicos principais das metodologias|
+|**Para testar se o treinamento obteve o sucesso**|Os membros do grupo deverão ser capazes de perceber as principais distinções entre as metodologias, bem como a importância de suas utilizações e dos/ artefatos nelas desenvolvidos|
+|**Tempo estimado**|00h30m|
+|**Tempo realizado**|00h45m|
+|**Responsável pelo treinamento**|Eduardo Nunes|
+
+#### 7.1.3 - **Tema**: Orientação a objetos - uma implementação python
+
+| | |
+|-|-|
+|**Será feito no dia**|18/03/2017|
+|**A necessidade desse treinamento é**|Nivelar o conhecimento da equipe de desenvolvimento os conhecimentos sobre a linguagem de programação a ser utilizada|
+|**Na parte teórica**|Explicação simples sobre conceitos de orientação a objetos e diagramas de classe, explicação sobre regras de sintax e comandos da linguagem python|
+|**Na parte prática**|Execução de um script simples e explicativo com classes e métodos no contexto do projeto|
+|**Para testar se o treinamento obteve o sucesso**|Os membros participantes do treinamento deverão elaborar um novo conjunto de classes do contexto do projeto, de forma que os conceitos abordados sejam utilizados|
+|**Tempo estimado**|01h00m|
+|**Tempo realizado**|02h00m|
+|**Responsável pelo treinamento**|Marcelo Ferreira|
+
+#### 7.1.4 - **Tema**: Javascript - Fundamentos de utilização do Javascript em browsers
+
+| | |
+|-|-|
+|**Será feito no dia**|23/03/2017|
+|**A necessidade desse treinamento é**|Ensinar aos integrantes da equipe uma visão fundamental do funcionamento e utilização do Javascript em Browsers|
+|**Na parte teórica**|Fundamentação e explicação das utilizações do Javascript, elencando sua principais vantagens e desvantagens|
+|**Na parte prática**|Execução e criação de diversos tipos de dados e funções, de forma a exemplificar a sintaxe e a lógica funcional do Javascript|
+|**Para testar se o treinamento obteve o sucesso**|Os membros participantes do treinamento devem ser capazes de utilizar-se de um script Javascript dentro de uma página html, além de alterar elementos na página através da utilização deste|
+|**Tempo estimado**|00h40m|
+|**Tempo realizado**|01h10m|
+|**Responsável pelo treinamento**|Marcelo Ferreira|
+
+### 7.2 - Treino de Heroi
+
+#### 7.2.1 - **Tema**: Python e Django
+
+| | |
+|-------|--|
+|**Será feito no dia**|13/03/2017|
+|**A necessidade desse treinamento é**|Preparar os membros do grupo, de modo que estejam aptos a desenvolver o projeto colaborativamente e com um correto controle de versões deste.|
+|**Na parte teórica**|Foi utilizado o conteúdo das páginas de treinamento|
+|**Na parte prática**|Foram definidas questões para serem resolvidas em python e a implementação de uma aplicação simples em django com a submissão de formulário.|
+|**Para testar se o treinamento obteve o sucesso**|O membro conseguir ler e escrever código na sintaxe do python e entender o funcionamento da organização dos pacotes em uma aplicação feita em django|
+|**Tempo estimado**|5 dias|
+|**Tempo realizado**|5 dias|
+|**Responsável pelo treinamento**|Membros de MDS|
+
+#### 7.2.2 - **Tema**: django-rest
+
+| | |
+|-------|--|
+|**Será feito no dia**|25/03/2017|
+|**A necessidade desse treinamento é**|Preparar os membros do grupo, para que sejam capazes de utilizar corretamente o django-rest para desenvolvimento de um backend fundamentado como uma API.|
+|**Na parte teórica**|Foi utilizada a documentação das páginas definidas para treinamento|
+|**Na parte prática**|Na documentação de treinamento a ser lida estão definidas atividades simples a serem realizadas pelos membros a fim de exercitar a utilização do django-rest.|
+|**Para testar se o treinamento obteve o sucesso**|O membro conseguir utilizar corretamente os recursos de serialização de dados e gerenciamento de URLS do django-rest|
+|**Tempo estimado**|01h00m|
+|**Tempo realizado**|1h30m|
+|**Responsável pelo treinamento**|Membros de MDS|
+
+#### 7.2.3 - **Tema**: React
+
+| | |
+|-------|--|
+|**Será feito no dia**|31/03/2017|
+|**A necessidade desse treinamento é**|Preparar os membros do grupo, de modo que estejam aptos a desenvolver com qualidade o frontend da plataforma com a utilização do framework React|
+|**Na parte teórica**|Foi utilizada a documentação das páginas definidas para treinamento|
+|**Na parte prática**|Na documentação de treinamento a ser lida estão definidas atividades simples a serem realizadas pelos membros a fim de exercitar a utilização do Javascript.|
+|**Para testar se o treinamento obteve o sucesso**|O membro conseguir ler e escrever códigos na sintaxe do Javascript e entender o seu funcionamento|
+|**Tempo estimado**|5 dias|
+|**Tempo realizado**| |
+|**Responsável pelo treinamento**|Membros de MDS|
+
+## 8 - Referências
+
+[NBR ISO 10015:2001 - Gestão da qualidade - Diretrizes para
+treinamento. Rio de Janeiro, 2001](http://licenciadorambiental.com.br/wp-content/uploads/2015/01/NBR-ISO-10.015-Gest%C3%A3o-da-qualidade-diretrizes-para-treinamento.pdf ).
