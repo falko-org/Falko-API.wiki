@@ -16,7 +16,7 @@
   * [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
 * [Plano de Gerenciamento do Cronograma]()
   * [Cronograma do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma)
-* [Plano de Gerenciamento das Partes Interessadas]()
+* [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 * [Plano de Gerenciamento de Comunicação]()
   * <a href="">Matriz de Comunicação</a>
 * [Plano de Gerenciamento das Aquisições]()
