@@ -46,5 +46,5 @@ O processo de aceitação formal das entregas pode ser visualizado na imagem aba
 ![Processo mudanças do escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/mudancas.png)
 
 # 6. Referências
-PMI. Um  guia  do  conhecimento  em  gerenciamento  de  projetos.  Guia  PMBOK®  5a.  ed.  –  EUA: Project Management Institute, 2013.
+PMI. **Um  guia  do  conhecimento  em  gerenciamento  de  projetos.  Guia  PMBOK®**  5a.  ed.  –  EUA: Project Management Institute, 2013.
 
