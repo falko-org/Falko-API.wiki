@@ -22,12 +22,17 @@
 # 4. Processo de aceitação formal das entregas
 <p align="justify">As entregas formais dos pacotes de trabalho seguirão um processo, esse processo possui três atividades, concluir o pacote de trabalho com base no cronograma,  validar com a gerência e depois com o cliente.</p>
 
-<p align="justify">O processo de aceitação formal das entregas pode ser visualizado na imagem abaixo.</p>
+<p align="justify">
+O processo de aceitação formal das entregas pode ser visualizado na imagem abaixo
+</p>
+
 ![Processo aceitação das entregas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/aceitacao.png)
 
 # 5. Gestão de Mudanças do Escopo
 <p align="justify">Mudanças no escopo são realidade no desenvolvimento de software para isso foi desenvolvido um processo para gerir essas mudanças, inicialmente será identificado a necessidade de mudanças nesse escopo, essas mudanças podem ser propostas por todos os stakeholders, essa mudança será validada com o cliente caso aceita será analisado se é possível realizar essa mudança avaliando custo e tempo.</p>
+
 <p align="justify">O processo para gerir essas mudanças pode ser visualizado abaixo.</p>
+
 ![Processo mudanças do escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/mudancas.png)
 
 # 6. Referências
