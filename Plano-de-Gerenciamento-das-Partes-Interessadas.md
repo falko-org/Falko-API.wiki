@@ -47,11 +47,11 @@
 <p align="justify">Os relacionamentos entre as partes interessadas está ilustrada abaixo:</p>
 
 * <b>Falko</b>: Representa a "organização" do cliente, ou seja, a parte da equipe que não lida com a construção dos processos de <i>software</i>.
-* <b>UnB</b>: Representa a organização UnB (Universidade de Brasília) que engloba as partes interessadas de números 1-4 e 7-18.
-* <b>GPP</b>: Representa a equipe de gerência, identificadas pelas partes interessadas de números 7-11.
-* <b>MDS</b>: Representa a equipe de desenvolvimento, identificados pelas partes interessadas de números 12-18.
+* <b>UnB</b>: Representa a organização UnB (Universidade de Brasília).
+* <b>GPP</b>: Representa a equipe de gerência, identificadas pelas partes interessadas de números 6-10.
+* <b>MDS</b>: Representa a equipe de desenvolvimento, identificados pelas partes interessadas de números 11-17.
 
-![versao1](https://cloud.githubusercontent.com/assets/15203823/25204374/a2d257c4-2533-11e7-9964-722df4846f87.png)
+![versao1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/partes.png)
 
 
 # 4. Registro das Partes Interessadas
