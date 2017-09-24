@@ -12,7 +12,7 @@
 ### Gerenciamento do Projeto
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Termo-de-Abertura-do-Projeto)
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Projeto)
-* [[Plano de Gerenciamento do Escopo]]()
+* [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Escopo)
   * [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
 * [[Plano de Gerenciamento do Cronograma]]
   * [Cronograma do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma)
