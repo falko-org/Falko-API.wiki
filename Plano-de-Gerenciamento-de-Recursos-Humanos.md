@@ -1,5 +1,4 @@
 ## Links que Faltam
-* Plano de Treinamento
 * Plano de Comunicação
 
 ## Histórico de Versões
@@ -50,7 +49,7 @@ No contexto deste projeto, é possível que os membros das equipes podem desisti
 
 Deve-se realizar um mapeamento das características técnicas de cada membro do projeto de ambas as equipes. A partir disto, os gerentes do projeto devem elaborar uma proposta de treinamento a ser dado e executado principalmente pelos desenvolvedores.
 
-Os treinamentos planejados estarão documentados no [Plano de Treinamento](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki/Plano-de-Treinamento), bem como o acompanhamento da execução deles.
+Os treinamentos planejados estarão documentados no [Plano de Treinamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Treinamentos-do-Projeto), bem como o acompanhamento da execução deles.
 
 ## 7 - Controle e Acompanhamento da equipe
 
