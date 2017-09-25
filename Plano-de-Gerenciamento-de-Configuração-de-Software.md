@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|25/09/2017|0.1| Adicionando Plano de Gerenciamento de Configuração de Software |Álax Alves|
+|25/09/2017|0.1| Adicionando Introdução, Item de configuração, Ferramentas, Gerenciamento de repositórios de código e documentação,Monitoramento e Controle e Referências |Álax Alves|
 
 ## Sumário
 
@@ -40,112 +40,4 @@ Para o contexto deste projeto, serão considerados dois principais itens de conf
 ## 3 - Ferramentas
 
 <div align="center" >
-  <a href="https://www.docker.com/"><img src="https://i0.wp.com/acrelinux.org/wp-content/uploads/2017/08/3266499913-0-caetsu-DOC_avatar.png?resize=128%2C128" width=128 height=128></img></a>
-</div>
-
-### 3.1 - Docker 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para configuração automatizada do ambiente de desenvolvimento for utilizadas três ferramentas em conjunto, sendo elas: Chef, Chake e Vagrant. Foi construído um 'cookbook' chef com algumas receitas para configuração direta do ambiente. Essas receitas quando executadas realizam a instalação e configuração de um ambiente de desenvolvimento Python, com utilização do VirtualEnv. Além disso, as receitas configuram nas máquinas os pacotes e arquivos necessários para utilização do Django e Django-rest. Por fim, as receitas Chef instalam o Postgres e preparam a máquina para sua utilização como base de dados principal.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uma vez que, para configuração das ferramentas acima citadas é necessário a instalação de diversos pacotes e dependências, é interessante que os desenvolvedores consigam utilizar, para desenvolvimento, um ambiente à parte que não comprometa a integridade e nem polua os sistemas dos membros do time. Sendo assim, são utilizadas para desenvolvimento máquinas virtuais gerenciadas através do Vagrant, utilizando para tal o Virtual Box.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A criação das máquinas virtuais utilizando o Vagrant é bastante simples e demanda apenas uma linha de comando, já que o arquivo de configuração do Vagrant já está editado com as devidas configurações. Com a máquina virtual criada e 'rodando', é utilizado o Chake para execução das receitas 'remotamente' dentro da VM. O Chake funciona exatamente como uma abstração do ChefServer e permite que receitas possam ser executadas em hosts remotamente, bastando para tal, apenas realizar as corretas configurações deste.
-
-<div align="center" >
-  <a href="https://www.travis-ci.org/"><img src="https://travis-ci.org/images/logos/TravisCI-Mascot-1.png" width=128 height=128></img></a>
-</div>
-
-### 3.2 - Travis CI
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A ferramenta web **Travis CI** será utilizada no projeto para integração contínua nos repositórios do GitHub, e será configurada nas <i>branch</i> <i>devel</i> e <i>master</i> do repositório de desenvolvimento.
-
-<div align="center" >
-  <a href="https://github.com"><img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/github-128.png" width=128 height=128></img></a>
-</div>
-
-### 3.3 - Git / GitHub
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Git será a ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código, a qual será armazenada na estrutura de uma Wiki.
-Para hospedagem do código fonte, documentações e outros itens do projeto será utilizado um repositório no Github.
-
-## 4 - Gerenciamento de repositórios de código
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Serão mantidos dois repositórios principais no Github: 
-* O [Oficial](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/) mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software.
-* O repositório de suporte ao projeto criado dentro da organização [PlataformaJogosUnB](https://github.com/PlataformaJogosUnB), onde serão mantidos arquivos de configuração de ambientes de desenvolvimento e integração, arquivos de prototipagem.
-
-### 4.1 - Política de Commits
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
-- Mensagem do commit em inglês, com verbo no infinitivo indicando o propósito do commit.
-- Ao commitar utilizar-se da linha de comando $git commit -s
-
-### 4.2 - Política de Branches
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A branch <i>devel</i> será sempre atualizada a partir da branch master deste repositório. As branchs de desenvolvimento das funcionalidades deverão ser criadas sempre a partir da branch <i>devel</i>. Uma vez que as funcionalidades estejam concluídas deve ser aberto o Pull Request para a branch <i>devel</i>.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A integração contínua será configurada nas <i>branches devel</i> e <i>master</i>, e os Pull Requests só serão integrados à elas uma vez que as <i>builds</i> estejam passando.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos pontos de entrega, será aberto um "Pull Request" da branch <i>devel</i> para a branch <i>master</i> do repositório oficial. Desta forma visa-se garantir a estabilidade da branch master do repositório oficial, que será utilizada para deploy automatizado da aplicação.
-
-![Política de Branch](release1/imagem/politica_de_branch.png)
-
-### 4.3 - Utilização das Branches
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sempre que uma equipe de desenvolvimento for começar a trabalhar em algum Caso de Uso ou História de Usuário, deve-se criar a <i>branch</i> a partir da <i>master</i>, com o padrão definido abaixo:
-
-#### Padrão para Casos de Uso:
-- Nome da branch iniciada com UCX, onde X é o número de identificação do Caso de Uso. Em seguida o nome do Caso de Uso, com palavras em minúsculo e separadas por underline.
-- Ex: UC10_buscar_jogo
-
-#### Padrão para Histórias de Usuário:
-- Nome da branch iniciada com USX, onde X é o número de identificação da História de Usuário. Em seguida o nome da História de Usuário, com palavras em minúsculo e separadas por underline. Para Histórias Técnicas deve-se aplicar o mesmo padrão, porém substituindo USX por TSX, sendo X o número de identificação da História Técnica.
-
-- Ex: US10_avaliar_jogo
-- Ex: TS3_refatorar_classe_jogo
-
-### 4.4 - Política de aprovação
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para que o "Pull Request" das funcionalidades seja devidamente aceito, esta deve estar devidamente testada e conforme os padrões de commit e estilo de código. Além disso, a <i>build</i> da Integração Contínua deve estar "passando" para tal funcionalidade.
-
-### 4.5 - Uso das Issues
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durante a segunda release, deverão ser utilizadas issues para mapear as demandas das Histórias de Usuário, de modo que cada issue deve ser identificada com <i>labels</i> que facilitem o seu mapeamento com as Histórias. Haverão <i>labels</i> para cada história desenvolvida, e além destas haverão as seguintes label padrão:
-
-* Bug;
-* Documentation;
-* Software configuration Management;
-* Extras;
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à História **Inserir Jogo**, deve adicionar à ela as tags **bug** e **Inserir Jogo**.
-
-## 5 - Gerenciamento repositórios de documentação
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A documentação do projeto ficará armazenada no repositório do projeto, entretanto serão distintos, pois este ficará no repositório chamado de [Plataforma UnB Games/wiki](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki).
-
-### 5.1 - Política de Commits
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
-- Mensagem do commit em inglês, com verbo no infinitivo indicando o propósito do commit.
-- Ao commitar utilizar-se da linha de comando $git commit -s
-
-### 5.2 - Política de Branches
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A <i>branch master</i> será sempre utilizada para manter os documentos. Não há restrições quanto a criação novas <i>branches</i> para propósitos de edição, adição ou exclusão de artefatos. Deve-se saber que contribuidores externos sem permissão de escrita no repositório, devem submeter um <i>merge request</i> a partir de um repositório <i>fork</i>.
-
-### 5.3 - Versionamento do documento
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Deve-se manter uma tabela de histórico no topo de cada documento elaborado, esta tabela possibilitará descobrir quais alterações foram feitas no documento e quem foi o autor destas. A tabela de histórico deve ser no seguinte padrão baseado nos templates de RSC (2001):
-
-|Data|Versão|Descrição|Autor|
-|----|------|---------|-----|
-|DIA/MÊS/ANO que foi realizada a alteração|Versionamento do documento, seguindo o padrão **0.X**,**1.X**, **2.X**, **...**, **N.X** no qual muda-se de versão quando há alterações substanciais no artefato desde sua versão N.0|Descreve qual seção foi modificada ou qual alteração foi feita no artefato|Nome do autor/responsável pela alteração|
-
-## 6 - Monitoramento e controle
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A equipe de gerenciamento do projeto deverá manter sobre revisão constante todos os artefatos produzidos para verificar se estão de acordo com o que foi estabelecido neste planejamento. Caso alguma política tenha sido violada, ou o não seguimento dos padrões aqui estabelecidos, o responsável será notificado e deverá corrigir imediatamente para manter a padronização nos itens de configuração.
-
-## 7 - Referências
-
-itSMF.  International:    IT  Service  Management,  an  introduction.  London:  Van  Haren Publishing, 2002.
-RSC. Rational Software Corporation. Templates em HTML. 2001. Acessado em: 24 de Março de 2017. Disponível em: http://www.funpar.ufpr.br:8080/rup/webtmpl/index.htm.
+  <a href="https://www.docker.com/"><img src="https://i0.wp.com/acrelinux.org/wp-content/u
