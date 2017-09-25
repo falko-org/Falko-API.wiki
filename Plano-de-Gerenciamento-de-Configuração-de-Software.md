@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|25/09/2017|0.1| |Álax Alves|
+|25/09/2017|0.1| Adicionando Plano de Gerenciamento de Configuração de Software |Álax Alves|
 
 ## Sumário
 
