@@ -60,7 +60,7 @@ Para o contexto deste projeto, serão considerados dois principais itens de conf
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A ferramenta web **Travis CI** será utilizada no projeto para integração contínua nos repositórios do GitHub, e será configurada nas <i>branch</i> <i>devel</i> e <i>master</i> do repositório de desenvolvimento.
 
 <div align="center" >
-  <a href="https://github.com"><img src="https://assets-cdn.github.com/images/modules/open_graph/github-mark.png" width=128 height=128></img></a>
+  <a href="https://github.com"><img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/github-128.png" width=128 height=128></img></a>
 </div>
 
 ### 3.3 - Git / GitHub
