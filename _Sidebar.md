@@ -18,7 +18,7 @@
   * [Cronograma do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma)
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 * [[Plano de Gerenciamento de Comunicação]]
-  * <a href="">Ata de Reuniões</a>
+  * <a href="https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Ata-de-Reuni%C3%B5es">Ata de Reuniões</a>
 * [[Plano de Gerenciamento das Aquisições]]
   * [[Registro das Aquisições]]
 * [[Plano de Gerenciamento dos Requisitos]]
