@@ -1,3 +1,9 @@
+## Histórico de modificações
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 25/09/2017 | 0.1 | Primeira versão do documento | Thalisson Melo |
+
 # Plano de Gerenciamento de Comunicações
 
 ## 1 Objetivo
