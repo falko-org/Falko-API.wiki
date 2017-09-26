@@ -44,7 +44,7 @@ Segundo o PMBOK o gerenciamento de comunicações diz respeito a garantir coleta
     <td>Hangouts - utilizado pela equipe de desenvolvimento e de gerência para realização de reuniões não-presenciais.</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://i.imgur.com/Ft3ePbi.png" width="80" height="46"</td>
+    <td align="center"><img src="https://i.imgur.com/Ft3ePbi.png" width="87" height="46"</td>
     <td>GitHub - utilizado para produção dos artefatos do projeto e o versionamento de código.</td>
   </tr>
 </table>
