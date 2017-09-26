@@ -45,11 +45,9 @@ Para o contexto deste projeto, serão considerados dois principais itens de conf
 
 ### 3.1 - Docker 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para configuração automatizada do ambiente de desenvolvimento for utilizadas três ferramentas em conjunto, sendo elas: Chef, Chake e Vagrant. Foi construído um 'cookbook' chef com algumas receitas para configuração direta do ambiente. Essas receitas quando executadas realizam a instalação e configuração de um ambiente de desenvolvimento Python, com utilização do VirtualEnv. Além disso, as receitas configuram nas máquinas os pacotes e arquivos necessários para utilização do Django e Django-rest. Por fim, as receitas Chef instalam o Postgres e preparam a máquina para sua utilização como base de dados principal.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizado para automatizar a configuração do ambiente de desenvolvimento, garantir que os desenvolvedores trabalhem em ambientes padronizados e eliminar problemas de compatibilidade
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uma vez que, para configuração das ferramentas acima citadas é necessário a instalação de diversos pacotes e dependências, é interessante que os desenvolvedores consigam utilizar, para desenvolvimento, um ambiente à parte que não comprometa a integridade e nem polua os sistemas dos membros do time. Sendo assim, são utilizadas para desenvolvimento máquinas virtuais gerenciadas através do Vagrant, utilizando para tal o Virtual Box.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A criação das máquinas virtuais utilizando o Vagrant é bastante simples e demanda apenas uma linha de comando, já que o arquivo de configuração do Vagrant já está editado com as devidas configurações. Com a máquina virtual criada e 'rodando', é utilizado o Chake para execução das receitas 'remotamente' dentro da VM. O Chake funciona exatamente como uma abstração do ChefServer e permite que receitas possam ser executadas em hosts remotamente, bastando para tal, apenas realizar as corretas configurações deste.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Docker possibilita o empacotamento de uma aplicação ou ambiente inteiro dentro de um container, e a partir desse momento o ambiente inteiro torna-se portável para qualquer outro Host que contenha o Docker instalado. Isso reduz drasticamente o tempo de deploy de alguma infraestrutura ou até mesmo aplicação, pois não há necessidade de ajustes de ambiente para o correto funcionamento do serviço, o ambiente é sempre o mesmo, configure-o uma vez e replique-o quantas vezes quiser.
 
 <div align="center" >
   <a href="https://www.travis-ci.org/"><img src="https://travis-ci.org/images/logos/TravisCI-Mascot-1.png" width=128 height=128></img></a>
@@ -71,13 +69,13 @@ Para hospedagem do código fonte, documentações e outros itens do projeto ser�
 ## 4 - Gerenciamento de repositórios de código
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Serão mantidos dois repositórios principais no Github: 
-* O [Oficial](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/) mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software.
-* O repositório de suporte ao projeto criado dentro da organização [PlataformaJogosUnB](https://github.com/PlataformaJogosUnB), onde serão mantidos arquivos de configuração de ambientes de desenvolvimento e integração, arquivos de prototipagem.
+* O [BackEnd](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd) mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software, onde serão mantidos arquivos de configuração de ambientes de desenvolvimento e integração, arquivos de prototipagem e a docuumentação em geral.
+* O [FrontEnd](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd) também mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software.
 
 ### 4.1 - Política de Commits
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
-- Mensagem do commit em inglês, com verbo no infinitivo indicando o propósito do commit.
+- Mensagem do commit em inglês, com verbo no gerúndio indicando o propósito do commit, iniciado por letra maiúscula e sem ponto final.
 - Ao commitar utilizar-se da linha de comando $git commit -s
 
 ### 4.2 - Política de Branches
@@ -96,7 +94,7 @@ Para hospedagem do código fonte, documentações e outros itens do projeto ser�
 
 #### Padrão para Casos de Uso:
 - Nome da branch iniciada com UCX, onde X é o número de identificação do Caso de Uso. Em seguida o nome do Caso de Uso, com palavras em minúsculo e separadas por underline.
-- Ex: UC10_buscar_jogo
+- Ex: UC01_manter_usuario
 
 #### Padrão para Histórias de Usuário:
 - Nome da branch iniciada com USX, onde X é o número de identificação da História de Usuário. Em seguida o nome da História de Usuário, com palavras em minúsculo e separadas por underline. Para Histórias Técnicas deve-se aplicar o mesmo padrão, porém substituindo USX por TSX, sendo X o número de identificação da História Técnica.
@@ -114,19 +112,19 @@ Para hospedagem do código fonte, documentações e outros itens do projeto ser�
 
 * Bug;
 * Documentation;
-* Software configuration Management;
+* Software Configuration Management;
 * Extras;
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à História **Inserir Jogo**, deve adicionar à ela as tags **bug** e **Inserir Jogo**.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à História **Manter Usuário**, deve adicionar à ela as tags **Bug** e *Manter Usuário**.
 
 ## 5 - Gerenciamento repositórios de documentação
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A documentação do projeto ficará armazenada no repositório do projeto, entretanto serão distintos, pois este ficará no repositório chamado de [Plataforma UnB Games/wiki](https://github.com/fga-gpp-mds/2017.1-PlataformaJogosUnB/wiki).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A documentação do projeto ficará armazenada no repositório do projeto, chamado de [Falko-2017.2-BackEnd/wiki](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki).
 
 ### 5.1 - Política de Commits
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
-- Mensagem do commit em inglês, com verbo no infinitivo indicando o propósito do commit.
+- Mensagem do commit em inglês, com verbo no gerúndio indicando o propósito do commit, iniciado por letra maiúscula e sem ponto final.
 - Ao commitar utilizar-se da linha de comando $git commit -s
 
 ### 5.2 - Política de Branches
