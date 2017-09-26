@@ -197,7 +197,7 @@ Para a identificação do escopo e a viabilidade dos treinamentos optamos por es
 |**A necessidade desse treinamento é**| Entender a função dos diagramas de Casos de Uso e Diagrama de Classes, e como devem ser desenvolvidos |
 |**Na parte teórica**| Serão apresentados modelos de diagramas de Classes e de Casos de Uso, explicadas suas funções e importâncias no ciclo de vida do projeto |
 |**Na parte prática**| Este treinamento será apenas teórico |
-|**Para testar se o treinamento obteve o sucesso**|  |
+|**Para testar se o treinamento obteve o sucesso**| Os membros da equipe de MDS devem ser capazes de elaborar diagramas condizentes com as especificações de casos de uso e a arquitetura proposta pela equipe |
 |**Tempo estimado**| 01h00m |
 |**Tempo realizado**| 01h00m |
 |**Responsável pelo treinamento**| Álax Alves e Thalisson Melo |
