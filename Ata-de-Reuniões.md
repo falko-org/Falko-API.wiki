@@ -2,7 +2,7 @@
 
 Esta ata de reuniões diz respeitos as realizadas com o cliente e entre os membros da equipe
 
-## Com os clientes
+## Com o cliente
 
 Reuniões com o cliente de acordo com os planos de comunicações
 
