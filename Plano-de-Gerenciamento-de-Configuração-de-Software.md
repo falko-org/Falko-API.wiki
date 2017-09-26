@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|25/09/2017|0.1| Adicionando Plano de Gerenciamento de Configuração de Software |Álax Alves|
+|25/09/2017|0.1| Adicionando Introdução, Item de configuração, Ferramentas, Gerenciamento de repositórios de código e documentação,Monitoramento e Controle e Referências |Álax Alves|
 
 ## Sumário
 
