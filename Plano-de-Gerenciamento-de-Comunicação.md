@@ -24,7 +24,7 @@ Segundo o PMBOK o gerenciamento de comunicações diz respeito a garantir coleta
     <th>Descrição</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://i.imgur.com/MbZSwsa.png" width="46" height="46"</td>
+    <td align="center"><img src="https://i.imgur.com/MbZSwsa.png" width="43" height="43"</td>
     <td>Telegram - Utilizado para comunicação com o cliente.</td>
   </tr>
   <tr>
