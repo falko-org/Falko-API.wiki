@@ -1,6 +1,3 @@
-## Links que Faltam
-* Plano de Comunicação
-
 ## Histórico de Versões
 |Data|Versão|Descrição|Responsável|
 |----|------|---------|-----------|
@@ -43,7 +40,7 @@ As equipes dos projetos foram alocadas considerando apenas os alunos das discipl
 
 No contexto deste projeto, é possível que os membros das equipes podem desistir do projeto e saírem do projeto. Nestes casos, as atribuições do membro que desistiu será distribuída entre os demais.
 
-<h1> FALAR DO PLANO DE RISCOS </h1>
+Esse tipo de gerenciamento e medidas tomadas estão explicitadas adequadamente no [Registro de Riscos do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Registro-dos-Riscos).
 
 ## 6 - Treinamento
 
@@ -53,7 +50,7 @@ Os treinamentos planejados estarão documentados no [Plano de Treinamento](https
 
 ## 7 - Controle e Acompanhamento da equipe
 
-O acompanhamento da equipe será realizado por meio do preenchimento da planilha de horas. De acordo com as [Comunicações do projeto](), serão realizadas reuniões semanais para alinhamento da equipe e será realizada uma avaliação das atividades desempenhadas pela equipe.
+O acompanhamento da equipe será realizado por meio do preenchimento da planilha de horas. De acordo com as [Comunicações do projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o), serão realizadas reuniões semanais para alinhamento da equipe e será realizada uma avaliação das atividades desempenhadas pela equipe.
 
 ## 8 - Referências
 
