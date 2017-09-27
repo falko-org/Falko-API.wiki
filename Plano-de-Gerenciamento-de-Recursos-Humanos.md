@@ -3,6 +3,7 @@
 |----|------|---------|-----------|
 |15/09/2017|0.1|Criação da estrutura do documento|Matheus Richard|
 |27/09/2017|0.2|Adicionando links|Matheus Richard|
+|28/09/2017|1.0|Revisão do Documento|Lucas Martins|
 
 ## Sumário
 
@@ -51,7 +52,7 @@ Os treinamentos planejados estarão documentados no [Plano de Treinamento](https
 
 ## 7 - Controle e Acompanhamento da equipe
 
-O acompanhamento da equipe será realizado por meio do preenchimento da planilha de horas. De acordo com as [Comunicações do projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o), serão realizadas reuniões semanais para alinhamento da equipe e será realizada uma avaliação das atividades desempenhadas pela equipe.
+O acompanhamento da equipe será realizado por meio do preenchimento da planilha de horas. De acordo com as [Comunicações do projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o), serão realizadas reuniões semanais para alinhamento da equipe onde as atividades desempenhadas pela equipe deverão ser avaliadas.
 
 ## 8 - Referências
 
