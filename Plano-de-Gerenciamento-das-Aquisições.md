@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 27/09/2017 | 0.1 | Primeira versão do documento | Thalisson Melo |
+| 27/09/2017 | 1.0 | Revisão do documento | Lucas Martins |
 
 # Plano de Gerenciamento das Aquisições
 ## 1 - Introdução
