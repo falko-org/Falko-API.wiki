@@ -14,7 +14,7 @@
 * [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Escopo)
   * [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
   * [[Matriz de Rastreabilidade de Requisitos]]
-* [[Plano de Gerenciamento de Tempo]]
+* [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Tempo)
   * [Cronograma do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma)
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 * [[Plano de Gerenciamento de Comunicação]]
