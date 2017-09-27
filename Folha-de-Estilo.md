@@ -5,19 +5,20 @@
 |27/09/2017|0.1| Adicionando Folha de Estilo Airbnb| Álax Alves|
 |27/09/2017|0.2| Adicionando Folha de Estilo Rubocop| Álax Alves|
 |27/09/2017|0.3| Adicionando Folha de Estilo Ruby Style Guide| Álax Alves|
+|27/09/2017|1.0| Revisão geral do documento | Matheus Richard |
 
 ## Sumário
+1. [Introdução](#1-introdu%C3%A7%C3%A3o)
+2. [Airbnb JavaScript Style Guide](#2-airbnb-javascript-style-guide-)
+3. [Rubocop Ruby Style Guide](#3-rubocop-ruby-style-guide-)
 
-1. [Airbnb JavaScript Style Guide](#1-airbnb-javascript-style-guide-)
-1. [Rubocop Ruby Style Guide](#2-rubocop-ruby-style-guide-)
+# 1. Introdução
 
-# 1. Airbnb JavaScript Style Guide() {
+# 2. Airbnb JavaScript Style Guide() {
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Airbnb_Logo_B%C3%A9lo.svg/2000px-Airbnb_Logo_B%C3%A9lo.svg.png" />
 </p>
-
-_Uma boa abordagem para JavaScript_
 
 ## <a name='types'>Tipos</a>
 
@@ -1413,7 +1414,7 @@ _Uma boa abordagem para JavaScript_
 
 # };
 
-# 2. Rubocop Ruby Style Guide <%=
+# 3. Rubocop Ruby Style Guide <%=
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/bbatsov/rubocop/master/logo/rubo-logo-horizontal.png" alt="RuboCop Logo"/>
