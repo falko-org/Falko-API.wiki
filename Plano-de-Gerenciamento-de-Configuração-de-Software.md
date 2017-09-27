@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |25/09/2017|0.1| Adicionando Introdução, Item de configuração, Ferramentas, Gerenciamento de repositórios de código e documentação,Monitoramento e Controle e Referências |Álax Alves|
+|26/09/2017|1.0| Revisão do Documento | Matheus Richard |
 
 ## Sumário
 
@@ -57,11 +58,12 @@ Para o contexto deste projeto, serão considerados dois principais itens de conf
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A ferramenta web **Travis CI** será utilizada no projeto para integração contínua nos repositórios do GitHub, e será configurada em todas as <i>branches</i> de ambos os repositórios de desenvolvimento.
 
+
+### 3.3 - Git / GitHub
+
 <div align="center" >
   <a href="https://github.com"><img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/github-128.png" width=128 height=128></img></a>
 </div>
-
-### 3.3 - Git / GitHub
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Git será a ferramenta utilizada para controle de versões e gerenciamento do código produzido e da própria documentação inerente ao código, a qual será armazenada na estrutura de uma Wiki.
 Para hospedagem do código fonte, documentações e outros itens do projeto será utilizado um repositório no Github.
