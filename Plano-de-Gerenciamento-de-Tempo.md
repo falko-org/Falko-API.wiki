@@ -20,8 +20,8 @@
 * Processo de Gerenciamento de Tempo
 * Definição das Atividades
 * Sequenciamento das Atividades e Durações
-* Desenvolvimento do Cronograma
-* Controle do Cronograma
+* Desenvolvimento do [Cronograma](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma)
+* Controle do [Cronograma](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma)
 
 ## 2. Processo de Gerenciamento de Tempo
 
@@ -32,27 +32,28 @@
 * Definir Atividades.  
 * Sequenciar as Atividades.  
 * Estimar as Durações da Atividade.  
-* Desenvolver o Cronograma.  
-* Controlar o Cronograma.
+* Desenvolver o [Cronograma](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma).  
+* Controlar o [Cronograma](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As três primeiras atividades tem como objetivo gerar uma espécie de _backlog_ para que toda a equipe tenha conhecimento de tudo que deve ser feito dentro do projeto e da ordem que deve ser feito. Além disso, estimar as durações da atividade é um fator fundamental para servir como base para a produção de um cronograma.
-As últimas duas atividades visam estabelecer o cronograma para a execução das atividades definidas anteriormente. Esse artefato é de suma importância, visto que norteia todo o desenvolvimento do projeto, além de ser o principal meio de verificar a saúde do projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As últimas duas atividades visam estabelecer o cronograma para a execução das atividades definidas anteriormente. Esse artefato é de suma importância, visto que norteia todo o desenvolvimento do projeto, além de ser o principal meio de verificar a saúde do projeto.
 
 ## 3. Definição das Atividades
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esse processo busca identificar e documentar as ações específicas a serem realizadas para produzir as entregas do projeto. O foco é exatamente dividir o trabalho em pacotes contendo um conjunto de atividades de alguma forma relacionadas ou interdependentes. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A partir do momento em que se há esses pacotes bem definidos, tem-se uma base sólida para estimar, programar, executar, monitorar e controlar os diferentes trabalhos necessários para a conclusão do projeto dentro dos prazos e custos estabelecidos, sendo um importante verificador da viabilidade da solução proposta. A Estrutura Analítica do Projeto foi utilizada como entrada do processo fornecendo os pacotes de trabalho previamente discutidos. Esses pacotes foram então decompostos de maneira a gerar suas respectivas atividades.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A partir do momento em que se há esses pacotes bem definidos, tem-se uma base sólida para estimar, programar, executar, monitorar e controlar os diferentes trabalhos necessários para a conclusão do projeto dentro dos prazos e custos estabelecidos, sendo um importante verificador da viabilidade da solução proposta. A [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)) foi utilizada como entrada do processo fornecendo os pacotes de trabalho previamente discutidos. Esses pacotes foram então decompostos de maneira a gerar suas respectivas atividades.  
 
 ## 4. Sequenciamento das Atividades e Durações
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este é um processo fundamental responsável pela estabelecimento de uma relação cronológica entre as atividades previamente definidas. Permite que a equipe de gerenciamento saiba qual deve ser a ordem das atividades durante a execução, além de permitir antecipar certos pontos críticos ou atrasos.
 
-## 5. Desenvolvimento do Cronograma  
+## 5. Desenvolvimento do [Cronograma](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após adquirir conhecimento sobre as atividades que devem ser feitas e suas relações de dependência e estimar as durações das mesmas, deve-se sequenciá-las em um documento que consiste no cronograma. O mesmo é extremamente importante para dar uma visibilidade geral sobre o projeto. Além disso, o cronograma consiste na principal forma de monitoramento e controle referente ao escopo de tempo do projeto. 
 
-## 6. Controle do Cronograma
+## 6. Controle do [Cronograma](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma)
 
 Sendo a última atividade do projeto, o controle do cronograma consiste basicamente em duas ações:
 * Verificar se todas as atividades estão dentro do prazo, de forma a evitar e mitigar atrasos;
