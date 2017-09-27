@@ -9,7 +9,7 @@
 # Sumário
 
 
-1. [Objetivos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#1-objetivo)
+1. [Objetivos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#1-objetivos)
 2. [Referências](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias)
 3. [Planejando o Gerenciamento de Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#3-planejando-o-gerenciamento-dos-custos)
 4. [Estimando Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos#4-estimando-custos)
