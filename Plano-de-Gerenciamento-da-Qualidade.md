@@ -1,3 +1,37 @@
+## Histórico de modificações
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|25/09/2017|0.1| Adicionando  |Álax Alves|
+
+## Sumário
+
+1.1. [Lista de Abreviaturas e Siglas]()
+1.2. [Contexto]()
+1.3. [Objetivos]()
+1.4. [Metodologia]()
+2.1. [Plano de Projeto]()
+   2.1.1. [Introdução]()
+   2.1.2. [Cronograma]()
+   2.1.3. [Organização]()
+        2.1.3.1. [Time GQM]()
+        2.1.3.2. [Time de Projeto]()
+   2.1.4. [Treinamento e Promoção]()
+3.1 [Definição]()
+   3.1.2. [Descrição]()
+        3.1.2.1. [Objetivos de Medição]()
+        3.1.2.2. [Entrevistas GQM]()
+        3.1.2.3. [Questões e hipóteses]()
+               3.1.2.3.1. [Objetivo de Medição 1]()
+               3.1.2.3.2. [Objetivo de Medição 2]()
+        3.1.2.4. [Definir Métricas]()
+               3.1.2.4.1. [Objetivo de Medição 1]()
+               3.1.2.4.2. [Objetivo de Medição 2]()
+        3.1.2.5. [Diagrama GQM]()
+   3.2.1. [[O1] - Garantir a Manutenibilidade do Código]()
+   3.2.2. [[O2] - Otimizar o Gerenciamento de Recursos]()
+
+
 # 1.1. Lista de Abreviaturas e Siglas
 
 * GQM - Goal Question Metric
@@ -52,9 +86,7 @@ A primeira fase do GQM, a fase de Planejamento, tem como intuito a coleta de inf
 | Criar o plano de projeto | Criar uma proposta de medição na qual o programa será baseado. |
 | Treino e promoção | O time do projeto deve ser orientado quanto à proposta do programa de medição e a metodologia GQM. |
 
-Artefatos:
-
-[Plano de Projeto](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/2.1.-Plano-de-Projeto)
+# 2.1. Plano de Projeto
 
 # 2.1.1. Introdução
 
@@ -122,7 +154,7 @@ O desenvolvimento é realizado em sprints, possuindo os eventos: reunião de pla
 São também realizados testes de aceitação e testes unitários automatizados e programação em pares, seguindo o proposto pelo XP.
 </p>
 
-# 2.1.4. Treinamento e promoção
+# 2.1.4. Treinamento e Promoção
 
 <p align="justify"> 
 Durante a coleta de dados sobre o time de projeto, foi observado que os integrantes que cursam a disciplina GPP possuem algum conhecimento em medição (já cursaram ou estão cursando a disciplina Medição e Análise) enquanto os integrantes de MDS não possuem conhecimentos sobre medição.
