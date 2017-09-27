@@ -23,7 +23,7 @@
 15/09/2017 | 0.19| Revisão dos casos de usos | Matheus Roberto e Pedro Kelvin |
 19/09/2017 | 0.20| Inserção do caso de uso Login | Matheus Roberto |
 
-### 1. UC25 - Logar
+### 1. UC25 - Realizar Login
 
 #### 1.1 Breve Descrição
 
