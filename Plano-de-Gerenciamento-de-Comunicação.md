@@ -99,9 +99,53 @@ Esta comunicação diz respeito a interessados pelo projeto que não estão envo
   </tr>
 </table>
 
-### Referências
+### Estratégia de comunicação
 
-4 - Referências
+
+
+Para que haja uma comunicação efetiva entre a equipe e os demais interessados no projeto, a equipe de gerência optou por reuniões semanais presenciais para nivelar o conhecimento dos membros e aplicar treinamentos.
+
+
+
+### Reuniões
+
+Todas as reuniões relaizadas pela equipe deverão ser documentadas em forma de atas, seguindo a seguinte estrutura:
+
+<table>
+  <tr>
+    <th>Data</th>
+    <th>Em que ocorreu a reunião DD/MM/AAAA</th>
+  </tr>
+  <tr>
+    <td>Local</td>
+    <td>Lugar em que a reunião aconteceu oficialmente</td>
+  </tr>
+  <tr>
+    <td>Duração</td>
+    <td>Descreve horário de início e termino da reunião HH:MM ~ HH:MM</td>
+  </tr>
+  <tr>
+    <td>Participantes</td>
+    <td>Indicar o nome e papel das pessoas presentes</td>
+  </tr>
+  <tr>
+    <td>Objetivos</td>
+    <td>Explicita a pauta da reunião</td>
+  </tr>
+  <tr>
+    <td>Registros</td>
+    <td>Parte que indica quais foram as decisões tomadas ou quais atividades foram realizadas</td>
+  </tr>
+  <tr>
+    <td>Pendências</td>
+    <td>lista de atividades que surgiram para fazer a partir da reunião, ou de items que ficaram a se decidir</td>
+  </tr>
+</table>
+
+
+
+
+### Referências
 
 PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
 
