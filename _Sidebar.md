@@ -13,14 +13,15 @@
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Projeto)
 * [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Escopo)
   * [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
+* [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-dos-Requisitos)
   * [[Matriz de Rastreabilidade de Requisitos]]
 * [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Tempo)
   * [Cronograma do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma)
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
-* [[Plano de Gerenciamento de Comunicação]]
-  * <a href="https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Ata-de-Reuni%C3%B5es">Ata de Reuniões</a>
-* [[Plano de Gerenciamento das Aquisições]]
-  * [[Registro das Aquisições]]
+* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+  * [Ata de Reuniões](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Ata-de-Reuni%C3%B5es)
+* [Plano de Gerenciamento das Aquisições](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Aquisi%C3%A7%C3%B5es)
+  * [Registro das Aquisições](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Registro-das-Aquisi%C3%A7%C3%B5es)
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
   * [Planejamento de Treinamentos do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Treinamentos-do-Projeto)
 * [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Riscos)
