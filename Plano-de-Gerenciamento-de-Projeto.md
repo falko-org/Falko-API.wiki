@@ -1,12 +1,3 @@
-## Links que Faltam
-* Plano de Escopo
-* Plano de Gerenciamento de Cronograma
-* GCS
-* Aquisições
-* Requisitos
-* Qualidade 
-
-
 ## Histórico de Revisões
 
 | Data | Versão | Descrição | Autor |
