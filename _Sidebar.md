@@ -41,7 +41,7 @@
  * [Diagrama de Classes](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Diagrama-de-classes)
  * [Protótipos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
 * [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
-* [[Relatório de Teste]]()
+* [[Relatório de Teste]](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Relat%C3%B3rio-de-Casos-de-Teste)
 
 ## Encerramento
 
