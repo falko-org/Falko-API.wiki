@@ -71,6 +71,13 @@ Esta comunicação diz respeito a equipe de desenvolvimento, a equipe de gerênc
     <td>14:00-18:00</td>
     <td>Presencial</td>
   </tr>
+<tr>
+    <td>Reunião da equipe de Gerência</td>
+    <td>GPP</td>
+    <td>Sob demanda</td>
+    <td>indefinido</td>
+    <td>Presencial</td>
+  </tr>
   <tr>
 
 </table>
