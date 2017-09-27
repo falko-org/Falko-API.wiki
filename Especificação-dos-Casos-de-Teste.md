@@ -14,6 +14,7 @@
 07/09/2017 | 0.10| Inserção casos de uso: Integrar Github, Listar integrantes, Exibir métricas | Leonardo dos Santos |
 07/09/2017 | 0.11| Inserção casos de uso: Expor Releases, Gerenciar Sprint, Ver métricas de uma Sprint | Mateus de Oliveira |
 19/09/2017 | 0.12| Inserção casos de uso: Login | Matheus Roberto |
+27/09/2017 | 0.13| Correção | Pedro Kelvin e Vinícius Cantuária |
 
 ## UC1 - Login
 
@@ -90,7 +91,7 @@ Não se aplica.
 
 4. Dados Necessários:
 
-<p aling="justify"> Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email. </p>
+<p aling="justify"> Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github, email. </p>
 
 #### TC 02 - Falha ao cadastrar gerente
 
@@ -108,9 +109,9 @@ Não se aplica.
 
 4. Dados Necessários:
 
-<p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email. </p>
+<p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github, email. </p>
 
-#### TC 03 - Editar perfil do professor com sucesso
+#### TC 03 - Editar perfil do gerente com sucesso
 
 1. Descrição:
 
@@ -126,9 +127,9 @@ Não se aplica.
 
 4. Dados Necessários:
 
-<p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email. </p>
+<p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github, email. </p>
 
-#### TC 04 -Falha na alteração do perfil do gerente
+#### TC 04 - Falha na alteração do perfil do gerente
 
 1. Descrição:
 
@@ -144,9 +145,9 @@ Não se aplica.
 
 4. Dados Necessários:
 
-<p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github,email.</p>
+<p aling="justify">Nome, endereço, telefone, empresa/organização ,sexo, data de nascimento, github, email.</p>
 
-#### TC 05 -Deletar cadastro do aluno com sucesso
+#### TC 05 - Deletar cadastro do gerente com sucesso
 
 1. Descrição:
 
@@ -184,7 +185,7 @@ Não se aplica.
 
 ##  UC03 - Listar projetos
 
-#### TC 01 - Erro no login 
+#### TC 01 - Erro no login
 
 1. Descrição:
 
@@ -222,7 +223,7 @@ Não se aplica.
 
 ##  UC04 - Ver Problemas
 
-#### TC 01 - Erro no login 
+#### TC 01 - Erro no login
 
 1. Descrição:
 
@@ -387,7 +388,7 @@ Não se aplica.
 Ocorre sincronização dados de repositórios de uma conta que o usuário utiliza no Github com os dados do sistema Falko.  
 
 2. Pré-Condições:
- 
+
 O usuário deve estar logado e deve informar o e-mail e a senha utilizados no cadastro do Github para que ocorra a integração da conta do sistema Falko com a conta Github e para sincronização do repositório.
 
 3. Pós-Condições:
@@ -405,8 +406,8 @@ Email e senha do cadastro no Github.
 O sistema não consegue realizar a sincronização e coleta de dados dos repositórios Github.
 
 2. Pré-Condições:
- 
-O usuário informa dados que estão fora de acordo com os dados do Github, podendo ser senha ou login. Desta forma o sistema irá informar que os dados preenchidos são inválidos. 
+
+O usuário informa dados que estão fora de acordo com os dados do Github, podendo ser senha ou login. Desta forma o sistema irá informar que os dados preenchidos são inválidos.
 
 3. Pós-Condições:
 
@@ -425,7 +426,7 @@ Login e senha do Github.
 O usuário consegue visualizar uma lista de todos os integrantes registrado ao projeto em que deseja avaliar.
 
 2. Pré-Condições:
- 
+
 O usuário deve estar com login efetuado no sistema Falko para poder ter acesso aos dados disponibilizados sobre os integrantes dos projetos.
 
 3. Pós-Condições:
@@ -443,7 +444,7 @@ O usuário irá poder visualizar os integrantes de cada projeto.
 O sistema falha ao tentar exibir a lista de integrantes do projeto em que o gerente ou desenvolvedor deseja avaliar.
 
 2. Pré-Condições:
- 
+
 O repositório não está integrado ao github e o usuário do sistema falko não está com login efetuado.
 
 3. Pós-Condições:
@@ -463,7 +464,7 @@ Efetuado login no sistema Falko e possuir repositório sincronizado e integrado 
 O usuário terá permissão para visualizar as métricas que deseja avaliar no sistema Falko.
 
 2. Pré-Condições:
- 
+
 O usuário deve estar com login efetuado no sistema Falko para poder ter acesso aos dados disponibilizados sobre as métricas dos projetos.
 
 3. Pós-Condições:
@@ -481,7 +482,7 @@ Repositório sincronizado com o sistema Falko e login efetuado.
 O usuário não consegue visualizar as métricas desejadas.
 
 2. Pré-Condições:
- 
+
 O usuário pode não ter efetuado login e o repositório estar sincronizado ou o usuário pode ter efetuado login e o repositório não estar sincronizado ou o browser do usuário pode estar desatualizado.
 
 3. Pós-Condições:
@@ -490,7 +491,7 @@ O usuário será informado de que não poderá obter acesso àqueles dados, pois
 
 4. Dados necessários:
 
-Efetuar login, repositório sincronizado browser atualizado. 
+Efetuar login, repositório sincronizado browser atualizado.
 
 ## UC 11-Expor Releases
 
