@@ -2,7 +2,9 @@ Histórico de Revisão
 
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
-| 27/09/2017 | 0.1 | Elaboração da Matriz de Rastreabilidade | Lucas Martins |  
+| 27/09/2017 | 0.1 | Criação do Documento | Lucas Martins |
+| 27/09/2017 | 0.2 | Problemas | Lucas Martins |
+| 27/09/2017 | 0.3 | Casos de Uso | Lucas Martins |  
 
 ***
 
@@ -22,8 +24,8 @@ Histórico de Revisão
 
 | ID    | Nome | O Problema é | Afeta | Cujo Impacto é |
 |-------|------|--------------|-------|----------------|
-| PB 01 |      |              |       |                |
-| PB 02 |      |              |       |                |
+| PB 01 | Gerenciamento de Projetos Ágeis | As tarefas necessárias para a gestão de um projeto ágil são numerosas, e em alguns casos, isoladas umas das outras | Os gerentes de projetos ágeis | A demanda de um grande esforço para centralizar e executar todas as tarefas |
+| PB 02 | Obtenção de Informações | A obtenção de informações sobre os projetos é uma tarefa importante, mas difícil de ser executada, devido aos dados serem oriundos de diversas fontes descentralizadas e, muitas vezes, pouco significativos individualmente | Os gerentes de projetos ágeis | A falta de dados concretos e significativos que sirvam como base para uma tomada de decisão efetiva do gerente |
 
 ## 2 - Necessidades
 
@@ -62,9 +64,27 @@ Histórico de Revisão
 
 |Identificador|Nome|Descrição|
 |-------------|----|---------|
-|UC01         |    |         |
-|UC02         |    |         |
-|UC03         |    |         |
+|     UC01    | Realizar Login | Tem como objetivo fazer com que o cliente se identifique para o sistema, para que o sistema possa fornecer as informações corretamente a cada cliente. |
+|     UC02    | Manter Usuário | A funcionalidade de manter usuário estabelece as operações de CRUD, ou seja, criação, leitura, atualização e exclusão de dados relacionados ao objeto que representa a classe de usuário. Nesse sentido, ela define que o usuário poderá criar uma conta no sistema e, a partir disto, logar , atualizar as suas informações ou excluir os seus registros. |
+|     UC03    |  Listar Projetos  | Esta funcionalidade compreende a listagem de todos os projetos relacionados à um gerente, de maneira a representar uma visão geral da situação destes diante do processo de análise da produtividade das equipes. Além disso, essa funcionalidade proporcionará ao gerente a oportunidade de pesquisar um projeto específico. |
+|     UC04    | Filtrar Métricas | Este caso de uso permite ao usuário selecionar as métricas que considera mais relevantes para a exibição no dashboard. |
+|     UC05    | Pesquisar Projetos | Este caso de uso permite ao usuário pesquisar no Falko o projeto desejado. |
+|     UC06    | Manter Projeto | A funcionalidade de manter projeto estabelece as operações de CRUD, ou seja, criação, leitura, atualização e exclusão de dados relacionados ao objeto que representa a classe de projeto.Desse modo, um usuário sera capaz de criar, editar, listar e excluir um ou mais projetos. |
+|     UC07    | Integrar GitHub | Esta funcionalidade irá fornecer a possibilidade de integrar a aplicação ao github a fim de coletar informações dos projetos desenvolvidos. |
+|     UC08    | Listar integrantes | É responsável por mostrar todos os integrantes, em forma de lista, do projeto que esteja sendo visualizado. |
+|     UC09    | Exibir Métricas | É responsável por mostrar todas as métricas do projeto que está sendo avaliado. |
+|     UC10    | Expor Releases | Essa funcionalidade apresenta para o usuário informações referentes as releases de algum projeto. |
+|     UC11    | Gerenciar Sprint | Esse caso de uso permite realizar as funções do CRUC de uma sprint. Isto é: Cadastrar, Ver, Editar e Cancelar (Create Read Update Cancel). |
+|     UC12    | Ver Métricas de uma Sprint | Essa funcionalidade é utilizada para visualizar as métricas de uma sprint na qual o usuário seleciona. |
+|     UC13    | Revisar Sprint | O usuário terá à sua disposição a possibilidade de revisar uma sprint, visualizando informações sobre o desempenho da equipe, a fim de detectar possíveis problemas e comportamentos que tenham sido produtivos para a equipe. |
+|     UC14    | Apresentar Retrospectiva | O usuário poderá avaliar as sprints finalizadas, colocando os pontos negativos, positivos e melhorias. |
+|     UC15    | Planejar Sprint Autimáticamente | O aplicativo realiza um planejamento com base nas sprints passadas do projeto, sugerindo os pontos que a equipe deve pegar e as issues que ficaram pendentes. |
+|     UC16    | Ver Issues | É responsável pela visualização de Issues atribuídas ao projeto que se está visualizando. |
+|     UC17    | Atribuir Issues | Esse caso é responsável por atribuir uma nova Issue a ser resolvida pela equipe ou por determinado integrante. |
+|     UC18    | Pontuar Issues | Será responsável por atribuir uma determinada pontuação para cada Issue. |
+|     UC19    | Notificar Usuário | Avisa o gerente caso a história de um determinado projeto esteja sem alterações por um determinado período de tempo. |
+|     UC20    | Planejar Sprint | Sugere ao gerente um planejamento para a sprint seguinte com base nas sprints anteriores. |
+|     UC21    | Acompanhar Revisão | Dará ao gerente um feedback das issues requisitadas, mostrando as em andamento e as finalizadas. |
 
 ## 6 - Matriz de rastreabilidade
 
