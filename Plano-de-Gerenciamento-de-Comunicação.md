@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 25/09/2017 | 0.1 | Primeira versão do documento | Thalisson Melo |
+| 27/09/2017 | 1.0 | Revisão do Documento | Matheus Richard |
 
 # Plano de Gerenciamento de Comunicações
 
@@ -25,27 +26,27 @@ Segundo o PMBOK o gerenciamento de comunicações diz respeito a garantir coleta
   </tr>
   <tr>
     <td align="center"><img src="https://i.imgur.com/MbZSwsa.png" width="43" height="43"</td>
-    <td>Telegram - Utilizado para comunicação com o cliente.</td>
+    <td><i>Telegram</i> - Utilizado para comunicação com o cliente.</td>
   </tr>
   <tr>
     <td align="center"><img src="https://i.imgur.com/xAkyQWe.png" width="46" height="46"</td>
-    <td>Whatsapp - utilizado para comunicações urgentes entre a equipe de desenvolvimento e a equipe de gerência.</td>
+    <td><i>Whatsapp</i> - Utilizado para comunicações urgentes entre a equipe de desenvolvimento e a equipe de gerência.</td>
   </tr>
   <tr>
     <td align="center"><img src="https://i.imgur.com/8LN2D5R.png" width="46" height="46"</td>
-    <td>Slack - utilizado para comunicações formais entre os membros da equipe além de ajudar com funcionalidades que agregam para a equipe como integração com o travis.</td>
+    <td><i>Slack</i> - Utilizado para comunicações formais entre os membros da equipe além de ajudar com funcionalidades que agregam para a equipe como integração com o travis.</td>
   </tr>
   <tr>
     <td align="center"><img src="https://i.imgur.com/uuumMYH.png" width="70" height="36"</td>
-    <td>Google Drive - usado para compartilhamento e armazenamento de documentos e arquivos do projeto.</td>
+    <td><i>Google Drive</i> - Usado para compartilhamento e armazenamento de documentos e arquivos do projeto.</td>
   </tr>
   <tr>
     <td align="center"><img src="https://i.imgur.com/LvEkV6Q.png" width="46" height="46"</td>
-    <td>Hangouts - utilizado pela equipe de desenvolvimento e de gerência para realização de reuniões não-presenciais.</td>
+    <td><i>Hangouts</i> - Utilizado pela equipe de desenvolvimento e de gerência para realização de reuniões não-presenciais.</td>
   </tr>
   <tr>
     <td align="center"><img src="https://i.imgur.com/Ft3ePbi.png" width="87" height="46"</td>
-    <td>GitHub - utilizado para produção dos artefatos do projeto e o versionamento de código.</td>
+    <td><i>GitHub</i> - utilizado para produção dos artefatos do projeto e o versionamento de código.</td>
   </tr>
 </table>
 
