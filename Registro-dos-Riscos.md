@@ -16,7 +16,7 @@ Este documento contém os Riscos levantados no projeto.
 | ID | Se | por conta | o impacto será | Categoria EAR |
 |:--:|:--:|:---------:|:--------------:|:-------------:|
 | RN01 | o cliente não aprovar a qualidade | da inexperiência da equipe de desenvolvimento | a não aprovação do sistema. |Cliente |
-| RN02 | houver problemas na comunicação da equipe | da equipe ser numerosa | dificuldade no gerênciamento. | Comunicação |
+| RN02 | houver problemas na comunicação da equipe | da equipe ser numerosa | dificuldade no gerenciamento. | Comunicação |
 | RN03 | um membro da equipe desistir da disciplina | de motivos diversos | enfraquecimento do desempenho da equipe. | Recursos |
 | RN04 | um membro da equipe ficar ausente | de motivos diversos | enfraquecimento temporário do desempenho da equipe. | Recursos |
 | RN05 | o cliente mudar o escopo | de definição da disciplina | replanejamento do projeto. | Comunicação |
@@ -66,15 +66,15 @@ Após a reunião da equipe de Gerência, os seguintes dados foram identificados:
 * Equipe de desenvolvimento grande
 
 ### OPORTUNIDADES
-* Não existe alternativa de código aberto
-* Perspectiva de uso na disciplina
+* Não existe uma alternativa semelhante com código aberto
+* Perspectiva de uso do software na disciplina (GPP/MDS)
 
 ### FRAQUEZAS
 * Equipe de MDS com pouco entrosamento
-* Pouca experiência com a vue.js
+* Equipe de GPP com pouca experiência com Vue.js
 * Equipe de MDS sem experiência em projetos
-* Equipe de Gerência sem experiência com gerênciamento
-* Equipe grande
+* Equipe de Gerência sem experiência com gerenciamento
+* Equipe grande pode causar dificuldades na gerência
 
 ### AMEAÇAS  
 * Mudança do escopo
