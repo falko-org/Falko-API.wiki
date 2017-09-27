@@ -3,12 +3,15 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |27/09/2017|0.1| Adicionando Plano de Medição |Álax Alves|
+|27/09/2017|0.2| Consertando Links |Lucas Martins|
+|27/09/2017|1.0| Revisando o Documento |Lucas Martins|
+
 
 ## Sumário
 
 1. [Lista de Abreviaturas e Siglas](#11-lista-de-abreviaturas-e-siglas)
 1. [Contexto](#12-contexto)
-1. [Objetivos](#13-objetivo)
+1. [Objetivos](#13-objetivos)
 1. [Metodologia](#14-metodologia)
 1. [Plano de Projeto](#21-plano-de-projeto)
    1. [Introdução](#211-introdu%C3%A7%C3%A3o)
@@ -28,7 +31,7 @@
           1. [Objetivo de Medição 1](#31241-objetivo-de-medi%C3%A7%C3%A3o-1)
           1. [Objetivo de Medição 2](#31242-objetivo-de-medi%C3%A7%C3%A3o-2)
        1. [Diagrama GQM](#3125-diagrama-gqm)
-   1. [[O1] - Garantir a Manutenibilidade do Código](321-o1---garantir-a-manutenibilidade-do-c%C3%B3digo)
+   1. [[O1] - Garantir a Manutenibilidade do Código](#321-o1---garantir-a-manutenibilidade-do-c%C3%B3digo)
    1. [[O2] - Otimizar o Gerenciamento de Recursos](#322-o2---otimizar-o-gerenciamento-de-recursos)
 
 # 1.1. Lista de Abreviaturas e Siglas
