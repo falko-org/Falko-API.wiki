@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 | ---- | :----: | --------- | :---: |
 |27/09/2017|0.1|Adicionando Objetivos, Processo, Definição, Sequenciamento, Desenvolvimento e Controle|Álax Alves|
+| 27/09/2017 | 1.0 | Revisando documento | Lucas Martins |
 
 # Sumário
 
