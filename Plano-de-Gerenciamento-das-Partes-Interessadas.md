@@ -6,6 +6,7 @@
 |    Data    | Versão |        Descrição        |       Autor     |
 |:----------:|:------:|:-----------------------:|:---------------:|
 | 22/09/2017 | 0.1 | Criação do Documento | Matheus Richard |
+| 27/09/2017 | 1.0 | Revisão do Documento | Lucas Martins |
 
 ----
 
