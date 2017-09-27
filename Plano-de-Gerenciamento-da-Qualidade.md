@@ -6,17 +6,17 @@
 
 ## Sumário
 
-1. [Lista de Abreviaturas e Siglas]()
-1. [Contexto]()
-1. [Objetivos]()
-1. [Metodologia]()
-1. [Plano de Projeto]()
-   1. [Introdução]()
-   1. [Cronograma]()
-   1. [Organização]()
-        1. [Time GQM]()
-        1. [Time de Projeto]()
-   1. [Treinamento e Promoção]()
+1. [Lista de Abreviaturas e Siglas](#11-lista-de-abreviaturas-e-siglas)
+1. [Contexto](#12-contexto)
+1. [Objetivos](#13-objetivo)
+1. [Metodologia](#14-metodologia)
+1. [Plano de Projeto](#21-plano-de-projeto)
+   1. [Introdução](#211-introdu%C3%A7%C3%A3o)
+   1. [Cronograma](#212-cronograma)
+   1. [Organização](#213-organiza%C3%A7%C3%A3o)
+        1. [Time GQM](#2131-time-gqm)
+        1. [Time de Projeto](#2132-time-de-projeto)
+   1. [Treinamento e Promoção](#214-treinamento-e-promo%C3%A7%C3%A3o)
 1. [Definição]()
    1. [Descrição]()
        1. [Objetivos de Medição]()
@@ -179,6 +179,7 @@ Durante a coleta de dados sobre o time de projeto, foi observado que os integran
 | Produzir plano de análise | Estabelecer a análise para os resultados das medições. |
 | Revisar planos | Revisar os três planos construídos (plano GQM, plano de medição e plano de análise).
 
+## 3.1 Definição
 ### 3.1.2. Descrição
 #### 3.1.2.1. Objetivos de Medição
 
