@@ -99,7 +99,7 @@ Esta comunicação diz respeito a interessados pelo projeto que não estão envo
   </tr>
 </table>
 
-### Estratégia de comunicação
+### 4 Estratégia de comunicação
 
 
 
@@ -107,7 +107,7 @@ Para que haja uma comunicação efetiva entre a equipe e os demais interessados 
 
 
 
-### Reuniões
+#### 4.1 Reuniões
 
 Todas as reuniões relaizadas pela equipe deverão ser documentadas em forma de atas, seguindo a seguinte estrutura:
 
@@ -145,7 +145,7 @@ Todas as reuniões relaizadas pela equipe deverão ser documentadas em forma de 
 
 
 
-### Referências
+### 5 Referências
 
 PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
 
