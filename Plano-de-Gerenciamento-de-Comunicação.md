@@ -64,13 +64,6 @@ Esta comunicação diz respeito a equipe de desenvolvimento, a equipe de gerênc
     <th>Meio</th>
   </tr>
   <tr>
-    <td>Reunião gerencial</td>
-    <td>GPP</td>
-    <td>Terça-Feira</td>
-    <td>12:00-14:00</td>
-    <td>Presencial</td>
-  </tr>
-  <tr>
     <td>Alinhamento dos grupos</td>
     <td>GPP/MDS</td>
     <td>Sexta-Feira</td>
@@ -78,12 +71,7 @@ Esta comunicação diz respeito a equipe de desenvolvimento, a equipe de gerênc
     <td>Presencial</td>
   </tr>
   <tr>
-    <td>Reunião de MDS</td>
-    <td>MDS</td>
-    <td>Semanal</td>
-    <td>Não tem um horário específico</td>
-    <td>Presencial ou Hangouts</td>
-  </tr>
+
 </table>
 
 ### 3.3 Comunicação externa
