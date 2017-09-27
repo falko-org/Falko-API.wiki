@@ -12,7 +12,7 @@
 | TC 01 - Usuário Válido | Tentativa de login com campos válidos | Login realizado com sucesso | Login realizado com sucesso | OK | 
  | TC 02 - Usuário Inválido | Tentativa de login com campos inválidos | Falha ao realizar login | Falha ao realizar login | OK | 
 
-## 2. UC02 - Manter Membro
+## 2. UC02 - Manter Usuário
 
 | Casos de Teste | Entrada | Resultado Esperado | Resultado Obtido | Status |
 | :-------------:|:-------:|:-------------------|:-----------------|:------:|
