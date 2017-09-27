@@ -21,7 +21,6 @@
   * <a href="https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Ata-de-Reuni%C3%B5es">Ata de Reuniões</a>
 * [[Plano de Gerenciamento das Aquisições]]
   * [[Registro das Aquisições]]
-* [[Plano de Iteração]]
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
   * [Planejamento de Treinamentos do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Treinamentos-do-Projeto)
 * [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Riscos)
