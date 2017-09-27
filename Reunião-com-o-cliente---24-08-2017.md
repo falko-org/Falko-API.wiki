@@ -18,11 +18,13 @@ Local: Sala 36 do prédio UED, Lappis - UnB
 |GPP|Matheus Bernardo|:x:|
 |GPP|Matheus Richard|:white_check_mark:|
 |GPP|Thalisson Melo|:white_check_mark:|
+|GPP|Adrianne Alves|:x:|
 |MDS|Daniel Ashton|:x:|
 |MDS|Leonardo Dos Santos|:x:|
 |MDS|Mateus de Oliveira|:x:|
 |MDS|Matheus Roberto|:x:|
 |MDS|Vinícius de Castro|:x:|
+|MDS|Pedro Kelvin|:x:|
 
 ## Pauta
 
