@@ -2,6 +2,7 @@
 |Data|Versão|Descrição|Responsável|
 |----|------|---------|-----------|
 |15/09/2017|0.1|Criação da estrutura do documento|Matheus Richard|
+|27/09/2017|0.2|Adicionando links|Matheus Richard|
 
 ## Sumário
 
