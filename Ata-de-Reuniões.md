@@ -1,7 +1,16 @@
 # Ata de Reuniões
 
 Esta ata de reuniões diz respeitos as realizadas com o cliente e entre os membros da equipe
+
 ## Com a equipe
+
+* [Reunião 1 07/08/2017]()
+* [Reunião 2 11/08/2017]()
+* [Reunião 3 18/08/2017]()
+* [Reunião 4 25/08/2017]()
+* [Reunião 5 01/09/2017]()
+* [Reunião 6 15/09/2017]()
+* [Reunião 7 22/09/2017]()
 
 |Nome|07/08/2017|11/08/2017|18/08/2017|25/08/2017|01/09/2017|08/09/2017|15/09/2017|22/09/2017|
 |----|----------|----------|----------|----------|----------|----------|----------|----------|
