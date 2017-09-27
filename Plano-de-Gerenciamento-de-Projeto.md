@@ -14,6 +14,8 @@
 |15/09/2017|0.1|Criação da estrutura do documento| Matheus Richard |
 |15/09/2017|0.2|Editando tópicos| Matheus Richard |
 |15/09/2017|0.3|Editando links| Matheus Richard |
+|27/09/2017|0.4|Editando links| Lucas Martins |
+|27/09/2017|1.0|Revisando Documento| Lucas Martins |
 
 ***
 
@@ -23,7 +25,7 @@
 
 2. [Definições](#2-definições)
 
-3. [Resumo do escopo do projeto](#3-definições)
+3. [Resumo do escopo do projeto](#3-resumo-do-escopo-do-projeto)
 
 4. [Ciclo de Vida do Projeto](#4-ciclo-de-vida-do-projeto)
 
@@ -94,13 +96,13 @@ Toda a informação referente à comunicação entre as partes interessadas pode
 
 ## 7. Linha de Base do Escopo
 
-A fim de alcançar o sucesso do projeto, foram definidos claramente os produtos que serão entregues. O escopo de trabalho pode ser encontrado no [Plano de Gerenciamento de Escopo]() e para uma melhor visualização do projeto e das entregas pelas partes interessadas,  foi criada a [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)) que organiza e define o escopo total do projeto.
+A fim de alcançar o sucesso do projeto, foram definidos claramente os produtos que serão entregues. O escopo de trabalho pode ser encontrado no [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Escopo) e para uma melhor visualização do projeto e das entregas pelas partes interessadas,  foi criada a [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP)) que organiza e define o escopo total do projeto.
 
 ## 8. Linha de Base do Cronograma
 
 Com a necessidade de organizar o desenvolvimento e controle do projeto de uma forma linear e cronológica a fim de facilitar o acompanhamento do andamento do projeto e evitar que haja atraso nas entregas, será utilizado um cronograma. Este documento será criado, avaliado, monitorado e adaptado, caso necessário, pela equipe de gerencia do projeto.
 O documento leva em conta o ciclo de vida do projeto, considerando a metodologia e processo de desenvolvimento a serem utilizados. Ele apoiará no controle de atividades a serem elaboradas ao longo do projeto.
-Uma explicação com um maior grau de detalhamento sobre esse tópico pode ser encontrada no [Plano de Gerenciamento do Cronograma]().
+Uma explicação com um maior grau de detalhamento sobre esse tópico pode ser encontrada no [Plano de Gerenciamento do Tempo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Tempo).
 
 ## 9. Linha de Base de Custo
 
@@ -110,23 +112,23 @@ A linha de base de custos é uma versão aprovada do orçamento do projeto, divi
 
 * [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Projeto)
 
-* [Plano de Gerenciamento do Cronograma]()
+* [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Tempo)
 
-* [Plano de Gerenciamento do Escopo]()
+* [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Escopo)
 
-* [Plano de Gerenciamento de Comunicação]()
+* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 
-* [Plano de Gerenciamento e Configuração]()
+* [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 
-* [Plano de Gerenciamento das Aquisições]()
+* [Plano de Gerenciamento das Aquisições](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Aquisi%C3%A7%C3%B5es)
 
 * [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Riscos)
 
-* [Plano de Gerenciamento dos Requisitos]()
+* [[Plano de Gerenciamento dos Requisitos]]
 
-* [Plano de Gerenciamento da Qualidade]()
+* [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-da-Qualidade)
 
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 
