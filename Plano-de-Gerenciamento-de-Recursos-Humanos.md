@@ -39,7 +39,7 @@ As equipes dos projetos foram alocadas considerando apenas os alunos das discipl
 
 ## 5 - Gerenciamento dos membros do projeto
 
-No contexto deste projeto, é possível que os membros das equipes podem desistir do projeto e saírem do projeto. Nestes casos, as atribuições do membro que desistiu será distribuída entre os demais.
+No nosso contexto, é possível que os membros da equipe desistam da disciplina e abandonem o projeto. Nestes casos, as atribuições do membro que desistiu será distribuída entre os demais.
 
 Esse tipo de gerenciamento e medidas tomadas estão explicitadas adequadamente no [Registro de Riscos do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Registro-dos-Riscos).
 
