@@ -41,6 +41,7 @@ As últimas duas atividades visam estabelecer o cronograma para a execução das
 ## 3. Definição das Atividades
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esse processo busca identificar e documentar as ações específicas a serem realizadas para produzir as entregas do projeto. O foco é exatamente dividir o trabalho em pacotes contendo um conjunto de atividades de alguma forma relacionadas ou interdependentes. 
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A partir do momento em que se há esses pacotes bem definidos, tem-se uma base sólida para estimar, programar, executar, monitorar e controlar os diferentes trabalhos necessários para a conclusão do projeto dentro dos prazos e custos estabelecidos, sendo um importante verificador da viabilidade da solução proposta. A Estrutura Analítica do Projeto foi utilizada como entrada do processo fornecendo os pacotes de trabalho previamente discutidos. Esses pacotes foram então decompostos de maneira a gerar suas respectivas atividades.  
 
 ## 4. Sequenciamento das Atividades e Durações
