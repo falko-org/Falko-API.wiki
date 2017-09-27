@@ -5,7 +5,7 @@
 | 24/09/2017 | 0.1 | Criação da estrutura do documento | Matheus Richard |
 | 25/09/2017 | 0.2 | Elaboração da Introdução, Objetivos e Estratégia e Estrutura de Treinamentos | Lucas Martins |
 | 25/09/2017 | 0.3 | Especificação dos treinamentos | Lucas Martins |
-
+| 26/09/2017 | 1.0 | Revisão do Documento | Matheus Richard |
 
 
 ## Sumário
@@ -37,7 +37,7 @@ Os treinamentos serão divididos em duas principais vertentes, parte teórica e 
 
 Os treinamentos teóricos tem como objetivo introduzir boas práticas, tecnologias e metodologias à equipe de forma expositiva, fornecendo o _background_ necessário para aplicar este conhecimento no decorrer do projeto. Estes treinamentos serão aplicados por meio de palestras ministradas em sua maioria pelos membros de GPP, onde slides, tutoriais, exemplos práticos, entre outras ferramentas podem ser utilizadas para tornar a atividade mais didática. 
 
-Estes treinamentos visam desenvolver as habilidades práticas dos membros da equipe relacionadas aos conhecimentos abordados na teoria. Podem ser aplicados de diversas formas, seja por meio de exercícios em plataformas _online_ ou até dinâmicas como 'dojôs', todas com o objetivo de transmitir o conhecimento para a equipe de maneira homogênea, buscando o nivelamento dos membros.
+Estes treinamentos visam desenvolver as habilidades práticas dos membros da equipe relacionadas aos conhecimentos abordados na teoria. Podem ser aplicados de diversas formas, seja por meio de exercícios em plataformas _online_ ou até dinâmicas como 'dojôs', todas com o objetivo de transmitir o conhecimento para a equipe de maneira homogênea, buscando o nivelamento dos membros. Dentre os temas abordados, temos:
 
 * Linux Bash
 * Revisão de Orientação a Objetos
