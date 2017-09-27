@@ -3,8 +3,11 @@
 ## Informações
 
 Data: 07/08/2017
+
 Início: 14:00
+
 Fim: 16:00
+
 Local: Sala 36 do prédio UED, Lappis - UnB - FGA
 
 ## Participantes
