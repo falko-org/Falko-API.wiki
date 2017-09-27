@@ -16,7 +16,7 @@
 
 [2. Requisitos de comunicação das Partes Interessadas](#2-requisitos-de-comunicação-das-partes-interessadas)
 
-[3. Inter-relações e sobreposições entre Partes Interessadas](#3-inter---relações-e-sobreposições-entre-partes-interessadas)
+[3. Inter-relações e sobreposições entre Partes Interessadas](#3-inter-rela%C3%A7%C3%B5es-e-sobreposi%C3%A7%C3%B5es-entre-partes-interessadas)
 
 [4. Registro das Partes Interessadas](#4-registro-das-partes-interessadas)
 
