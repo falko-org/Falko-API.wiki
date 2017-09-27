@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |27/09/2017|0.1| Adicionando Folha de Estilo Airbnb| Álax Alves|
-|27/09/2017|0.1| Adicionando Folha de Estilo Rubocop| Álax Alves|
+|27/09/2017|0.2| Adicionando Folha de Estilo Rubocop| Álax Alves|
 
 ## Sumário
 
