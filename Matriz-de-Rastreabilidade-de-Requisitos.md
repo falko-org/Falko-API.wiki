@@ -2,16 +2,9 @@ Histórico de Revisão
 
 | Data       | Versão | Modificação | Autor         |
 |------------|--------|-------------|---------------|
-| 16/03/2017 | 0.1    | Estruturando o documento     | Artur Bersan  |
-| 16/03/2017 | 0.2    | Problema | Artur Bersan  |
-| 17/03/2017 | 0.3    | Necessidade     | Artur Bersan  |
-| 17/03/2017 | 0.4    | Imagem da matriz de Requisitos adicionada | Arthur Temporim |
-| 18/03/2017 | 0.5    | Característica     | Artur Bersan  |
-| 19/03/2017 | 0.6    | Adicionando Características, Requisitos Funcionais e Requisitos Não-Funcionais  | Matheus Miranda  |
-| 20/03/2017 | 0.7    | Reestruturando o documento e adicionando características e necessidades     | Artur Bersan  |
-| 20/03/2017 | 1.0    | Versão inicial dos requisitos finalizada | Arthur Temporim |
-| 21/03/2017 | 1.1    | Lincando os tópicos | Artur Bersan |
-| 25/03/2017 | 1.2 | Adicionando matriz de rastreabilidade | Marcelo Ferreira |
+| 27/09/2017 | 0.1 | Elaboração da Matriz de Rastreabilidade | Lucas Martins |  
+
+***
 
 ## Sumário
 
