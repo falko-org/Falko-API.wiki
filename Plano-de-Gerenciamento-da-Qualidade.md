@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-|25/09/2017|0.1| Adicionando Plano de Medição |Álax Alves|
+|27/09/2017|0.1| Adicionando Plano de Medição |Álax Alves|
 
 ## Sumário
 
