@@ -10,7 +10,7 @@ Esta ata de reuniões diz respeitos as realizadas com o cliente e entre os membr
 * [Reunião 4 25/08/2017](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Reuni%C3%A3o-do-time--25-08-2017)
 * [Reunião 5 01/09/2017](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Reuni%C3%A3o-do-time--01-09-2017)
 * [Reunião 6 15/09/2017](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Reuni%C3%A3o-do-time--15-09-2017)
-* [Reunião 7 22/09/2017]()
+* [Reunião 7 22/09/2017](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Reuni%C3%A3o-do-time---22-09-2017)
 
 |Nome|07/08/2017|11/08/2017|18/08/2017|25/08/2017|01/09/2017|08/09/2017|15/09/2017|22/09/2017|
 |----|----------|----------|----------|----------|----------|----------|----------|----------|
