@@ -6,12 +6,12 @@
 
 # Sumário
 
-* [1. Objetivos](#1-objetivos)
-* [2. Processo de Gerenciamento de Tempo](#2-processo-de-gerenciamento-de-tempo)
-* [3. Definição das Atividades](#3-definição-das-atividades)
-* [4. Sequenciamento das Atividades e Durações](#4-sequenciamento-das-atividades-e-durações)
-* [5. Desenvolvimento do Cronograma](#5-desenvolvimento-do-cronograma)
-* [6. Controle do Cronograma](#6-controle-do-cronograma)
+1. [Objetivos](#1-objetivos)
+1. [Processo de Gerenciamento de Tempo](#2-processo-de-gerenciamento-de-tempo)
+1. [Definição das Atividades](#3-definição-das-atividades)
+1. [Sequenciamento das Atividades e Durações](#4-sequenciamento-das-atividades-e-durações)
+1. [Desenvolvimento do Cronograma](#5-desenvolvimento-do-cronograma)
+1. [Controle do Cronograma](#6-controle-do-cronograma)
 
 
 ## 1. Objetivos
