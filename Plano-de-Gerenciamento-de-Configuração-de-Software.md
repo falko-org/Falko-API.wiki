@@ -39,23 +39,23 @@ Para o contexto deste projeto, serão considerados dois principais itens de conf
 
 ## 3 - Ferramentas
 
+### 3.1 - Docker 
+
 <div align="center" >
   <a href="https://www.docker.com/"><img src="https://i0.wp.com/acrelinux.org/wp-content/uploads/2017/08/3266499913-0-caetsu-DOC_avatar.png?resize=128%2C128" width=128 height=128></img></a>
 </div>
-
-### 3.1 - Docker 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizado para automatizar a configuração do ambiente de desenvolvimento, garantir que os desenvolvedores trabalhem em ambientes padronizados e eliminar problemas de compatibilidade
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Docker possibilita o empacotamento de uma aplicação ou ambiente inteiro dentro de um container, e a partir desse momento o ambiente inteiro torna-se portável para qualquer outro Host que contenha o Docker instalado. Isso reduz drasticamente o tempo de deploy de alguma infraestrutura ou até mesmo aplicação, pois não há necessidade de ajustes de ambiente para o correto funcionamento do serviço, o ambiente é sempre o mesmo, configure-o uma vez e replique-o quantas vezes quiser.
 
+### 3.2 - Travis CI
+
 <div align="center" >
   <a href="https://www.travis-ci.org/"><img src="https://travis-ci.org/images/logos/TravisCI-Mascot-1.png" width=128 height=128></img></a>
 </div>
 
-### 3.2 - Travis CI
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A ferramenta web **Travis CI** será utilizada no projeto para integração contínua nos repositórios do GitHub, e será configurada nas <i>branch</i> <i>devel</i> e <i>master</i> do repositório de desenvolvimento.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A ferramenta web **Travis CI** será utilizada no projeto para integração contínua nos repositórios do GitHub, e será configurada em todas as <i>branches</i> de ambos os repositórios de desenvolvimento.
 
 <div align="center" >
   <a href="https://github.com"><img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/github-128.png" width=128 height=128></img></a>
@@ -69,24 +69,26 @@ Para hospedagem do código fonte, documentações e outros itens do projeto ser�
 ## 4 - Gerenciamento de repositórios de código
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Serão mantidos dois repositórios principais no Github: 
-* O [BackEnd](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd) mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software, onde serão mantidos arquivos de configuração de ambientes de desenvolvimento e integração, arquivos de prototipagem e a docuumentação em geral.
-* O [FrontEnd](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd) também mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software.
+* O [BackEnd](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd) mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software, onde está disponível o código fonte da API do sistema. Serão mantidos, também, arquivos de configuração de ambientes de desenvolvimento e integração, arquivos de prototipagem e a documentação em geral.
+* O [FrontEnd](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd) também mantido junto a organização da Faculdade Gama no Github para projetos desenvolvidos pelas disciplinas de Gestão de Portfólio e Projetos de Software e Métodos de Desenvolvimento de Software. Esse repositório contém o aplicação em Vue.js que consome a API.
 
 ### 4.1 - Política de Commits
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
 - Mensagem do commit em inglês, com verbo no gerúndio indicando o propósito do commit, iniciado por letra maiúscula e sem ponto final.
-- Ao commitar utilizar-se da linha de comando $git commit -s
+- Ao commitar utilizar-se da linha de comando ```$ git commit -s```
+
+Exemplo de mensagem de commit:
+```Updating readme.md```
+
 
 ### 4.2 - Política de Branches
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A branch <i>devel</i> será sempre atualizada a partir da branch master deste repositório. As branchs de desenvolvimento das funcionalidades deverão ser criadas sempre a partir da branch <i>devel</i>. Uma vez que as funcionalidades estejam concluídas deve ser aberto o Pull Request para a branch <i>devel</i>.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A branch <i>master</i> será sempre atualizada a partir da branch devel deste repositório. As branchs de desenvolvimento das funcionalidades deverão ser criadas sempre a partir da branch <i>devel</i>. Uma vez que as funcionalidades estejam concluídas deve ser aberto o Pull Request para a branch <i>devel</i>.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A integração contínua será configurada nas <i>branches devel</i> e <i>master</i>, e os Pull Requests só serão integrados à elas uma vez que as <i>builds</i> estejam passando.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A integração contínua será configurada nas em todas as <i>branches</i>, e os Pull Requests só serão integrados à devel e master uma vez que as <i>builds</i> estejam passando.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos pontos de entrega, será aberto um "Pull Request" da branch <i>devel</i> para a branch <i>master</i> do repositório oficial. Desta forma visa-se garantir a estabilidade da branch master do repositório oficial, que será utilizada para deploy automatizado da aplicação.
-
-![Política de Branch](release1/imagem/politica_de_branch.png)
 
 ### 4.3 - Utilização das Branches
 
@@ -115,7 +117,7 @@ Para hospedagem do código fonte, documentações e outros itens do projeto ser�
 * Software Configuration Management;
 * Extras;
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à História **Manter Usuário**, deve adicionar à ela as tags **Bug** e *Manter Usuário**.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à História **Manter Usuário**, deve adicionar à ela as tags **Bug** e **Manter Usuário**.
 
 ## 5 - Gerenciamento repositórios de documentação
 
@@ -125,7 +127,7 @@ Para hospedagem do código fonte, documentações e outros itens do projeto ser�
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os commits realizados no repositório do projeto deverão seguir o padrão definido abaixo:
 - Mensagem do commit em inglês, com verbo no gerúndio indicando o propósito do commit, iniciado por letra maiúscula e sem ponto final.
-- Ao commitar utilizar-se da linha de comando $git commit -s
+- Ao commitar utilizar-se da linha de comando ```$ git commit -m```
 
 ### 5.2 - Política de Branches
 
