@@ -16,7 +16,8 @@
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Airbnb_Logo_B%C3%A9lo.svg/2000px-Airbnb_Logo_B%C3%A9lo.svg.png" />
 </p>
-*Uma boa abordagem para JavaScript*
+
+_Uma boa abordagem para JavaScript_
 
 ## <a name='types'>Tipos</a>
 
