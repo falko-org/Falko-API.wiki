@@ -16,7 +16,7 @@ Histórico de Revisão
 1. [Matriz de rastreabilidade](#6---matriz-de-rastreabilidade)
     1. [Problema X Necessidade](#61---problema-x-necessidade)
     1. [Necessidade X Característica](#62---necessidade-x-característica)
-    1. [Característica x RF e RNF](#63---Característica-X-RF-e-RNF)
+    1. [Característica x RF e RNF](#63---caracter%C3%ADstica-x-rf-e-rnf)
     1. [RF X Caso de uso](#64---rf-x-caso-de-uso)
 ## 1 - Problema
 
