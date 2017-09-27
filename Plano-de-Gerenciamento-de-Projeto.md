@@ -117,7 +117,7 @@ A linha de base de custos é uma versão aprovada do orçamento do projeto, divi
 
 * [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Riscos)
 
-* [[Plano de Gerenciamento dos Requisitos]]
+* [Plano de Gerenciamento dos Requisitos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-dos-Requisitos)
 
 * [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-da-Qualidade)
 
