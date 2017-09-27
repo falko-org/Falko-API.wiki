@@ -32,6 +32,10 @@ Esta ata de reuniões diz respeitos as realizadas com o cliente e entre os membr
 
 Reuniões com o cliente de acordo com os planos de comunicações
 
+* [Reunião 1 07/08/2017](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Reuni%C3%A3o-do-time---07-08-2017)
+* [Reunião 2 11/08/2017](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Reuni%C3%A3o-do-time--11-08-2017)
+* [Reunião 3 18/08/2017](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Reuni%C3%A3o-do-time---18-08-2017)
+
 |Nome|17/08/2017|24/08/2017|31/08/2017|14/09/2017|
 |-----|----------|----------|---------|----------|
 |GPP-Alax Alves|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|
