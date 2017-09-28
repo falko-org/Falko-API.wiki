@@ -2,7 +2,7 @@
 ![Cronograma Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/log-text.png)
 ***
 
-## [Acesse a **prévia** da aplicação](http://falko.solutions)
+## [Acesse a **prévia** da aplicação](http://95.85.8.80:8080)
 ----------------------------------------------------------------------------------------------------------------
 
 # Equipe
