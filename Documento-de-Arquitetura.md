@@ -24,7 +24,7 @@
 15/09/2017 | 1.3| Editando índices | Pedro Kelvin e Matheus Roberto |
 19/09/2017 | 1.4| Descrição caso de uso Login | Matheus Roberto |
 19/09/2017 | 1.5| Atualização do diagrama UC | Leonardo Dos Santos |
-28/09/2017 | 1.5| Atualização do diagrama UC | Leonardo Dos Santos |
+28/09/2017 | 2.0| Revisão Geral | Adrianne Alves |
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
