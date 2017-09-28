@@ -7,6 +7,7 @@ Histórico de Revisão
 | 27/09/2017 | 0.3 | Casos de Uso | Lucas Martins |  
 | 27/09/2017 | 0.4 | Necessidades | Thalisson Barreto |
 | 27/09/2017 | 0.5 | Características | Lucas Martins |  
+| 27/09/2017 | 0.6 | Requisitos | Lucas Martins e Thalisson Barreto |  
 
 ***
 
@@ -43,7 +44,7 @@ Histórico de Revisão
 | ID       | Nome | Característica |
 |----------|------|----------------|
 |   CA 01  | Gerenciamento vários projetos | | |
-|   CA 02  | Visão geral de projetos | | |
+|   CA 02  | Administração de projeto | | |
 |   CA 03  | Administração da equipe | | |
 |   CA 04  | Gerenciamento de releases | | |
 |   CA 05  | Gerenciamento de sprints | | |
@@ -59,26 +60,26 @@ Histórico de Revisão
 
 | ID    | Requisito Funcional |Observação|
 |-------|---------------------|----------|
-| RF 01 | O usuário deve conseguir visualizar seus projetos |          |
-| RF 02 | O usuário pode adicionar um projeto |          |
-| RF 03 | O usuário pode planejar uma sprint |          |
-| RF 04 | O usuário pode revisar uma sprint |          |
-| RF 05 | O usuário pode visualizar as issues do seu projeto |          |
-| RF 06 | O usuário pode pontuar as issues do seu projeto |          |
-| RF 07 | O usuário deve alocar trabalho aos membros do projeto |          |
-| RF 08 | O usuário pode criar uma release |          |
-| RF 09 | O usuário deve atribuir as issues aos membros do seu projeto |          |
-| RF 10 | O usuário deve conseguir ver os indicadores de um projeto |          |
-| RF 11 | O usuário pode deletar o projeto da aplicação |          |
-| RF 12 | O usuário pode ver quem são os integrantes do seu projeto |          |
-
-
+| RF 01 | O usuário deve ser capaz de visualizar seus projetos |          |
+| RF 02 | O usuário deve ser capaz de gerenciar um projeto |          |
+| RF 03 | O usuário deve ser capaz de planejar uma sprint |          |
+| RF 04 | O usuário deve ser capaz de revisar uma sprint |          |
+| RF 04 | O usuário deve ser capaz de realizar a retrospectiva de uma sprint |          |
+| RF 05 | O usuário deve ser capaz de visualizar as issues do seu projeto |          |
+| RF 06 | O usuário deve ser capaz de pontuar as issues do seu projeto |          |
+| RF 07 | O usuário deve ser capaz de atribuir issues do seu projeto a um membro da equipe |          |
+| RF 08 | O usuário deve ser capaz de administrar as releases do projeto |          |
+| RF 10 | O usuário deve ser capaz de visualizar os indicadores referentes aos projetos |          |
+| RF 11 | O usuário deve ser capaz de gerenciar integrantes do seu projeto |          |
+| RF 12 | O usuário deve ser capaz de vincular sua conta com o GitHub |          |
 
 ## 4.2 - Requisitos Não-Funcionais
 | ID    | Requisito Não-Funcional |
 |-------|-------------------------|
-| RNF 01 | O sistema retira informações da API do github |
-| RNF 02 | O sistema deve manter a segurança das informações dos usuários |
+| RNF 01 | O sistema deve consumir informações da API do GitHub |
+| RNF 02 | As interdependências entre funcionalidades do sistema devem ser evitadas |
+| RNF 03 | O sistema deve manter a segurança das informações dos usuários |
+| RNF 04 | A aplicação deve ser _Open Source_ |
 
 ## 5 - Casos de Uso
 
@@ -143,15 +144,10 @@ Histórico de Revisão
 |**RF03**|      |      |      |      |      |      |      |      |      |      |
 |**RF04**|      |      |      |      |      |      |      |      |      |      |
 |**RF05**|      |      |      |      |      |      |      |      |      |      |
-|**RF06**|      |      |      |      |      |      |      |      |      |      |
-|**RF07**|      |      |      |      |      |      |      |      |      |      |
-|**RF08**|      |      |      |      |      |      |      |      |      |      |
-|**RF09**|      |      |      |      |      |      |      |      |      |      |
-|**RF10**|      |      |      |      |      |      |      |      |      |      |
-|**RF11**|      |      |      |      |      |      |      |      |      |      |
-|**RF12**|      |      |      |      |      |      |      |      |      |      |
 |**RNF01**|     |      |      |      |      |      |      |      |      |      |
-|**RNF02**|     |      |      |      |      |      |      |      |      |      |
+|**RNF01**|     |      |      |      |      |      |      |      |      |      |
+|**RNF01**|     |      |      |      |      |      |      |      |      |      |
+|**RNF01**|     |      |      |      |      |      |      |      |      |      |
 
 ### 6.4 - RF X Caso de uso
 
