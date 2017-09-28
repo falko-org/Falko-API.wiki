@@ -39,7 +39,7 @@ Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas 
 
 #### 1.2. Escopo
 
-A necessidade de desenvolvimento de software com flexibilidade na implementação dos requisitos tornou comum a aplicação da metodologia ágil. Em termos de projetos que utilizam a plataforma  GitHub na sua elaboração, o controle da aplicação desta metodologia tornou-se descentralizada, devido à tarefa de análise de diferentes métricas. Pensando em satisfazer a necessidade dos gestores de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada, idealizou-se o Falko.  
+A necessidade de desenvolvimento de software com flexibilidade na implementação dos requisitos tornou comum a aplicação da metodologia ágil. Em termos de projetos que utilizam a plataforma  GitHub na sua elaboração, o controle da aplicação desta metodologia tornou-se descentralizada, devido a tarefa de análise de diferentes métricas. Pensando em satisfazer a necessidade dos gestores de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada, idealizou-se o Falko.  
 A aplicação ofertada tem como objetivo apresentar as métricas estabelecidas, por meio dos dados coletados no GitHub, como informações relevantes e relatórios compactos. Assim, ela irá centralizar toda a informação necessária para a análise das equipes de desenvolvimento. 
 
 #### 1.3. Referências Bibliográficas
@@ -50,7 +50,7 @@ Template do documento. Disponível em : :https://www.ibm.com/support/knowledgece
 
 #### 1.4. Visão Geral
 
-A organização do documento dá-se de maneira a possibilitar ao leitor uma melhor visualização das informações expostas. Com essa finalidade, apresenta-se inicialmente a motivação por trás da implementação, que culminou no desenvolvimento dessa proposta. Em segunda instância, são expostos os envolvidos no projeto, explicitando a equipe responsável pela gestão e desenvolvimento do software e evidenciando o valor que o este irá agregar aos usuários. Logo, o arquivo retrata todas as funcionalidades do sistema e demais requisitos fundamentais para a documentação do mesmo.
+A organização do documento dá-se de maneira a possibilitar ao leitor uma melhor visualização das informações expostas. Com essa finalidade, apresenta-se inicialmente a motivação por trás da implementação, que culminou no desenvolvimento dessa proposta. Em segunda instância, são expostos os envolvidos no projeto, explicitando a equipe responsável pela gestão e desenvolvimento do software e evidenciando o valor que este irá agregar aos usuários. Logo, o arquivo retrata todas as funcionalidades do sistema e demais requisitos fundamentais para a documentação do mesmo.
 
 ### 2. Posicionamento
 #### 2.1. Oportunidade de Negócios
@@ -66,7 +66,7 @@ Isso porque irá gerar dados métricos centralizados rapidamente, de maneira a t
 | O problema seria | a dificuldade dos gestores de plataformas ágeis em qualificar e acompanhar o projeto em desenvolvimento. |
 | que afeta | os gerentes dos projetos , os membros das equipes de desenvolvedores e os clientes.|
 | cujo o impacto é |  a perda de produtividade com a constante adequação do planejamento original em relação às sprints.|
-| e uma boa solução seria | um software de código aberto e gratuito capaz de fornecer métricas e indicadores sobre o projeto  com relação à complexidade, qualidade e  desempenho da equipe.|
+| e uma boa solução seria | um software de código aberto e gratuito capaz de fornecer métricas e indicadores sobre o projeto com relação à complexidade, qualidade e  desempenho da equipe.|
 
 #### 2.3. Sentença de Posição do Produto
 
@@ -77,32 +77,32 @@ Isso porque irá gerar dados métricos centralizados rapidamente, de maneira a t
 | O Falko | é uma aplicação Web de código aberto e gratuita.|
 | Que | torna melhor as tomadas de decisões do gestor em relação às constantes mudanças decorrentes das sprints.|
 | Diferente de | sites de repositórios (GitHub, GitLab) que oferecem poucas métricas e de maneira descentralizada.|
-| Nosso Produto  | irá fornecer as métricas necessárias gratuitamente, de forma centralizada e de fácil entendimento, tornando todo o processo de reação às mudanças mais efetivo.|
+| Nosso Produto  | irá fornecer as métricas necessárias para avaliação de projetos que utilizam metodologias ágeis gratuitamente, de forma centralizada e de fácil entendimento, tornando todo o processo de reação às mudanças mais efetivo.|
 
 ### 3. Descrição dos Envolvidos e dos Usuários
 #### 3.1. Resumo dos Envolvidos
+
 Nome | Descrição | Responsabilidade
 --------- | ------ | -------
    Equipe de Desenvolvimento  | Estudantes da Universidade de Brasília, discentes da disciplina de Métodos de Desenvolvimento de Software. | Desenvolver, testar e implantar o Software descrito neste documento.  
   Equipe de Gestão do Projeto | Estudantes da Universidade de Brasília, discentes da disciplina de Gestão de Portfólio e Projeto de Software. | Gerenciar a equipe visando prever e mitigar possíveis riscos relativos à aplicação a ser desenvolvida, no que diz respeito à qualidade, tempo e custos previstos, assim como as relações entre os membros da equipe.
- Cliente  | Responsável pela demanda do projeto. | Descrever os problemas e validar o projeto. 
+  Cliente  | Responsável pela demanda do projeto. | Descrever os problemas e validar o projeto. 
  
 #### 3.2. Resumo dos Usuários
+
 Nome | Descrição
 --- | ---
 Gestor de projeto | Indivíduo que realiza a gestão de projetos utilizando metodologias ágeis e necessitam de uma ferramenta centralizadora de métricas para análise de desempenho da equipe.
-Membro de projeto ágil | Indivíduo que almeja acompanhar o seu desempenho quanto membro de uma equipe de projeto.
 
 #### 3.3. Ambiente do Usuário
-
 
 O software poderá ser utilizado por meio de navegadores como:
 * Google Chrome;
 * Mozilla Firefox;
 
-
 #### 3.4. Perfis dos Envolvidos
 ##### 3.4.1. Equipe de Gestão de Projeto
+
 | | |
 --------- | ------ |
 |Representantes | Álax de Carvalho Alves (15/0029232), Lucas de Araújo Martins (15/0015771), Matheus Richard Torres Gomes de Melo (15/0043023), Matheus de Sousa Bernardo (14/0028340), Thalisson Barreto de Melo Silva (15/0046871).|
@@ -124,7 +124,6 @@ O software poderá ser utilizado por meio de navegadores como:
 |Problemas/Comentários | Inexperiência da equipe em trabalhar com projetos desta proporção e falta de conhecimento em relação à linguagem utilizada no projeto.
 
 #### 3.5. Perfis dos Usuários
-
 ##### 3.5.1. Gestor de projeto
 
 |  |  |  
