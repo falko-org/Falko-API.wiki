@@ -5,6 +5,8 @@ Histórico de Revisão
 | 27/09/2017 | 0.1 | Criação do Documento | Lucas Martins |
 | 27/09/2017 | 0.2 | Problemas | Lucas Martins |
 | 27/09/2017 | 0.3 | Casos de Uso | Lucas Martins |  
+| 27/09/2017 | 0.4 | Necessidades | Thalisson Barreto |
+| 27/09/2017 | 0.5 | Características | Lucas Martins |  
 
 ***
 
@@ -31,27 +33,25 @@ Histórico de Revisão
 
 | ID | Nome | Necessidade | Solução atual |
 |----|------|-------------|---------------|
-| NE 01 | Gerenciar um projeto |             |               |
-| NE 02 | Selecionar projetos |             |               |
-| NE 04 | Extrair métricas |             |               |
-| NE 05 | Conexão com a API do projeto |             |               |
-| NE 06 | Conexão com a API do github |             |               |
-| NE 07 | Selecionar membros do projeto |             |               |
-| NE 08 | Gerenciar sprint |             |               |
-| NE 09 | Conhecer issues |             |               |
-| NE 10 | Feedback de atividades |             |               |
+| NE 01 | Gerenciamento de projetos | |   |
+| NE 02 | Gerenciamento de membros do projeto | | |
+| NE 03 | Gerenciamento de Atividades | | |
+| NE 04 | Analise de indicadores | |      |
 
 ## 3 - Características
 
 | ID       | Nome | Característica |
 |----------|------|----------------|
-| CA 01    | Possibilidade de ser usada por outros sistemas |                |
-| CA 02    | Reporte de erros |                |
-| CA 03    | Centralizar informações referentes a gerencia do projeto |
-| CA 04    | *Possuir vários projetos* |
-| CA 05    | Estatísticas de métricas |
-| CA 06   | Estatísticas de Sprints |
-| CA 07    | Controle de Issues |
+|   CA 01  | Gerenciamento vários projetos | | |
+|   CA 02  | Visão geral de projetos | | |
+|   CA 03  | Administração da equipe | | |
+|   CA 04  | Gerenciamento de releases | | |
+|   CA 05  | Gerenciamento de sprints | | |
+|   CA 06  | Gerenciamento de issues | | |
+|   CA 07  | Feedback de atividades | | |
+|   CA 08  | Obtenção de indicadores de atividades | | |
+|   CA 09  | Obtenção de indicadores do produto | | |
+|   CA 10  | Análise de indicadores | | |
 
 ## 4 - Requisitos do sistema
 
