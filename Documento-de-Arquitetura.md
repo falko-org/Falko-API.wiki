@@ -53,10 +53,13 @@ Em relação à API será utilizado o framework Rails , que se baseia no modelo 
 
 Em termos de frontend será utilizado o framework em javascript Vue, uma ferramenta eficiente para o desenvolvimento de Single-Page Applications. Nesse sentido, vue Js proporciona o desenvolvimento de componentes reativos, ou seja, pedaços de códigos reaproveitáveis formados por marcação, estilo e comportamento. Dessa forma, obtém-se maior facilidade para conectar elementos, como por exemplo, de html e javascript, na aplicação falko desempenhará o papel de unir a view à model, conforme apresentado na fig.2.
 
-Fig 1 
-![](https://camo.githubusercontent.com/fb8ea46e4e1101ac6e4d38fce8207b88c130d7b5/687474703a2f2f696d616765736861636b2e636f6d2f612f696d673932332f313832382f4d57764461782e706e67)
+Fig 1
 
+![](https://camo.githubusercontent.com/fb8ea46e4e1101ac6e4d38fce8207b88c130d7b5/687474703a2f2f696d616765736861636b2e636f6d2f612f696d673932332f313832382f4d57764461782e706e67)
+ 
 Fig 2
+
+![](https://pbs.twimg.com/media/DK1wZg6W4AIlSPN.jpg)
 
 Para um melhor entendimento as camadas do MVC estão explicitadas a seguir:
 
@@ -65,22 +68,22 @@ Para um melhor entendimento as camadas do MVC estão explicitadas a seguir:
 A partir de informações abstraídas do mundo real, a model é responsável pela representação e validação dos dados.
 #### 2.2 View
 
-Interface responsável pela interação com o usuário, renderizando páginas, gráficos, informações, etc. Não possui o processamento lógico de dados.
+Interface responsável pela interação com o usuário, renderizando páginas, gráficos, informações, entre outros. Não possui o processamento lógico de dados.
 #### 2.3 Controller
 
 Será a responsável por receber as requisições e interpretá-las, controlando a comunicação e os dados que serão fornecidos pela model para a view.
 
 ### 3. Restrições e Metas Arquiteturais
 
-A aplicação Falko terá como base de sua arquitetura a utilização do framework Rails, que é baseado na linguagem de programação Ruby. Tal framework proporciona uma melhor manipulação e organização do projeto em termos de arquitetura de software. O banco de dados utilizado será o MySQL, para o armazenamento de dados dos usuários e demais informações a serem utilizada pelo Falko, o que faz o acesso a internet obrigatório para o uso da aplicação.
+A aplicação Falko terá como base de sua arquitetura a utilização do framework Rails, que é baseado na linguagem de programação Ruby. Tal framework proporciona uma melhor manipulação e organização do projeto em termos de arquitetura de software. O banco de dados utilizado será o MySQL, para o armazenamento de dados dos usuários e demais informações a serem utilizada pelo Falko, o que faz o acesso à internet obrigatório para o uso da aplicação.
 
-A utilização do modelo MVC que o framework Rails utiliza proporciona muitos benefícios. Isso por que mantém a integração entre os arquivos do projeto, facilitar a manutenção no código, como por exemplo a inclusão de novas funções, mantendo a padronização da estrutura do projeto.
+A utilização do modelo MVC que o framework Rails utiliza proporciona muitos benefícios. Isso por que mantém a integração entre os arquivos do projeto e facilita a manutenção no código, como por exemplo a inclusão de novas funções, mantendo a padronização da estrutura do projeto.
 
 ### 4. Visão de Casos de Uso
 #### 4.1. Atores
 #### 4.1.1 Gerente de Projeto 
 
-Esse ator tem acesso a todas funcionalidades do sistema, sem restrições de dados.
+Esse ator tem acesso à todas funcionalidades do sistema, sem restrições de dados.
 
   #### 4.2. Descrição dos Casos de Uso
   #### 4.2.1 Login
@@ -97,7 +100,7 @@ O usuário irá, por meio desta, visualizar todos os projetos que estão em anda
 
   #### 4.2.4 Filtrar Métricas
 
- Permite ao usuário selecionar quais são as métricas mais importantes a serem acompanhadas em seus projetos, de maneira que elas sejam apresentadas no dashboard. Dessa forma, não será necessário que o gerente aponte para um documento específico para visualizá-las.
+Permite ao usuário selecionar quais são as métricas mais importantes a serem acompanhadas em seus projetos, de maneira que elas sejam apresentadas na dashboard. Dessa forma, não será necessário que o gerente aponte para um documento específico para visualizá-las.
 
   #### 4.2.5 Pesquisar projetos
 
@@ -170,13 +173,16 @@ Essa funcionalidade dará ao gerente um feedback das issues requisitadas, mostra
 
 
 #### 4.3. Diagrama de Casos de Uso
+
 ![](http://i64.tinypic.com/e0iykj.png)
+
 ### 5. Visão Lógica
   #### 5.1. Visão Geral
   #### 5.1.2. Diagrama de Pacotes
 
 O diagrama de pacotes do projeto utiliza a arquitetura MVC(Model-View-Controller), sendo assim, ele é dividido da seguinte forma:
 
+![](https://pbs.twimg.com/media/DK1wj03X0AEUc27.jpg)
 
 A descrição das pastas expostas se dão da seguinte forma:
 
@@ -192,7 +198,7 @@ Test: Haverá três divisões de validação do projeto: da model, view e da con
 
 #### 5.2.1. View(Visão)
 
-A importância desse pacote advém da sua relação direta com o usuário do sistema, isso porque inclui toda a parte visual do mesmo. Em termos de arquitetura o sistema utilizará o rails que utiliza arquivos com extensão .html.derb, responsáveis por definir a forma como os dados serão expostos.
+A importância desse pacote advém da sua relação direta com o usuário do sistema, isso porque inclui toda a parte visual do mesmo. Em termos de arquitetura, o sistema utilizará o rails que utiliza arquivos com extensão .html.derb, responsáveis por definir a forma como os dados serão expostos.
 
 #### 5.2.2 Model(Modelo)
 
@@ -216,4 +222,4 @@ O sistema, quando integrado com o github,  irá coletar um grande volume de dado
 
 ### 7. Qualidade
 
-O software descrito deve ser compatível com os principais sistemas operacionais, e sua interface de usuário deve ser projetada de maneira que seja autoexplicativa, não sendo assim necessário nenhum treinamento para utilização do sistema.
+O software descrito deve ser compatível com os principais sistemas operacionais, e sua interface de usuário deve ser projetada de maneira que seja autoexplicativa, sendo assim desnecessário treinamento para utilização do sistema.
