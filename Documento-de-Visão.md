@@ -18,6 +18,7 @@
 21/08/2017 | 0.14| Intervalos de Qualidade | Adrianne Alves, Mateus de Oliveira|
 22/08/2017 | 0.15| Alternativas e concorrência | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
 26/08/2017 | 1.0| Edição do documento: Revisão Geral | Adrianne Alves |
+28/08/2017 | 1.1| Recursos do Produto | Matheus Roberto |
 
 ------------------------------------
 
@@ -165,6 +166,20 @@ O sistema terá a função de auxiliar gestores, que utilizam metodologia ágil,
 | Aprendizado contínuo | Possibilidade de observar os pontos positivos e negativos obtidos com a gestão de cada projeto que já foi finalizado |
 
 ### 5. Recursos do Produto
+
+* Visualizar todos os projetos, em andamento e concluídos;
+* Pesquisar projeto, dentre os cadastrados;
+* Integrar os dados do github, do usuário, no sistema;
+* Planejar uma sprint;
+* Editar tempo de duração de uma sprint;
+* Cancelar uma sprint com justificativa;
+* Visualizar todas sprints criadas;
+* Verificar retrospectiva de uma sprint;
+* Acesso a todas as issues, abertas e fechadas;
+* Atribuir issues a um componente da equipe;
+* Atribuir valores as issues;
+* Notificar usuário de atividades pendentes;
+
 
 ### 6. Restrições
 	
