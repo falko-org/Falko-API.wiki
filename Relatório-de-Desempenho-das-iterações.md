@@ -3,7 +3,8 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 27/09/2017 | 0.1 | Adicionando estrutura do documento | Matheus Richard |
-
+| 28/09/2017 | 0.2 | Adicionando imagens | Lucas |
+| 28/09/2017 | 1.0 | Adicionando gráficos | Thalisson |
 
 # Sumário
 
