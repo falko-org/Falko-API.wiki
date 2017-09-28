@@ -92,7 +92,6 @@ Nome | Descrição
 Gestor de projeto | Indivíduo que realiza a gestão de projetos utilizando metodologias ágeis e necessitam de uma ferramenta centralizadora de métricas para análise de desempenho da equipe.
 Membro de projeto ágil | Indivíduo que almeja acompanhar o seu desempenho quanto membro de uma equipe de projeto.
 
-
 #### 3.3. Ambiente do Usuário
 
 
@@ -136,17 +135,6 @@ O software poderá ser utilizado por meio de navegadores como:
  Envolvimento | Alto
  Problemas/Comentários | -
 
-##### 3.5.2. Membro de projeto ágil
-
-|  |  |  
---------- | ------ | 
- Representantes | Desenvolvedores e envolvidos em projetos ágeis.
- Tipo |  Membros de equipe preocupados com sua produtividade e que almejam acompanhar de maneira mais simplificada o seu desempenho, a fim de otimizar as atividades desenvolvidas.
- Responsabilidades| Fornecer por meio de movimentação no github os dados a serem coletados para abstração das métricas utilizadas na aplicação.
- Critérios de sucesso | Permite ao membro ter conhecimento do seu rendimento antecipadamente de maneira que este possa, por meio da proatividade, potencializar o seu trabalho. 
- Envolvimento | Alto
- Problemas/Comentários | -
-
 #### 3.6. Principais necessidades dos usuários ou envolvidos
 #### 3.7. Alternativas e concorrência
 ##### 3.7.1. Jira
@@ -158,8 +146,6 @@ O Jira é um software utilizado para avaliação e planejamento de projetos que 
 ##### 3.7.3 ZenHub
 É uma ferramenta que visa melhorar o planejamento e desempenho de equipes que utilizam metodologias ágeis. Uma de suas vantagens é que é um software gratuito e se integra diretamente ao GitHub, de maneira simples. Entretanto, o software não possui uma disposição limpa de resultados para que o gerente do projeto possa avaliar o andamento. 
 
-
-
 ### 4. Visão Geral do Produto
 #### 4.1. Perspectiva do produto
 
@@ -169,8 +155,8 @@ O sistema terá a função de auxiliar gestores de projetos, que utilizam metodo
 | **Benefício para o Cliente** | **Recursos de suporte** |
 | --- | --- |
 | Acompanhamento da produtividade da equipe | Métricas com informações significativas sobre o andamento do projeto.|
-|Acompanhamento individual dos membros | Métricas sobre cada membro da equipe como forma de traçar o perfil particular.|
-| Facilidade para implementar sistema de bonificações | Ranking dos membros da equipe em cada uma das métricas individuais.|
+| Velocidade em revisões de sprint | Informações de produtividade da sprint, relatando fragilidades e acertos |
+| Rápida visualização da situação das equipes | Dashboard com principais métricas de todos os projetos de maneira compacta e indicação de riscos |
 
 ### 5. Recursos do Produto
 
@@ -196,7 +182,7 @@ O sistema será uma aplicação web, podendo ser executado tanto em computadores
 #### 7.5. Requisitos de Confiabilidade
 O sistema deve se comprometer em não alterar os dados oferecidos pelo GitHub.
 #### 7.6. Requisitos de Privacidade
-O sistema deve garantir que os projetos serão acessados somente pelos usuários que o gerente permitir.
+O sistema deve garantir que os projetos serão acessados somente pelos gerentes de projeto cadastrados.
 
 
 
