@@ -77,8 +77,8 @@ Histórico de Revisão
 ## 4.2 - Requisitos Não-Funcionais
 | ID    | Requisito Não-Funcional |
 |-------|-------------------------|
-| RNF 03 | O sistema retira informações da API do github |
-| RNF 03 | O sistema deve manter a segurança das informações dos usuários |
+| RNF 01 | O sistema retira informações da API do github |
+| RNF 02 | O sistema deve manter a segurança das informações dos usuários |
 
 ## 5 - Casos de Uso
 
@@ -143,10 +143,15 @@ Histórico de Revisão
 |**RF03**|      |      |      |      |      |      |      |      |      |      |
 |**RF04**|      |      |      |      |      |      |      |      |      |      |
 |**RF05**|      |      |      |      |      |      |      |      |      |      |
+|**RF06**|      |      |      |      |      |      |      |      |      |      |
+|**RF07**|      |      |      |      |      |      |      |      |      |      |
+|**RF08**|      |      |      |      |      |      |      |      |      |      |
+|**RF09**|      |      |      |      |      |      |      |      |      |      |
+|**RF10**|      |      |      |      |      |      |      |      |      |      |
+|**RF11**|      |      |      |      |      |      |      |      |      |      |
+|**RF12**|      |      |      |      |      |      |      |      |      |      |
 |**RNF01**|     |      |      |      |      |      |      |      |      |      |
-|**RNF01**|     |      |      |      |      |      |      |      |      |      |
-|**RNF01**|     |      |      |      |      |      |      |      |      |      |
-|**RNF01**|     |      |      |      |      |      |      |      |      |      |
+|**RNF02**|     |      |      |      |      |      |      |      |      |      |
 
 ### 6.4 - RF X Caso de uso
 
