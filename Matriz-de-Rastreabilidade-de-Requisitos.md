@@ -31,17 +31,27 @@ Histórico de Revisão
 
 | ID | Nome | Necessidade | Solução atual |
 |----|------|-------------|---------------|
-| NE 01 |   |             |               |
-| NE 02 |   |             |               |
-| NE 03 |   |             |               |
+| NE 01 | Gerenciar um projeto |             |               |
+| NE 02 | Selecionar projetos |             |               |
+| NE 04 | Extrair métricas |             |               |
+| NE 05 | Conexão com a API do projeto |             |               |
+| NE 06 | Conexão com a API do github |             |               |
+| NE 07 | Selecionar membros do projeto |             |               |
+| NE 08 | Gerenciar sprint |             |               |
+| NE 09 | Conhecer issues |             |               |
+| NE 10 | Feedback de atividades |             |               |
 
 ## 3 - Características
 
 | ID       | Nome | Característica |
 |----------|------|----------------|
-| CA 01    |      |                |
-| CA 02    |      |                |
-| CA 03    |      |                |
+| CA 01    | Possibilidade de ser usada por outros sistemas |                |
+| CA 02    | Reporte de erros |                |
+| CA 03    | Centralizar informações referentes a gerencia do projeto |
+| CA 04    | *Possuir vários projetos* |
+| CA 05    | Estatísticas de métricas |
+| CA 06   | Estatísticas de Sprints |
+| CA 07    | Controle de Issues |
 
 ## 4 - Requisitos do sistema
 
@@ -49,16 +59,24 @@ Histórico de Revisão
 
 | ID    | Requisito Funcional |Observação|
 |-------|---------------------|----------|
-| RF 01 |                     |          |
-| RF 02 |                     |          |
-| RF 03 |                     |          |
+| RF 01 | O usuário tem que estar logado para utilizar a aplicação |          |
+| RF 02 | O usuário pode adicionar um projeto |          |
+|RF 03 | O usuário deve conseguir ver as métricas de um projeto |          |
+|RF 04 | O usuário pode deletar o projeto da aplicação |          |
+|RF 05 | O usuário pode ver quem são os integrantes do seu projeto |          |
+|RF 06 | O usuário pode criar uma sprint |          |
+|RF 07 | O usuário pode revisar uma sprint |          |
+|RF 08 | O usuário pode visualizar as issues do seu projeto |          |
+|RF 09 | O usuário deve pontuar as issues do seu projeto |          |
+|RF 10 | O usuário deve atribuir as issues aos membros do seu projeto |          |
+
 
 ## 4.2 - Requisitos Não-Funcionais
 | ID    | Requisito Não-Funcional |
 |-------|-------------------------|
-| RNF 01 |                        |
-| RNF 02 |                        |
-| RNF 03 |                        |
+| RNF 01 | O sistema é spa |
+| RNF 02 | O sistema possui API |
+| RNF 03 | O sistema retira informações da API do github |
 
 ## 5 - Casos de Uso
 
