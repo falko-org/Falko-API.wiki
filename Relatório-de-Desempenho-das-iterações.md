@@ -79,105 +79,99 @@
 
 ### Descrição
 
-<p align = "justify"> A Iteração 1 teve início no dia <b>15/03/2017</b> e término no dia <b>21/03/2017</b>. O propósito dessa iteração foi, pra equipe de GPP, confeccionar os documentos iniciais para o gerenciamento do projeto e capacitar a equipe de desenvolvimento com treinamentos, e, para a equipe de MDS, confeccionar o documento de visão do produto.<p>
+<p align = "justify">A Iteração 1 teve início no dia 14/08/2017 e término no dia 24/08/2017. O objetivo dessa iteração foi desenvolver uma visão inicial do software, através de entrevistas com o cliente, e elaboração de documentos.<p>
 
 ### Indicadores e Custos
 
 | Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
-| 156 horas e 6 minutos | 142 horas e 22 minutos |
+| 123 horas e 5 minutos | 132 horas e 0 minutos |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 2.776,95 | R$ 2.077,85| R$ 2.537,89 | 
+| R$ 8.444,27 | R$ 8.697,83 | R$ 8.365,71 | 
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| 460,04 | -239,06 | 1,22 | 0,9139118457 |
+| -R$ 332,12 | -R$ 78,56 | 0,9618160096 | 0,99 |
 
 ### Análise de Indicadores
 
-<p align = "justify"> O <i>IDC</i> ficou em <b>1,22</b>, o que significa que o projeto, novamente, teve o custo mais baixo que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,91</b>, o que significa que o projeto está em atraso. Ou seja, mesmo com um índice bom relacionado ao custo, o projeto está em atraso. Por isso que na avaliação encontrada no quadro é inconclusiva e requer mais dados.</p>
+<p align = "justify"> Ao final da iteração 1 o IDC ficou em torno de 0,96. Já o IDP ficou em 0,99. Isto significa que o projeto está acima do orçamento e atrasado no planejamento.</p>
 
-<p align = "justify"> O projeto realmente teve um atraso em suas entregas e que mesmo gastando menos, o fato de não entregar todos os artefatos planejados já acrescenta mais itens a serem feitos na próxima iteração, ocasionando uma mudança nos custos. </p>
 
 ![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao2.png)
 
 ### Problemas e Aprendizados
 
-* Foi visto que, devido as equipes não terem muito conhecimento da tecnologia utilizada, foi preciso aumentar a quantidade de treinamentos focados na linguagem.
-
-* A equipe de GGP ficou perdido em relação a alguns documentos, logo algumas partes, que não eram prioridades no momento, foram feitas
-
-* Dentre os documentos previstos para GPP, nem todos foram feitos no tempo previsto, o que ocasionou débito para a próxima iteração.
-
-* Não houveram problemas para a equipe de MDS em relação à confecção do Documento de Visão, portanto, como se gastou menos tempo com esse artefato, poderam focar em estudos da tecnologia e metodologia.
+* A configuração de ambiente mostrou-se mais trabalhosa do que o estimado, portanto não foi totalmente concluída;
+* O grupo deve estudar docker, de forma a quitar esta pendência.
+* Devido ao valor real ter ficado acima do planejado, o grupo deve estimar melhor as atividades, calculando-as com uma duração mais longa.
 
 ## Iteração 2
 
 ### Descrição
 
-<p align = "justify"> A Iteração 2 teve início no dia <b>22/03/2017</b> e término no dia <b>01/04/2017</b>. O propósito dessa iteração foi, pra equipe de GPP, confeccionar todos os documentos restantes, pagar os débitos da iteração anterior além de fazer a padronização de ambiente na máquina de toda a equipe, e, para a equipe de MDS, confeccionar o documento de arquitetura do produto, além dos relatórios pertinentes a esse.<p>
+<p align = "justify"> A Iteração 2 teve início no dia 25/08/2017 e término no dia 12/09/2017. O objetivo dessa iteração foi a elaboração inicial da solução proposta.<p>
 
 ### Indicadores e Custos
 
 | Tempo Planejado |  Tempo Cumprido  |    
 |:---:|:---:|
-| 245 horas e 18 minutos | 292 horas e 8 minutos |
+| 250 horas e 17 minutos | 237 horas e 0 minutos |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 3.725,55 | R$ 3.769,67 | R$ 3.285,68 | 
+| R$ 17.807,68 | R$ 17.564,00 | R$ 17.271,47 | 
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| -483,99 | -439,88 | 0,87 | 0,8819301848 |
+| -R$ 292,53 | -R$ 536,21 | 0,9833451663 | 0,97 |
 
 ### Análise de Indicadores
 
 <p align = "justify"> Diferente das iterações anteriores, a iteração 2 foi aquele que teve os piores índices. O <i>IDC</i> ficou em <b>0,87</b>, o que significa que o projeto teve o custo mais alto que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,88</b> novamente, o que significa que o projeto ainda está em atraso. </p>
 
-<p align = "justify"> Em relação aos custos, mesmo estando ele abaixo do planejado, não o vemos como um risco muito alto, já que o tempo que fora gasto a mais foi tempo gasto com treinamentos e estudos da tecnologia. Já em relação ao prazo, não conseguimos melhorar o índice da iteração passada para essa. Isso devido a não elaboração de todos os artefatos planejados. Portanto, estando tanto custo como prazo fora do planejado, o projeto, nessa iteração, foi considerado <i>ruim</i>. </p>
+<p align="justify">O índice de desempenho de custos nesta iteração subiu, o que denota mostra que o grupo quitou a dívida anterior, fazendo mais trabalho em menos tempo. Porém o índice ainda está inferior à 1, portanto, no geral, a equipe continua acima do orçamento planejado.</p> 
 
+<p align="justify">Apesar de quitar as dívidas da iteração anterior, a equipe tornou a gerar dívidas, portanto o índice de Desempenho de Prazos desceu, denotando o atraso no cronograma.</p>
+ 
 ![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao3.png)
 
 ### Problemas e Aprendizados
 
-* Como muitos integrantes de MDS não tinham experiência com *UML* eles precisaram gastar muito mais tempo se dedicando à confecção dos diagramas do Documento de Arquitetura.
+* O protótipo e a especificação de casos de usos/teste tomaram mais tempo do que o planejado.
 
-* A equipe de GPP mais uma vez não conseguiu confeccionar todos os documentos pertencentes àquela iteração, deixando mais débito para a iteração seguinte.
+* A estimativa do grupo melhorou, visto que o valor real aproximou-se do valor planejado.
 
 ## Iteração 3
 
 ### Descrição
 
-<p align = "justify"> A Iteração 3 teve início no dia <b>02/04/2017</b> e término no dia <b>19/04/2017</b>. O propósito dessa iteração foi, pra equipe de GPP, confeccionar todos os documentos restantes, pagar os débitos da iteração anterior além de ajudar a equipe de MDS a desenvolverem o produto e testar, e, para a equipe de MDS, desenvolver e testar a aplicação.<p>
+<p align = "justify"> A Iteração 3 teve início no dia 13/09/2017 e término no dia 29/09/2017. O objetivo desta iteração é a elaboração da proposta de solução, de forma a validar a arquitetura.<p>
 
 ### Indicadores e Custos
 
 | Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
-| 423 horas e 43 minutos | 591 horas e 10 minutos |
+| 215 horas e 15 minutos | 264 horas e 15 minutos |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 5.117,85 | R$ 6.626,94 | R$ 7.387,99 | 
+| R$ 25.860,18 | R$ 27.449,59 | R$ 24.936,62 | 
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| 761,05 | 2.270,14 | 1,11 | 1.443572496 |
+| -R$ 2.512,96 | -R$ 923,56 | 0,9084516373 | 0,96 |
 
 ### Análise de Indicadores
 
-<p align = "justify"> A iteração 3 foi a melhor etapa do projeto, em relação ao custo e ao prazo. O <i>IDC</i> ficou em <b>1,11</b>, o que significa que o projeto teve o custo mais baixo que o planejado. E o <i>IDP</i> ficou em torno de <b>1,44</b>, o que significa que o projeto estava adiantado. O <i>IDP</i> teve esse valor tão bom devido a realização de atividades que não foram planejadas no começo (Desenvolvimento e Teste de mais um <b>Caso de Uso</b>), isso agregou mais valor ao projeto, porém afetou significativamente o custo real do projeto no final.</p>
-
-<p align = "justify"> Como ambos índices estavam acima do planejado, o projeto, em sua última iteração, foi um sucesso, já que conseguiu realizar tudo aquilo que foi planejado além de atividades fora do escopo inicial.</p>
+<p align = "justify">Tanto o índice IDC quanto o IDP caíram, denotando um atraso no cronograma, com um custo acima do planejado. Além disso, o grupo deixou algumas dívidas técnicas, o que fez o valor agregado cair.</p>
 
 ![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao1.png)
 
 ### Problemas e Aprendizados
 
-* Todos os artefatos que estavam em débito foram confeccionados.
-* Fora proposto o desenvolvimento de mais um Caso de Uso, e ao final da iteração o mesmo estava desenvolvido com a porcentagem de cobertura de testes exigido pela disciplina.
-* Em diversas atividades foram gastas mais horas que o planejado, o que ocasionou num gasto real maior.
-* O projeto, antes de sua finalização, fora completamente validado pelo cliente, com isso tempo gasto com possíveis mudanças foi dispensado.
+* A falta de domínio das novas tecnologias (utilização de API e Vue.js) atrasou a conclusão do projeto;
+* Devido à falta de experiência, o grupo subestimou as tarefas propostas;
+* As dívidas e bugs deixados deverão ser quitados/corrigidos na Sprint 0, de forma que o grupo inicia a segunda etapa da disciplina sem dívidas.
