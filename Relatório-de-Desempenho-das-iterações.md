@@ -50,7 +50,7 @@
 ### Descrição
 <p align = "justify"> A Iteração 0 teve início no dia <b>07/08/2017</b> e término no dia <b>13/08/2017</b>. O objetivo dessa iteração foi realizar o primeiro contato entre a equipe de gerência e a equipe de desenvolvimento, além da elaboração inicial do planejamento de treinamentos e a aplicação de alguns.<p>
 
-![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-zero-EV-AC-PV.png)
+![](https://i.imgur.com/NUma8Jr.png)
 
 ![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-zero-SPI-CPI.png)
 
