@@ -17,8 +17,8 @@
 21/08/2017 | 0.13| Edição Descrição dos Envolvidos e dos Usuários | Adrianne Alves, Leonardo Dos Santos, Mateus de Oliveira|
 21/08/2017 | 0.14| Intervalos de Qualidade | Adrianne Alves, Mateus de Oliveira|
 22/08/2017 | 0.15| Alternativas e concorrência | Adrianne Alves, Matheus Roberto, Pedro Kelvin |
-26/08/2017 | 1.0| Edição do documento: Inserção do nome | Adrianne Alves |
-15/09/2017 | 1.1| Edição do documento: Escopo | Adrianne Alves |
+26/08/2017 | 1.0| Edição do documento: Revisão Geral | Adrianne Alves |
+
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -177,19 +177,24 @@ Para utilização do produto descrito neste documento, o usuário receberá dado
 ### 7. Intervalos de Qualidade
 #### 7.1. Restrições de Implementação
 
-O sistema será implementado utilizando do framework Rails da linguagem Ruby. E seguindo o modelo arquitetural Model-View-Controller(MVC).
+O sistema deverá possuir uma API para consumir os dados referente à projetos do GitHub.
 
 #### 7.2. Requisitos do Sistema
-O sistema poderá ser acessado por qualquer computador que possua um browser(Mozilla Firefox ou Google Chrome) e acesso a internet, compatível com os sistemas operacionais Linux, Windows ou Mac. E também por meio de um dispositivo móvel através de seu navegador.
+
+O sistema poderá ser acessado por qualquer computador que possua um browser(Mozilla Firefox ou Google Chrome) e acesso à internet, compatível com os sistemas operacionais Linux, Windows ou Mac. Além disso, o mesmo poderá ser utilizado em dispositivos móveis utilizando o navegador.
 
 #### 7.3. Requisitos de _Design_
-O sistema deverá apresentar um visual intuitivo que facilite o acesso em tempo real e seja auto explicativo para o usuário.
+
+O sistema deverá apresentar um visual intuitivo que facilite o acesso em tempo real e seja auto explicativo para o usuário, tornando o uso fluido.
 #### 7.4. Requisitos de Portabilidade
-O sistema será uma aplicação web, podendo ser executado tanto em computadores utilizando navegadores tais como Mozilla Firefox e Google Chrome, quanto em dispositivos móveis através do browser.
+
+O sistema será uma aplicação web, podendo ser executado tanto em computadores utilizando os navegadores Mozilla Firefox e Google Chrome, quanto em dispositivos móveis através do browser disponível.
 #### 7.5. Requisitos de Confiabilidade
+
 O sistema deve se comprometer em não alterar os dados oferecidos pelo GitHub.
 #### 7.6. Requisitos de Privacidade
-O sistema deve garantir que os projetos serão acessados somente pelos gerentes de projeto cadastrados.
+
+O sistema deve garantir que os projetos sejam acessados somente pelos gerentes de projeto cadastrados.
 
 
 
