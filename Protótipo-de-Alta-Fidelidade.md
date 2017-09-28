@@ -5,6 +5,7 @@
 17/09/2017 | 0.0| Protótipo | Daniel Oda , Mateus de Oliveira |
 17/09/2017 | 0.1| Protótipo | Mateus de Oliveira |
 18/09/2017 | 0.2| Protótipo | Daniel Oda |
+26/09/2017 | 1.0| Protótipo | Daniel Oda , Mateus de Oliveira |
 ------------------------------------
 
 1. [Login](#1-login)
@@ -26,7 +27,7 @@
 
 ### 1. Login
 
-![](https://imgur.com/JdPkN2y.png)
+![](https://pbs.twimg.com/media/DK189BpXcAIC6L1.jpg)
 
 ### 2. Dashboard Aba 1
 
