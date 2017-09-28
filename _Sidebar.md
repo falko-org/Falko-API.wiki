@@ -1,7 +1,9 @@
 # Falko
 ![Cronograma Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/log-text.png)
 ***
-
+----------------------------------------------------------------------------------------------------------------
+Acesse a aplicação em: http://188.226.144.13
+----------------------------------------------------------------------------------------------------------------
 # Equipe
 * [Folha de Estilo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Folha-de-Estilo)
 * [Como Usar o Docker](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Como-Usar-o-Docker)
