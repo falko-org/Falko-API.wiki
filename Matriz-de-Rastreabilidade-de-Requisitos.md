@@ -7,7 +7,8 @@ Histórico de Revisão
 | 27/09/2017 | 0.3 | Casos de Uso | Lucas Martins |  
 | 27/09/2017 | 0.4 | Necessidades | Thalisson Barreto |
 | 27/09/2017 | 0.5 | Características | Lucas Martins |  
-| 27/09/2017 | 0.6 | Requisitos | Lucas Martins e Thalisson Barreto |  
+| 27/09/2017 | 0.6 | Requisitos | Lucas Martins e Thalisson Barreto |    
+| 27/09/2017 | 0.7 | Matrizes | Lucas Martins e Thalisson Barreto |  
 
 ***
 
