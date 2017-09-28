@@ -59,24 +59,26 @@ Histórico de Revisão
 
 | ID    | Requisito Funcional |Observação|
 |-------|---------------------|----------|
-| RF 01 | O usuário tem que estar logado para utilizar a aplicação |          |
+| RF 01 | O usuário deve conseguir visualizar seus projetos |          |
 | RF 02 | O usuário pode adicionar um projeto |          |
-|RF 03 | O usuário deve conseguir ver as métricas de um projeto |          |
-|RF 04 | O usuário pode deletar o projeto da aplicação |          |
-|RF 05 | O usuário pode ver quem são os integrantes do seu projeto |          |
-|RF 06 | O usuário pode criar uma sprint |          |
-|RF 07 | O usuário pode revisar uma sprint |          |
-|RF 08 | O usuário pode visualizar as issues do seu projeto |          |
-|RF 09 | O usuário deve pontuar as issues do seu projeto |          |
-|RF 10 | O usuário deve atribuir as issues aos membros do seu projeto |          |
+| RF 03 | O usuário pode planejar uma sprint |          |
+| RF 04 | O usuário pode revisar uma sprint |          |
+| RF 05 | O usuário pode visualizar as issues do seu projeto |          |
+| RF 06 | O usuário pode pontuar as issues do seu projeto |          |
+| RF 07 | O usuário deve alocar trabalho aos membros do projeto |          |
+| RF 08 | O usuário pode criar uma release |          |
+| RF 09 | O usuário deve atribuir as issues aos membros do seu projeto |          |
+| RF 10 | O usuário deve conseguir ver os indicadores de um projeto |          |
+| RF 11 | O usuário pode deletar o projeto da aplicação |          |
+| RF 12 | O usuário pode ver quem são os integrantes do seu projeto |          |
+
 
 
 ## 4.2 - Requisitos Não-Funcionais
 | ID    | Requisito Não-Funcional |
 |-------|-------------------------|
-| RNF 01 | O sistema é spa |
-| RNF 02 | O sistema possui API |
 | RNF 03 | O sistema retira informações da API do github |
+| RNF 03 | O sistema deve manter a segurança das informações dos usuários |
 
 ## 5 - Casos de Uso
 
