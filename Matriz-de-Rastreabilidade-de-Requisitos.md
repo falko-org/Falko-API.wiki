@@ -38,6 +38,7 @@ Histórico de Revisão
 | NE 02 | Gerenciamento de membros do projeto | | |
 | NE 03 | Gerenciamento de Atividades | | |
 | NE 04 | Analise de indicadores | |      |
+| NE 05 | Gerenciamento de Perfil de Usuário | | |
 
 ## 3 - Características
 
@@ -53,6 +54,7 @@ Histórico de Revisão
 |   CA 08  | Obtenção de indicadores de atividades | | |
 |   CA 09  | Obtenção de indicadores do produto | | |
 |   CA 10  | Análise de indicadores | | |
+|   CA 11  | Disponibilização de contas de usuário | | |
 
 ## 4 - Requisitos do sistema
 
@@ -64,14 +66,14 @@ Histórico de Revisão
 | RF 02 | O usuário deve ser capaz de gerenciar um projeto |          |
 | RF 03 | O usuário deve ser capaz de planejar uma sprint |          |
 | RF 04 | O usuário deve ser capaz de revisar uma sprint |          |
-| RF 04 | O usuário deve ser capaz de realizar a retrospectiva de uma sprint |          |
-| RF 05 | O usuário deve ser capaz de visualizar as issues do seu projeto |          |
-| RF 06 | O usuário deve ser capaz de pontuar as issues do seu projeto |          |
-| RF 07 | O usuário deve ser capaz de atribuir issues do seu projeto a um membro da equipe |          |
-| RF 08 | O usuário deve ser capaz de administrar as releases do projeto |          |
+| RF 05 | O usuário deve ser capaz de realizar a retrospectiva de uma sprint |          |
+| RF 06 | O usuário deve ser capaz de visualizar as issues do seu projeto |          |
+| RF 07 | O usuário deve ser capaz de pontuar as issues do seu projeto |          |
+| RF 08 | O usuário deve ser capaz de atribuir issues do seu projeto a um membro da equipe |          |
+| RF 09 | O usuário deve ser capaz de administrar as releases do projeto |          |
 | RF 10 | O usuário deve ser capaz de visualizar os indicadores referentes aos projetos |          |
 | RF 11 | O usuário deve ser capaz de gerenciar integrantes do seu projeto |          |
-| RF 12 | O usuário deve ser capaz de vincular sua conta com o GitHub |          |
+| RF 12 | O usuário deve ser capaz de gerenciar seu perfil de usuário |           |
 
 ## 4.2 - Requisitos Não-Funcionais
 | ID    | Requisito Não-Funcional |
@@ -80,6 +82,8 @@ Histórico de Revisão
 | RNF 02 | As interdependências entre funcionalidades do sistema devem ser evitadas |
 | RNF 03 | O sistema deve manter a segurança das informações dos usuários |
 | RNF 04 | A aplicação deve ser _Open Source_ |
+| RNF 05 | O usuário deve ser capaz de vincular sua conta com o GitHub |
+
 
 ## 5 - Casos de Uso
 
@@ -117,60 +121,65 @@ Histórico de Revisão
 |**NE02**| X |   |
 |**NE03**| X |   |
 |**NE04**|   | X |
+|**NE05**| X |   |
 
 
 
 ### 6.2 - Necessidade X Característica
 
-|        | NE01 | NE02 | NE03 | NE04 |
-|--------|------|------|------|------|
-|**CA01**|  X   |      |      |      |
-|**CA02**|  X   |      |      |      |
-|**CA03**|      |   X  |      |      |
-|**CA04**|      |      |   X  |      |
-|**CA05**|      |      |   X  |      |
-|**CA06**|      |      |   X  |      |
-|**CA07**|      |      |   X  |      |
-|**CA08**|      |      |      |   X  |
-|**CA09**|      |      |      |   X  |
-|**CA10**|      |      |      |   X  |
+|        | NE01 | NE02 | NE03 | NE04 | NE05 |
+|--------|------|------|------|------|------|
+|**CA01**|  X   |      |      |      |      |
+|**CA02**|  X   |      |      |      |      |
+|**CA03**|      |   X  |      |      |      |
+|**CA04**|      |      |   X  |      |      |
+|**CA05**|      |      |   X  |      |      |
+|**CA06**|      |      |   X  |      |      |
+|**CA07**|      |      |   X  |      |      |
+|**CA08**|      |      |      |   X  |      |
+|**CA09**|      |      |      |   X  |      |
+|**CA10**|      |      |      |   X  |      |
+|**CA11**|      |      |      |      |   X  |
 
-### 6.3 - Característica X RF e RNF
+### 6.3 - Característica X Requisitos Funcionais
 
-|        | CA01 | CA02 | CA03 | CA04 | CA05 | CA06 | CA07 | CA08 | CA09 | CA10 |
-|--------|------|------|------|------|------|------|------|------|------|------|
-|**RF01**|      |      |      |      |      |      |      |      |      |      |
-|**RF02**|      |      |      |      |      |      |      |      |      |      |
-|**RF03**|      |      |      |      |      |      |      |      |      |      |
-|**RF04**|      |      |      |      |      |      |      |      |      |      |
-|**RF05**|      |      |      |      |      |      |      |      |      |      |
-|**RNF01**|     |      |      |      |      |      |      |      |      |      |
-|**RNF01**|     |      |      |      |      |      |      |      |      |      |
-|**RNF01**|     |      |      |      |      |      |      |      |      |      |
-|**RNF01**|     |      |      |      |      |      |      |      |      |      |
+|        | CA01 | CA02 | CA03 | CA04 | CA05 | CA06 | CA07 | CA08 | CA09 | CA10 | CA11 |
+|--------|------|------|------|------|------|------|------|------|------|------|------|
+|**RF01**|  X   |      |      |      |      |      |      |      |      |      |      |
+|**RF02**|      |  X   |      |      |      |      |      |      |      |      |      |
+|**RF03**|      |      |      |      |  X   |      |      |      |      |      |      |
+|**RF04**|      |      |      |      |  X   |      |  X   |      |      |      |      |
+|**RF05**|      |      |      |      |  X   |      |  X   |      |      |      |      |
+|**RF06**|      |      |      |      |      |  X   |      |      |      |      |      |
+|**RF07**|      |      |      |      |      |  X   |      |      |      |      |      |
+|**RF08**|      |      |  X   |      |      |  X   |      |      |      |      |      |
+|**RF09**|      |      |      |  X   |      |      |      |      |      |      |      |
+|**RF10**|      |      |      |      |      |      |      |  X   |  X   |  X   |      |
+|**RF11**|      |      |  X   |      |      |      |      |      |      |      |      |
+|**RF12**|      |      |      |      |      |      |      |      |      |      |  X   |
 
 ### 6.4 - RF X Caso de uso
 
-| |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|
-|-|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|-----|
-|**UC01**| | | | | | | | | | | | | | | | |
-|**UC02**| | | | | | | | | | | | | | | | |
-|**UC03**| | | | | | | | | | | | | | | | |
-|**UC04**| | | | | | | | | | | | | | | | |
-|**UC05**| | | | | | | | | | | | | | | | |
-|**UC06**| | | | | | | | | | | | | | | | |
-|**UC07**| | | | | | | | | | | | | | | | |
-|**UC08**| | | | | | | | | | | | | | | | |
-|**UC09**| | | | | | | | | | | | | | | | |
-|**UC10**| | | | | | | | | | | | | | | | |
-|**UC11**| | | | | | | | | | | | | | | | |
-|**UC12**| | | | | | | | | | | | | | | | |
-|**UC13**| | | | | | | | | | | | | | | | |
-|**UC14**| | | | | | | | | | | | | | | | |
-|**UC15**| | | | | | | | | | | | | | | | |
-|**UC16**| | | | | | | | | | | | | | | | |
-|**UC17**| | | | | | | | | | | | | | | | |
-|**UC18**| | | | | | | | | | | | | | | | |
-|**UC19**| | | | | | | | | | | | | | | | |
-|**UC20**| | | | | | | | | | | | | | | | |
-|**UC21**| | | | | | | | | | | | | | | | |
+|   ID   |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|
+|--------|----|----|----|----|----|----|----|----|----|----|----|----|
+|**UC01**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC02**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC03**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC04**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC05**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC06**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC07**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC08**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC09**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC10**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC11**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC12**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC13**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC14**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC15**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC16**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC17**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC18**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC19**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC20**|    |    |    |    |    |    |    |    |    |    |    |    |
+|**UC21**|    |    |    |    |    |    |    |    |    |    |    |    |
