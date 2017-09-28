@@ -138,25 +138,31 @@ O software poderá ser utilizado por meio de navegadores como:
 #### 3.6. Principais necessidades dos usuários ou envolvidos
 #### 3.7. Alternativas e concorrência
 ##### 3.7.1. Jira
-O Jira é um software utilizado para avaliação e planejamento de projetos que utilizam metodologia ágil. Essa aplicação proporciona planejamento de sprints, distribuição de tarefas, discussão do trabalho, visualização em tempo real do desempenho, entre outros. Além disso é um software vastamente utilizado por grandes empresas no cenário mundial. Entretanto, para se adquirir esta aplicação, é pago um valor mensal, proporcional ao tamanho da equipe a utilizá-lo. 
+
+O Jira é um software utilizado para avaliação e planejamento de projetos que utilizam metodologia ágil. Essa aplicação proporciona planejamento de sprints, distribuição de tarefas, discussão do trabalho, visualização em tempo real do desempenho, entre outros. Além disso, é um software vastamente utilizado por grandes empresas no cenário mundial. Entretanto, para se adquirir esta aplicação, é pago um valor mensal, proporcional ao tamanho da equipe a utilizá-lo. 
 
 ##### 3.7.2 Active Collab
-É um software baseado no Jira, com o design quase que idêntico e funcionalidades também. É uma versão mais simplificada, trazendo como principal crítica ao Jira a questão da parte burocrática para utilização prática em projetos(muitas funcionalidades, o que deixa o usuário do produto “perdido”). Também é uma ferramenta paga.
+
+É um software baseado no Jira, com o design e funcionalidades quase idênticas a ele. É uma versão mais simplificada, trazendo como principal crítica ao Jira a parte burocrática para utilização prática em projetos(muitas funcionalidades, o que deixa o usuário do produto “perdido”). Também é uma ferramenta paga.
 
 ##### 3.7.3 ZenHub
+
 É uma ferramenta que visa melhorar o planejamento e desempenho de equipes que utilizam metodologias ágeis. Uma de suas vantagens é que é um software gratuito e se integra diretamente ao GitHub, de maneira simples. Entretanto, o software não possui uma disposição limpa de resultados para que o gerente do projeto possa avaliar o andamento. 
 
 ### 4. Visão Geral do Produto
 #### 4.1. Perspectiva do produto
 
-O sistema terá a função de auxiliar gestores de projetos, que utilizam metodologia ágil, na análise do desempenho das equipes ao longo do desenvolvimento de projetos. O mesmo fornecerá métricas/indicadores a fim de centralizar informações, em um único sistema web, fornecendo dados a respeito dos ganhos e perdas de produtividade, efetividade, qualidade e visibilidade.
+O sistema terá a função de auxiliar gestores, que utilizam metodologia ágil, na análise do desempenho das equipes ao longo do desenvolvimento de projetos. O mesmo fornecerá métricas/indicadores a fim de centralizar informações, em um único sistema web, fornecendo dados a respeito dos ganhos e perdas de produtividade, efetividade, qualidade e visibilidade.
 
 #### 4.2. Resumo dos recursos
+
 | **Benefício para o Cliente** | **Recursos de suporte** |
 | --- | --- |
 | Acompanhamento da produtividade da equipe | Métricas com informações significativas sobre o andamento do projeto.|
 | Velocidade em revisões de sprint | Informações de produtividade da sprint, relatando fragilidades e acertos |
-| Rápida visualização da situação das equipes | Dashboard com principais métricas de todos os projetos de maneira compacta e indicação de riscos |
+| Rápida visualização da situação das equipes | Dashboard com principais métricas de todos os projetos de maneira compacta e indicação de riscos de maneira visual |
+| Rápida resposta à mudanças | Edição de informações básicas sobre sprints e possibilidade de cancelamento e criação de novas sprints |
+| Aprendizado contínuo | Possibilidade de observar os pontos positivos e negativos obtidos com a gestão de cada projeto que já foi finalizado |
 
 ### 5. Recursos do Produto
 
@@ -170,6 +176,7 @@ Para utilização do produto descrito neste documento, o usuário receberá dado
 
 ### 7. Intervalos de Qualidade
 #### 7.1. Restrições de Implementação
+
 O sistema será implementado utilizando do framework Rails da linguagem Ruby. E seguindo o modelo arquitetural Model-View-Controller(MVC).
 
 #### 7.2. Requisitos do Sistema
