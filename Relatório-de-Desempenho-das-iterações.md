@@ -42,43 +42,38 @@
 
 # 3. Desempenho
 
-<p align = "justify"> As secções abaixo foram dividas nas iterações que ocorreram durante o desenvolvimento do projeto <b>Escola X</b>. Há três subtópicos em cada iteração; na parte de <i>Descrição</i>, como o próprio nome já sugere, faz a descrição daquela iteração, com seus propósitos, datas e artefatos com maior valor ao cliente; na parte de <i>Indicadores e Custos</i> há os valores referentes à iteração, as horas referentes aos integrantes e os indicadores de valor agregado; já na parte de <i>Problemas e Aprendizados</i> são apresentados todos os riscos ocorridos, juntamente com seus problemas relacionados além das lições aprendidas pela equipe. </p>
+<p align = "justify"> As secções abaixo foram dividas nas iterações que ocorreram durante o desenvolvimento do projeto <b>Falko</b>. Há três subtópicos em cada iteração; na parte de <i>Descrição</i>, como o próprio nome já sugere, faz a descrição daquela iteração, com seus propósitos, datas e artefatos com maior valor ao cliente; na parte de <i>Indicadores e Custos</i> há os valores referentes à iteração, as horas referentes aos integrantes e os indicadores de valor agregado; já na parte de <i>Problemas e Aprendizados</i> são apresentados todos os riscos ocorridos, juntamente com seus problemas relacionados além das lições aprendidas pela equipe. </p>
 
 ## Iteração 0
 
 ### Descrição
-
-<p align = "justify"> A Iteração 0 teve início no dia <b>07/03/2017</b> e término no dia <b>13/03/2017</b>. O propósito dessa iteração foi o contato inicial das equipes de desenvolvimento e de gerência além da elaboração inicial do planejamento de treinamentos que a equipe de desenvolvimento iria receber ao longo do projeto. <p>
+<p align = "justify"> A Iteração 0 teve início no dia <b>07/08/2017</b> e término no dia <b>13/08/2017</b>. O objetivo dessa iteração foi realizar o primeiro contato entre a equipe de gerência e a equipe de desenvolvimento, além da elaboração inicial do planejamento de treinamentos e a aplicação de alguns.<p>
 
 ### Indicadores e Custos
 
 | Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
-| 44 horas e 37 minutos |21 horas e 10 minutos |
+| 102 horas e 37 minutos | 100 horas e 30 minutos |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 351,90 | R$ 222,62 | R$ 351,90 | 
+| R$ 3.839,20 | R$ 3.759,71 | R$ 3.839,20 | 
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| 129,29 | 0 | 1,58 | 1 |
+| R$ 79,50 | RS 0,00 | 1,021144279 | 1,00 |
 
 ### Análise de Indicadores
 
-Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#6-an%C3%A1lise-tempo-x-or%C3%A7amento), podemos analisar o projeto nessa iteração perante os indicadores obtidos no subtópico acima.
-
-<p align = "justify"> O <i>IDC</i> ficou em <b>1,58</b>, o que significa que o projeto, nessa iteração, teve o custo mais baixo que o planejado. Já o <i>IDP</i> ficou em <b>1</b>, o que significa que o projeto está no prazo correto. </p>
-
-<p align = "justify"> Fazendo a relação dos índices na tabela, podemos ver que, até a iteração descrita, o projeto estava sendo classificado como <i>bom</i>; situação que pode ser vista na prática já que não houveram problemas de custo/tempo e tudo o que fora planejado foi entregue. </p>
+<p align = "justify">Ao final da iteração 0  o IDC ficou em torno de 1,02. Já o IDP ficou em 1,00. Isto significa que o projeto está abaixo do orçamento e cumprindo o prazo planejado.</p>
 
 ![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao1Real.png)
 
 ### Problemas e Aprendizados
 
-* Como foi uma semana de apresentação, não houveram grandes problemas. 
+* Não houve grandes problemas;
+* A equipe se mostrou disciplinada em relação ao cumprimento das atividades planejadas.
 
-* Houve apenas uma pequena modificação na quantidade de horas por semana, pois tanto os times de MDS como de GPP tiveram aumento na quantidade de membros. 
 
 ## Iteração 1
 
