@@ -49,6 +49,12 @@
 ### Descrição
 <p align = "justify"> A Iteração 0 teve início no dia <b>07/08/2017</b> e término no dia <b>13/08/2017</b>. O objetivo dessa iteração foi realizar o primeiro contato entre a equipe de gerência e a equipe de desenvolvimento, além da elaboração inicial do planejamento de treinamentos e a aplicação de alguns.<p>
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-zero-EV-AC-PV.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-zero-SPI-CPI.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-zero-SV-CV.png)
+
 ### Indicadores e Custos
 
 | Tempo Planejado |  Tempo Cumprido  |  
@@ -83,6 +89,12 @@
 
 <p align = "justify">A Iteração 1 teve início no dia 14/08/2017 e término no dia 24/08/2017. O objetivo dessa iteração foi desenvolver uma visão inicial do software, através de entrevistas com o cliente, e elaboração de documentos.<p>
 
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-um-EV-AC-PV.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-um-SPI-CPI.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-um-SV-CV.png)
+
 ### Indicadores e Custos
 
 | Tempo Planejado |  Tempo Cumprido  |  
@@ -116,6 +128,12 @@
 ### Descrição
 
 <p align = "justify"> A Iteração 2 teve início no dia 25/08/2017 e término no dia 12/09/2017. O objetivo dessa iteração foi a elaboração inicial da solução proposta.<p>
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-dois-EV-AC-PV.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-dois-SPI-CPI.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-dois-SV-CV.png)
 
 ### Indicadores e Custos
 
@@ -152,6 +170,12 @@
 ### Descrição
 
 <p align = "justify"> A Iteração 3 teve início no dia 13/09/2017 e término no dia 29/09/2017. O objetivo desta iteração é a elaboração da proposta de solução, de forma a validar a arquitetura.<p>
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-tres-EV-AC-PV.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-tres-SPI-CPI.png)
+
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/interacao-tres-SV-CV.png)
 
 ### Indicadores e Custos
 
