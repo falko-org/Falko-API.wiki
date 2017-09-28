@@ -35,27 +35,27 @@ Histórico de Revisão
 
 | ID | Nome | Necessidade | Solução atual |
 |----|------|-------------|---------------|
-| NE 01 | Gerenciamento de projetos | |   |
-| NE 02 | Gerenciamento de membros do projeto | | |
-| NE 03 | Gerenciamento de Atividades | | |
-| NE 04 | Analise de indicadores | |      |
-| NE 05 | Gerenciamento de Perfil de Usuário | | |
+| NE 01 | Gerenciamento de projetos | Disponibilizar os projetos gerenciados pelo usuário para realizar sua gerencia | Procurar manualmente todos os projetos que o usuário gerencia |
+| NE 02 | Gerenciamento de membros do projeto | Saber quais membros estão em quais projetos e alocar tarefas para eles | não se aplica |
+| NE 03 | Gerenciamento de Atividades | Criar sprints e releases além de gerencia-las e administrar issues do projeto| Não se aplica |
+| NE 04 | Analise de indicadores | Analisar métricas do produto, das releases, das sprints, da issues e do projeto em geral | Buscar a informação de várias fontes diferentes utilizando mais de uma aplicação para tal finalidade |
+| NE 05 | Gerenciamento de Perfil de Usuário | Criar uma conta que possibilita inicializar projetos | não se aplica |
 
 ## 3 - Características
 
 | ID       | Nome | Característica |
 |----------|------|----------------|
-|   CA 01  | Gerenciamento vários projetos | | |
-|   CA 02  | Administração de projeto | | |
-|   CA 03  | Administração da equipe | | |
-|   CA 04  | Gerenciamento de releases | | |
-|   CA 05  | Gerenciamento de sprints | | |
-|   CA 06  | Gerenciamento de issues | | |
-|   CA 07  | Feedback de atividades | | |
-|   CA 08  | Obtenção de indicadores de atividades | | |
-|   CA 09  | Obtenção de indicadores do produto | | |
-|   CA 10  | Análise de indicadores | | |
-|   CA 11  | Disponibilização de contas de usuário | | |
+|   CA 01  | Gerenciamento vários projetos | O sistema deve disponibilizar a possibilidade de um usuário inserir vários projetos para realizar a gerência |
+|   CA 02  | Administração de projeto | O sistema deve disponibilizar a possibilidade de se administrar um projeto alocando recursos, definindo escopo e tempo |
+|   CA 03  | Administração da equipe | O sistema deve disponibilizar ao usuário a possibilidade de gerenciar a equipe participante do projeto |
+|   CA 04  | Gerenciamento de releases | O sistema deve disponibilizar ao usuário a criação, edição e o fechamento de releases |
+|   CA 05  | Gerenciamento de sprints |O sistema deve disponibilizar ao usuário a criação, edição e o fechamento de uma sprint |
+|   CA 06  | Gerenciamento de issues | O sistema deve disponibilizar ao usuário a alocação de issues para os membros da equipe |
+|   CA 07  | Feedback de atividades | O sistema deve disponibilizar ao usuário um retorno sobre o andamento das atividades delegadas ao time |
+|   CA 08  | Obtenção de indicadores de atividades | O sistema deve disponibilizar ao usuário todas as métricas do projeto que o interessem |
+|   CA 09  | Obtenção de indicadores do produto | O sistema deve buscar na API do github dados que servirão de indicares para o produto compondo as métricas |
+|   CA 10  | Análise de indicadores | O sistema deve disponibilizar indicares compostos por informações para os usuários e deve apresentar análises sobre eles |
+|   CA 11  | Disponibilização de contas de usuário | O sistema deve disponibilizar ao usuário seu perfil onde o mesmo poderá criar projetos e fazer alterações nos seus dados e em dados relativos a seus projetos |
 
 ## 4 - Requisitos do sistema
 
