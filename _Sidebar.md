@@ -31,10 +31,9 @@
   * [Registro de riscos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Registro-dos-Riscos)
 * [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 * [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-da-Qualidade)
-  * [[Relatório de Métricas]]
 * [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos)
-  * [[Registro de Custos]]()
-  * [[Relatório de Desempenho das Iterações]]()
+  * [[Registro de Custos]]
+  * [[Relatório de Desempenho das Iterações]]
 
 ## Artefatos de Desenvolvimento
 
