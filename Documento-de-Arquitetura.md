@@ -47,28 +47,34 @@ Dessa forma, será exposta aqui toda a lógica de construção da plataforma, ab
 
 ### 2. Representação da Arquitetura
 
-A arquitetura aqui exposta abrange dois diferente ambiente a serem desenvolvidos para a plataforma Falko, isto é, o ambiente de controle de dados e negócios que é denominado API e o ambiente para interação com o usuário, caracterizado como frontend da aplicação.
+A arquitetura aqui exposta abrange dois diferentes ambientes a serem desenvolvidos para a plataforma Falko, isto é, o ambiente de controle de dados e negócios que é denominado API e o ambiente para interação com o usuário, caracterizado como frontend da aplicação.
 
-Em relação à API será utilizado o framework Rails, que se baseia no modelo ou padrão arquitetural MVC, o mesmo consiste em 3 camadas: Model, View e Controller. A função principal da API será resguardar as informações mais relevantes e suas devidas regras de negócio, dessa forma, ao receber alguma requisição de dados por parte de aplicações exteriores, nesse caso a View, ela irá repassar os dados.
+Em relação à API será utilizado o framework Rails , que se baseia no modelo ou padrão arquitetural MVC, ele consiste em 3 camadas: Model, View e Controller (fig 1). A função principal da API será resguardar as informações mais relevantes e suas devidas regras de negócio, dessa forma, ao receber alguma requisição de dados por parte de aplicações exteriores, nesse caso a View, ela irá repassar os dados.
 
-Em termos de frontend será utilizado o framework em javascript Vue, pois a mesma mostra ser uma ferramenta muito eficiente para o desenvolvimento de Single-Page Applications. 
+Em termos de frontend será utilizado o framework em javascript Vue, uma ferramenta eficiente para o desenvolvimento de Single-Page Applications. Nesse sentido, vue Js proporciona o desenvolvimento de componentes reativos, ou seja, pedaços de códigos reaproveitáveis formados por marcação, estilo e comportamento. Dessa forma, obtém-se maior facilidade para conectar elementos, como por exemplo, de html e javascript, na aplicação falko desempenhará o papel de unir a view à model, conforme apresentado na fig.2.
 
+Fig 1 
 ![](https://camo.githubusercontent.com/fb8ea46e4e1101ac6e4d38fce8207b88c130d7b5/687474703a2f2f696d616765736861636b2e636f6d2f612f696d673932332f313832382f4d57764461782e706e67)
 
-Para um melhor entendimento as camadas estão explicitadas a seguir:
+Fig 2
 
-#### 2.1 Model: 
+Para um melhor entendimento as camadas do MVC estão explicitadas a seguir:
+
+#### 2.1 Model 
+
 A partir de informações abstraídas do mundo real, a model é responsável pela representação e validação dos dados.
-#### 2.2 View:
+#### 2.2 View
+
 Interface responsável pela interação com o usuário, renderizando páginas, gráficos, informações, etc. Não possui o processamento lógico de dados.
-#### 2.3 Controller:
+#### 2.3 Controller
+
 Será a responsável por receber as requisições e interpretá-las, controlando a comunicação e os dados que serão fornecidos pela model para a view.
 
 ### 3. Restrições e Metas Arquiteturais
 
-A aplicação Falko terá como base de sua arquitetura a utilização do framework Rails, que é baseado na linguagem de programação Ruby. Tal framework proporciona uma melhor manipulação e organização do projeto em termos de arquitetura de software. O banco de dados utilizado será o MySQL, para o armazenamento de dados dos usuários e demais informações para o Falko, o que faz o acesso a internet obrigatório para o uso da aplicação.
+A aplicação Falko terá como base de sua arquitetura a utilização do framework Rails, que é baseado na linguagem de programação Ruby. Tal framework proporciona uma melhor manipulação e organização do projeto em termos de arquitetura de software. O banco de dados utilizado será o MySQL, para o armazenamento de dados dos usuários e demais informações a serem utilizada pelo Falko, o que faz o acesso a internet obrigatório para o uso da aplicação.
 
-A utilização do modelo MVC que o framework Rails proporciona muitos benefícios. Além de manter integração entre os arquivos do projeto, facilitar a manutenção no código, como por exemplo a inclusão de novas funções, mantendo a padronização da estrutura do projeto.
+A utilização do modelo MVC que o framework Rails utiliza proporciona muitos benefícios. Isso por que mantém a integração entre os arquivos do projeto, facilitar a manutenção no código, como por exemplo a inclusão de novas funções, mantendo a padronização da estrutura do projeto.
 
 ### 4. Visão de Casos de Uso
 #### 4.1. Atores
