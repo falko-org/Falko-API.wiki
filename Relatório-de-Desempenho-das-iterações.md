@@ -67,7 +67,7 @@
 
 <p align = "justify">Ao final da iteração 0  o IDC ficou em torno de 1,02. Já o IDP ficou em 1,00. Isto significa que o projeto está abaixo do orçamento e cumprindo o prazo planejado.</p>
 
-![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao1Real.png)
+![Iteração 0](https://imgur.com/qsBD7RN)
 
 ### Problemas e Aprendizados
 
@@ -100,7 +100,7 @@
 <p align = "justify"> Ao final da iteração 1 o IDC ficou em torno de 0,96. Já o IDP ficou em 0,99. Isto significa que o projeto está acima do orçamento e atrasado no planejamento.</p>
 
 
-![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao2.png)
+![Iteração 1](https://imgur.com/SyYaizN)
 
 ### Problemas e Aprendizados
 
@@ -130,13 +130,11 @@
 
 ### Análise de Indicadores
 
-<p align = "justify"> Diferente das iterações anteriores, a iteração 2 foi aquele que teve os piores índices. O <i>IDC</i> ficou em <b>0,87</b>, o que significa que o projeto teve o custo mais alto que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,88</b> novamente, o que significa que o projeto ainda está em atraso. </p>
-
 <p align="justify">O índice de desempenho de custos nesta iteração subiu, o que denota mostra que o grupo quitou a dívida anterior, fazendo mais trabalho em menos tempo. Porém o índice ainda está inferior à 1, portanto, no geral, a equipe continua acima do orçamento planejado.</p> 
 
 <p align="justify">Apesar de quitar as dívidas da iteração anterior, a equipe tornou a gerar dívidas, portanto o índice de Desempenho de Prazos desceu, denotando o atraso no cronograma.</p>
  
-![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao3.png)
+![Iteração 2](https://imgur.com/SyYaizN)
 
 ### Problemas e Aprendizados
 
@@ -168,7 +166,7 @@
 
 <p align = "justify">Tanto o índice IDC quanto o IDP caíram, denotando um atraso no cronograma, com um custo acima do planejado. Além disso, o grupo deixou algumas dívidas técnicas, o que fez o valor agregado cair.</p>
 
-![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao1.png)
+![Iteração 3](https://imgur.com/SyYaizN)
 
 ### Problemas e Aprendizados
 
