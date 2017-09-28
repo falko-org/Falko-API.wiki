@@ -65,7 +65,7 @@
 
 ### Análise de Indicadores
 
-<p align = "justify">Ao final da iteração 0  o IDC ficou em torno de 1,02. Já o IDP ficou em 1,00. Isto significa que o projeto está abaixo do orçamento e cumprindo o prazo planejado.</p>
+<p align = "justify">Ao final da iteração 0  o IDC ficou em torno de 1,02. Já o IDP ficou em 1,00. Isto significa que o projeto está abaixo do orçamento e cumprindo o prazo planejado. Como tudo que foi planejado foi entregue, as retas PV e EV coincidem.</p>
 
 
 ![Iteração 0](https://i.imgur.com/qsBD7RN.png)
