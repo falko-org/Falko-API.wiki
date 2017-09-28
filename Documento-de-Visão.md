@@ -45,6 +45,7 @@ A aplicação ofertada tem como objetivo apresentar as métricas estabelecidas, 
 #### 1.3. Referências Bibliográficas
 
 FILHO, Dairton Luiz Bassi. Experiências com desenvolvimento ágil. Dissertação (Dissertação em ciências) – USP. São Paulo. 2008.
+
 Template do documento. Disponível em : :https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm .  Acesso em : 18 de agosto de 2017.
 
 #### 1.4. Visão Geral
