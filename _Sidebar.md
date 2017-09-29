@@ -50,4 +50,4 @@
 
 * [Postmortem](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Postmortem)
 * [Release Notes](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/releases/tagv0.1)
-* [Apresentação]()
+* [Apresentação](https://docs.google.com/presentation/d/1588qXuRl0IlIgz-DMYmiDPaRfFpQ74FpzOZ6FZizgP4/edit?usp=sharing)
