@@ -12,7 +12,6 @@ Esse documento tem o propósito de deixar registrado os sucessos e os problemas 
 
 * Falta de experiência com GCS;
 * Atrasos nas entregas de alguns artefatos;
-* Falta de métricas;
 
 ## Melhorias pra R2
 
