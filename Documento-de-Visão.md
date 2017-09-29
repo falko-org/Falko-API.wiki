@@ -169,7 +169,7 @@ O sistema terá a função de auxiliar gestores, que utilizam metodologia ágil,
 
 * Visualizar todos os projetos, em andamento e concluídos;
 * Pesquisar projeto, dentre os cadastrados;
-* Integrar os dados do github, do usuário, no sistema;
+* Integrar os dados do github;
 * Planejar uma sprint;
 * Editar tempo de duração de uma sprint;
 * Cancelar uma sprint com justificativa;
