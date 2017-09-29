@@ -2,7 +2,7 @@ Na grande maioria das metodologias, o cronograma é um artefato de atualização
 
 # Versões 
 
-## Versão 3.0
+## Versão 4.0
 
 Data de Elaboração: 22/09
 
