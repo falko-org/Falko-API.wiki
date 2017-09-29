@@ -49,5 +49,5 @@
 ## Encerramento
 
 * [[Postmortem]]
-* [[_Release Notes_]]()
-* [[Apresentação]]()
+* [[_Release Notes_]]
+* [[Apresentação]]
