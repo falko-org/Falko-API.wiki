@@ -141,6 +141,8 @@ Lista de artefatos que devem ser entregues ao longo do projeto, com suas datas d
 | Leonardo dos Santos Silva Barreiros | MDS |
 | Mateus de Oliveira Barbosa | MDS |
 | Matheus Roberto Alves da Silva | MDS |
+| Pedro Kelvin de Castro M Batista | MDS |
+| Vinícius de Castro Cantuária | MDS |
 
 ### Processo de desenvolvimento 
 
