@@ -13,7 +13,7 @@ O projeto utiliza-se dos frameworks Ruby on Rails API (BackEnd) e Vue.js (FrontE
 </div>
 
 ## Repositório
-Este repositório é destinado apenas ao Front-End da aplicação. Para mais informações visite nossa [Wiki Oficial](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki).
+Este repositório é destinado apenas ao Back-End da aplicação. Para visualizar o front-end da aplicação visite nosso [Segundo Repositório](https://github.com/fga-gpp-mds/Falko-2017.2-frontend/wiki).
 
 ## Equipe de Gerenciamento
 
