@@ -1,3 +1,9 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+--------- | ------ | ------- | -------
+03/10/2017 | 0.1| Criação do documento | Pedro Kelvin |
+
 ### 1.Introdução
 
 #### 1.1.Finalidade
