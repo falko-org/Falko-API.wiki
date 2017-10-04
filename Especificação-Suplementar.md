@@ -54,23 +54,5 @@ O sistema estará disponível a todo o momento para que o usuário posso utiliz�
 
 #### 7.1
 
-### 8.Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
-
-### 9.Componentes Comprados
-
-### 10.Interfaces
-
-#### 10.1.Interfaces de Usuário
-
-#### 10.2.Interfaces de Hardware
-
-#### 10.3.Interfaces de Software
-
-#### 10.4.Interfaces de Comunicações
-
-### 11.Requisitos de Licenciamento
-
-### 12.Observações Legais, de Direitos Autorais etc
-
-### 13.Padrões Aplicáveis
+### 8.Componentes Comprados
 
