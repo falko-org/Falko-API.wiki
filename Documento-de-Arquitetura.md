@@ -25,7 +25,7 @@
 19/09/2017 | 1.4| Descrição caso de uso Login | Matheus Roberto |
 19/09/2017 | 1.5| Atualização do diagrama UC | Leonardo Dos Santos |
 28/09/2017 | 2.0| Revisão Geral | Adrianne Alves |
-04/10/2017 | 2.1| Correção do banco de dados e do tópico 5.2.1 | Matheus Roberto |
+04/10/2017 | 2.1| Correção da descrição do banco de dados e do tópico 5.2.1 | Matheus Roberto |
 
 ------------------------------------
 
