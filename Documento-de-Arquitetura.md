@@ -25,6 +25,8 @@
 19/09/2017 | 1.4| Descrição caso de uso Login | Matheus Roberto |
 19/09/2017 | 1.5| Atualização do diagrama UC | Leonardo Dos Santos |
 28/09/2017 | 2.0| Revisão Geral | Adrianne Alves |
+04/10/2017 | 2.1| Correção do banco de dados e do tópico 5.2.1 | Matheus Roberto |
+
 ------------------------------------
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -76,7 +78,7 @@ Será a responsável por receber as requisições e interpretá-las, controlando
 
 ### 3. Restrições e Metas Arquiteturais
 
-A aplicação Falko terá como base de sua arquitetura a utilização do framework Rails, que é baseado na linguagem de programação Ruby. Tal framework proporciona uma melhor manipulação e organização do projeto em termos de arquitetura de software. O banco de dados utilizado será o MySQL, para o armazenamento de dados dos usuários e demais informações a serem utilizada pelo Falko, o que faz o acesso à internet obrigatório para o uso da aplicação.
+A aplicação Falko terá como base de sua arquitetura a utilização do framework Rails, que é baseado na linguagem de programação Ruby. Tal framework proporciona uma melhor manipulação e organização do projeto em termos de arquitetura de software. O banco de dados utilizado será o PostgreeSQL, para o armazenamento de dados dos usuários e demais informações a serem utilizada pelo Falko, o que faz o acesso à internet obrigatório para o uso da aplicação.
 
 A utilização do modelo MVC que o framework Rails utiliza proporciona muitos benefícios. Isso por que mantém a integração entre os arquivos do projeto e facilita a manutenção no código, como por exemplo a inclusão de novas funções, mantendo a padronização da estrutura do projeto.
 
@@ -199,7 +201,7 @@ Test: Haverá três divisões de validação do projeto: da model, view e da con
 
 #### 5.2.1. View(Visão)
 
-A importância desse pacote advém da sua relação direta com o usuário do sistema, isso porque inclui toda a parte visual do mesmo. Em termos de arquitetura, o sistema utilizará o rails que utiliza arquivos com extensão .html.derb, responsáveis por definir a forma como os dados serão expostos.
+A importância desse pacote advém da sua relação direta com o usuário do sistema, isso porque inclui toda a parte visual do mesmo. Em termos de arquitetura, o sistema utilizará o vue que utiliza arquivos com extensão .js, responsáveis por definir a forma como os dados serão expostos.
 
 #### 5.2.2 Model(Modelo)
 
