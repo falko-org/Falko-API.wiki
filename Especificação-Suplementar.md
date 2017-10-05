@@ -4,6 +4,7 @@
 --------- | ------ | ------- | -------
 03/10/2017 | 0.1| Criação do documento | Pedro Kelvin |
 03/10/2017 | 0.2| Iniciando Introdução, Confiabilidade e Usabilidade | Pedro Kelvin |
+04/10/2017 | 0.3| Restrição de Design e Alterabilidade | Pedro Kelvin |
 
 
 ### 1.Introdução
