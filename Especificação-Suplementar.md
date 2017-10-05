@@ -42,6 +42,10 @@ O usuário apenas irá precisar de um navegador web de sua preferência e saber 
 
 O sistema estará disponível a todo o momento para que o usuário posso utilizá-lo, ou seja, durante 24 horas por dia e os 7 dias da semana o usuário poderá ter acesso ao sistema.
 
+#### 4.2 Alterabilidade
+
+O sistema não poderá alterar os dados obtidos do Github no caso de uso Integrar Github. Ou seja, esses dados recebidos pelo sistema só poderão ser lidos e jamais alterados.
+
 ### 5.Desempenho
 
 #### 5.1
@@ -52,7 +56,10 @@ O sistema estará disponível a todo o momento para que o usuário posso utiliz�
 
 ### 7.Restrições de Design
 
-#### 7.1
+#### 7.1 Linguagem de programação
+
+Será utilizada a linguagem de programação JavaScript, com o framework Veu.js para fazer todo o design do sistema.
 
 ### 8.Componentes Comprados
 
+#### 8.1
