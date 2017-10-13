@@ -2,12 +2,28 @@
 ![Cronograma Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/log-text.png)
 ***
 
-## [Acesse a **prévia** da aplicação](http://95.85.8.80:8080)
+## [Acesse a **prévia** da aplicação]()
 ----------------------------------------------------------------------------------------------------------------
 
 # Equipe
 * [Folha de Estilo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Folha-de-Estilo)
 * [Como Usar o Docker](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Como-Usar-o-Docker)
+
+# Release 02
+* <b>[Product Backlog]()</b>
+* <b>[Quadro Kanban]()</b>
+
+## Sprint 0
+* [Planejamento]()
+* [Resultados]()
+
+## Sprint 1
+* [Planejamento]()
+* [Resultados]()
+
+## Sprint 2
+* [Planejamento]()
+* [Resultados]()
 
 # Release 01
 
