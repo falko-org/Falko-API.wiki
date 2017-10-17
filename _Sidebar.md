@@ -10,8 +10,9 @@
 * [Como Usar o Docker](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Como-Usar-o-Docker)
 
 # Release 02
-* <b>[Product Backlog]()</b>
-* <b>[Quadro Kanban]()</b>
+* <b>[Product Backlog](https://docs.google.com/spreadsheets/d/1IT8gE3Op9Y-WcnAqs9WSQBBKurb687iUQyJg-dYlw2o/edit#gid=737357737)</b>
+* <b>[Quadro Kanban](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki#boards?repos=99947708)</b>
+* <b>[Priorização das Histórias]()</b>
 
 ## Sprint 0
 * [Planejamento]()
