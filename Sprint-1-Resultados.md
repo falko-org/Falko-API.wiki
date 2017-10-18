@@ -47,3 +47,12 @@
 * Mudar dia do fim da sprint para segunda a noite
 * Tentar parear presencialmente fora da faculdade (se der)
 
+# Quadro de conhecimento
+
+## Antes da sprint 1
+
+![quadro de conhecimento antes](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/quadro_sprint1_inicio.png)
+
+## Depois da sprint 1
+
+![quadro de conhecimento antes](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/quadro_sprint1_fim.png)
