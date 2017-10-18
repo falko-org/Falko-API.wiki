@@ -15,9 +15,10 @@
     2.3. [Como melhorar?](#23-como-melhorar)
 
       2.3.1. [Must Have](#231-must-have)
+
       2.3.2. [Nice To Have](#232-nice-to-have)
 
-3. [Revisão](#3-relato-do-scrum-master)
+3. [Relato do Scrum Master](#3-relato-do-scrum-master)
 
 4. [Quadro de Conhecimento](#4-quadro-de-conhecimento)
 
