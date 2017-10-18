@@ -1,26 +1,25 @@
-# Planejamento da Sprint 1
+# Planejamento da Sprint 2
 
-**Data de Início:** 07/10/17
+**Data de Início:** 14/10/17
 
-**Data de Término:** 13/10/17
+**Data de Término:** 20/10/17
 
 **Total de Pontos Planejados:** ?
 
 ## Introdução
-O objetivo desta sprint foi, quanto à equipe, dispersar o conhecimento da aplicação em seus dois âmbitos (back e front-end), portanto cada pareamento ficou responsável por finalizar suas histórias nestes dois campos.
 
-Devido à isto, a definição de um parâmetro para os Story Points foi prejudicada, e portanto a equipe utilizou a pontuação de histórias seguindo numerações de roupas (PP, P, M, G e GG). 
+### Mudanças Realizadas
+
 
 ## Papéis Scrum
 
-**Scrum Master:** Matheus Bernardo
+**Scrum Master:** Matheus Richard
 
-**Product Owner:** Matheus Richard
+**Product Owner:** Álax Alves
 
 ## Histórias Alocadas para a Sprint
 
 ![Historias Escolhidas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/ussprint1.png)
-
 
 ## US01
 
