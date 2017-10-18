@@ -2,29 +2,28 @@
 
 1. [Revisão](#1-revisão)
 
-    1.1. [O que foi feito?]()
+    1.1. [O que foi feito?](#11-o-que-foi-feito)
 
-    1.2. [O que não foi feito e por que não foi feito?]()
+    1.2. [O que não foi feito e por que não foi feito?](#12-o-n%C3%A3o-foi-feito-e-por-que-n%C3%A3o-foi-feito)
 
 2. [Retrospectiva](#2-retrospectiva)
   
-    2.1. [O que deu certo?]()
+    2.1. [O que deu certo?](#21-o-que-deu-certo)
 
-    2.2. [O que deu errado?]()
+    2.2. [O que deu errado?](#22-o-que-deu-errado)
 
-    2.3. [Como melhorar?]()
+    2.3. [Como melhorar?](#23-como-melhorar)
 
-        2.3.1. [Must Have]()
+      2.3.1. [Must Have](#231-must-have)
+      2.3.2. [Nice To Have](#232-nice-to-have)
 
-        2.3.2. [Nice To Have]()
+3. [Revisão](#3-relato-do-scrum-master)
 
-3. [Revisão](#1-relato-do-scrum-master)
+4. [Quadro de Conhecimento](#4-quadro-de-conhecimento)
 
-4. [Quadro de Conhecimento](#1-relato-do-scrum-master)
+    4.1. [Antes da Sprint 1](#41-antes-da-sprint-1)
 
-    4.1. [Antes da Sprint 1]()
-
-    4.2. [Depois da Sprint 1]()
+    4.2. [Depois da Sprint 1](#42-depois-da-sprint-1)
 
 ---
 
