@@ -21,7 +21,7 @@
    - Histórias técnicas não concluídas
    - Falta de tempo
 
-# Restrospectiva
+# Retrospectiva
 
 ## O que deu certo?  
 
