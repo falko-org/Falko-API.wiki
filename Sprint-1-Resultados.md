@@ -13,10 +13,10 @@
  * US14
    - Desenvolvimento  tardio
    - Problemas com ambient
- * US10 (front)
-   - Começou tardio
+ * US10 (Front-End)
+   - Começou tardiamente
    - Backend tomou bastante tempo
- * US09 (front)
+ * US09 (Front-End)
    - Inexperiência com rails API
    - Histórias técnicas não concluídas
    - Falta de tempo
@@ -25,7 +25,7 @@
 
 ## O que deu certo?  
 
-* Time cumpriu com os standups
+* Time cumpriu com os stand-ups
 * Pareamentos efetivos  
 
 ## O que deu errado? 
@@ -33,19 +33,28 @@
 * Desnível do conhecimento entre o time                                  
 * Dependência do time de MDS com GPP                                  
 * Alguns pareamentos não aconteceram                                 
-* Problemas com ambiente( internet, hangouts )                                
+* Problemas técnicos (internet, hangouts)                                
 * Desenvolvimento tardio                                 
-* O fim de semana não foi bem aproveitado para o desenvolvimento |
+  * O fim de semana não foi bem aproveitado para o desenvolvimento
+* Um dos membros da equipe lesionado
 
 ## Como melhorar?
-
+### Must Have
 * Formalizar os horários de pareamento
-* Reunião de desenvolvimento no sábado ( sprint 2 e sprint 3 para sentir mudanca)
-* Treinamentos nas tecnologias (alax do docker)
+* Adicionar uma reunião de desenvolvimento no sábado
+* Treinamentos de tecnologias
 * Melhorar alocação dos pares 
-* Melhorar a atuação do scrum master 
-* Mudar dia do fim da sprint para segunda a noite
+* Melhorar a atuação do Scrum Master 
+
+### Nice To Have
 * Tentar parear presencialmente fora da faculdade (se der)
+
+# Relato do Scrum Master
+Nesta sprint muitas dívidas foram deixadas. As histórias, em sua maioria, foram apenas parcialmente completas. Isso se deu pelo fato do desnivelamento da equipe em geral. A dependência da equipe de MDS em soma à equipe de GPP que não tinha conhecimento completo dos dois âmbitos da aplicação (back e front-end) acabaram atrasando o desenvolvimento. Além disso, o final de semana foi inutilizado para a produção de código. 
+
+A equipe havia decidido que cada história seria completa (back e front-end), e não em duas histórias diferentes. Sabíamos que isto geraria um _overhead_ inicial, pois as histórias levariam muito tempo para serem concluídas, como pôde-se observar nesta sprint. Entretanto, o grupo ainda acredita que seja a melhor abordagem, pois ajuda a melhorar a disseminação do conhecimento da aplicação em sua totalidade. 
+
+Para a próxima sprint espera-se que os débitos sejam quitados, com o amadurecimento da equipe. Ademais, uma nova reunião no primeiro dia da sprint (sábado) será estabelecida, e os pareamentos serão alocados de forma a colaborar com estas atividades. 
 
 # Quadro de conhecimento
 
