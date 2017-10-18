@@ -1,7 +1,10 @@
 # Planejamento da Sprint 1
-**Data de Início: *07/10/17*
-**Data de Término: *13/10/17*
-**Total de Pontos Planejados: *?*
+
+**Data de Início:** 07/10/17
+
+**Data de Término:** 13/10/17
+
+**Total de Pontos Planejados:** ?
 
 ## Introdução
 O objetivo desta sprint foi, quanto à equipe, dispersar o conhecimento da aplicação em seus dois âmbitos (back e front-end), portanto cada pareamento ficou responsável por finalizar suas histórias nestes dois campos.
@@ -9,7 +12,9 @@ O objetivo desta sprint foi, quanto à equipe, dispersar o conhecimento da aplic
 Devido à isto, a definição de um parâmetro para os Story Points foi prejudicada, e portanto a equipe utilizou a pontuação de histórias seguindo numerações de roupas (PP, P, M, G e GG). 
 
 ## Papéis Scrum
+
 **Scrum Master:** Matheus Bernardo
+
 **Product Owner:** Matheus Richard
 
 ## Histórias Alocadas para a Sprint
