@@ -8,23 +8,23 @@
 
 2. [Retrospectiva](#2-retrospectiva)
   
-  2.1. [O que deu certo?]()
+    2.1. [O que deu certo?]()
 
-  2.2. [O que deu errado?]()
+    2.2. [O que deu errado?]()
 
-  2.3. [Como melhorar?]()
+    2.3. [Como melhorar?]()
 
-    2.3.1. [Must Have]()
+        2.3.1. [Must Have]()
 
-    2.3.2. [Nice To Have]()
+        2.3.2. [Nice To Have]()
 
 3. [Revisão](#1-relato-do-scrum-master)
 
 4. [Quadro de Conhecimento](#1-relato-do-scrum-master)
 
-  4.1. [Antes da Sprint 1]()
+    4.1. [Antes da Sprint 1]()
 
-  4.2. [Depois da Sprint 1]()
+    4.2. [Depois da Sprint 1]()
 
 ---
 
