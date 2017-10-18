@@ -19,8 +19,8 @@
 * [Resultados]()
 
 ## Sprint 1
-* [Planejamento]()
-* [Resultados]()
+* [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-1-Planejamento)
+* [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-1-Resultados)
 
 ## Sprint 2
 * [Planejamento]()
