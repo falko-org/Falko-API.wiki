@@ -13,3 +13,5 @@ Este documento tem por finalidade expor o esquema de cores utilizado na aplicaç
 **Ash Grey**: #AEC3B0 (RGB: 174, 195, 176)
 
 **White**: #FFFFFF (RGB: 255, 255, 255)
+
+Acesse [este link](https://coolors.co/01161e-124559-598392-aec3b0-ffffff) para acessar este esquema de cores e conseguir mais _shades_.
