@@ -4,12 +4,12 @@ Este documento tem por finalidade expor o esquema de cores utilizado na aplicaç
 # Esquema de Cores
 ![Cronograma Versão 4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/colors.png)
 
-**Rich Black**: #01161E
+**Rich Black**: #01161E (RGB: 1, 22, 30)
 
-**Midniht Green (Eagle Green)**: #124559
+**Midniht Green (Eagle Green)**: #124559 (RGB: 18, 69, 89)
 
-**Steel Teal**: #598392
+**Steel Teal**: #598392 (RGB: 89, 131, 146)
 
-**Ash Grey**: #AEC3B0
+**Ash Grey**: #AEC3B0 (RGB: 174, 195, 176)
 
-**White**: #FFFFFF
+**White**: #FFFFFF (RGB: 255, 255, 255)
