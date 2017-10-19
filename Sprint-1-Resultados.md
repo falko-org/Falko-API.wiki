@@ -1,74 +1,112 @@
-# Revisão
+# Sumário
 
-## O que foi feito?
+1. [Revisão](#1-revisão)
+
+    1.1. [O que foi feito?](#11-o-que-foi-feito)
+
+    1.2. [O que não foi feito e por que não foi feito?](#12-o-n%C3%A3o-foi-feito-e-por-que-n%C3%A3o-foi-feito)
+
+2. [Retrospectiva](#2-retrospectiva)
+  
+    2.1. [O que deu certo?](#21-o-que-deu-certo)
+
+    2.2. [O que deu errado?](#22-o-que-deu-errado)
+
+    2.3. [Como melhorar?](#23-como-melhorar)
+
+      2.3.1. [Must Have](#231-must-have)
+
+      2.3.2. [Nice To Have](#232-nice-to-have)
+
+3. [Relato do Scrum Master](#3-relato-do-scrum-master)
+
+4. [Métricas](#4-metricas)
+
+    4.1. [Antes da Sprint 1](#41-antes-da-sprint-1)
+
+    4.2. [Depois da Sprint 1](#42-depois-da-sprint-1)
+
+---
+
+# 1. Revisão
+
+## 1.1 O que foi feito?
  * US10 (Backend)
  * US09 (Backend)
  * US01 (Completo)
 
-## O não foi feito e por que não foi feito?
+## 1.2. O não foi feito e por que não foi feito?
 
  * US03
    - Desenvolvimento começou tardio
    - Teve problemas com CORS
  * US14
    - Desenvolvimento  tardio
-   - Problemas com ambient
- * US10 (front)
-   - Começou tardio
+   - Problemas com ambiente
+ * US10 (Front-End)
+   - Desenvolvimento  tardio
    - Backend tomou bastante tempo
- * US09 (front)
+ * US09 (Front-End)
    - Inexperiência com rails API
    - Histórias técnicas não concluídas
    - Falta de tempo
 
-# Retrospectiva
+# 2. Retrospectiva
 
-## O que deu certo?  
+## 2.1. O que deu certo?  
 
-* Time cumpriu com os standups
+* Time cumpriu com os stand-ups
 * Pareamentos efetivos  
 
-## O que deu errado? 
+## 2.2. O que deu errado? 
 
 * Desnível do conhecimento entre o time                                  
 * Dependência do time de MDS com GPP                                  
 * Alguns pareamentos não aconteceram                                 
-* Problemas com ambiente( internet, hangouts )                                
+* Problemas técnicos (internet, hangouts)                                
 * Desenvolvimento tardio                                 
-* O fim de semana não foi bem aproveitado para o desenvolvimento |
+  * O fim de semana não foi bem aproveitado para o desenvolvimento
+* Um dos membros da equipe lesionado
 
-## Como melhorar?
-
+## 2.3. Como melhorar?
+### 2.3.1. Must Have
 * Formalizar os horários de pareamento
-* Reunião de desenvolvimento no sábado ( sprint 2 e sprint 3 para sentir mudanca)
-* Treinamentos nas tecnologias (alax do docker)
+* Adicionar uma reunião de desenvolvimento no sábado
+* Treinamentos de tecnologias
 * Melhorar alocação dos pares 
-* Melhorar a atuação do scrum master 
-* Mudar dia do fim da sprint para segunda a noite
+* Melhorar a atuação do Scrum Master 
+
+### 2.3.2. Nice To Have
 * Tentar parear presencialmente fora da faculdade (se der)
 
-# Métricas
 
-## Churn
+# 3. Relato do Scrum Master
+Nesta sprint muitas dívidas foram deixadas. As histórias, em sua maioria, foram apenas parcialmente completas. Isso se deu pelo fato do desnivelamento da equipe em geral. A dependência da equipe de MDS em soma à equipe de GPP que não tinha conhecimento completo dos dois âmbitos da aplicação (back e front-end) acabaram atrasando o desenvolvimento. Além disso, o final de semana foi inutilizado para a produção de código. 
+
+A equipe havia decidido que cada história seria completa (back-end e front-end), e não em duas histórias diferentes. Sabíamos que isto geraria um _overhead_ inicial, pois as histórias levariam muito tempo para serem concluídas, como pôde-se observar nesta sprint. Entretanto, o grupo ainda acredita que seja a melhor abordagem, pois ajuda a melhorar a disseminação do conhecimento da aplicação em sua totalidade. 
+
+Para a próxima sprint espera-se que os débitos sejam quitados, com o amadurecimento da equipe. Ademais, uma nova reunião no primeiro dia da sprint (sábado) será estabelecida, e os pareamentos serão alocados de forma a colaborar com estas atividades. 
+
+# 4. Métricas
+
+## 4.1 Churn
 
 ![churn da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/churnsprint1.png)
 
-## Duplicação
+## 4.2 Duplicação
 
 ![duplicação da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/duplicationsprint1.png)
 
-## Cobertura
+## 4.3 Cobertura
 
 ![cobertura da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/coveragesprint1.png)
 
+## 4.4 Quadro de conhecimento
 
-## Quadro de conhecimento
-
-### Antes da sprint 1
+## 4.4.1 Antes da sprint 1
 
 ![quadro de conhecimento antes](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/quadro_sprint1_inicio.png)
 
-### Depois da sprint 1
+## 4.4.2 Depois da sprint 1
 
-![quadro de conhecimento antes](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/quadro_sprint1_fim.png)
-
+![quadro de conhecimento depois](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/quadro_sprint1_fim.png)
