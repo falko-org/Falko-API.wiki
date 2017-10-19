@@ -21,6 +21,15 @@ Dois membros da equipe tinham viagens marcadas durante esta sprint. Para que nen
 **Product Owner:** Álax Alves
 
 ## Histórias Alocadas para a Sprint
+## Overview
+
+| História | É Dívida Técnica? |
+| -------- | :----: |
+| US03 - Conectar Conta ao Github | :white_check_mark: |
+| US09 - Manter Release| :white_check_mark: |
+| US10 - Manter Sprint | :white_check_mark: |
+| US12 - Manter Retrospectiva de Sprint | :x: |
+| US14 - Manter História | :white_check_mark: |
 
 
 ## US03
