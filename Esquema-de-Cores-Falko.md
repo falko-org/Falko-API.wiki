@@ -6,7 +6,7 @@ Este documento tem por finalidade expor o esquema de cores utilizado na aplicaç
 
 **Rich Black**: #01161E (RGB: 1, 22, 30)
 
-**Midniht Green (Eagle Green)**: #124559 (RGB: 18, 69, 89)
+**Midnight Green (Eagle Green)**: #124559 (RGB: 18, 69, 89)
 
 **Steel Teal**: #598392 (RGB: 89, 131, 146)
 
