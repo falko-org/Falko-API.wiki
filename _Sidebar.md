@@ -15,10 +15,6 @@
 * <b>[Quadro Kanban](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki#boards?repos=99947708)</b>
 * <b>[Priorização das Histórias](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Prioriza%C3%A7%C3%A3o-das-Hist%C3%B3rias-de-Usu%C3%A1rio)</b>
 
-## Sprint 0
-* [Planejamento]()
-* [Resultados]()
-
 ## Sprint 1
 * [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-1-Planejamento)
 * [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-1-Resultados)
@@ -26,6 +22,14 @@
 ## Sprint 2
 * [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-2-Planejamento)
 * [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-2-Resultados)
+
+## Sprint 3
+* [Planejamento]()
+* [Resultados]()
+
+## Sprint 4
+* [Planejamento]()
+* [Resultados]()
 
 # Release 01
 
