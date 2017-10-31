@@ -18,4 +18,17 @@ A pontuação foi baseada no seguinte parâmetro:
 
 **Um CRUD completo (com back-end e front-end) equivale à 5 pontos**.
 
-Assim, o tamanho de uma história pôde ser estimada levando em consideração esse peso.
+Assim, o tamanho de uma história pôde ser estimada levando em consideração esse peso. A escala completa contém os seguintes números:
+
+1, 2, 3, 5, 8, 13, 20, 40
+
+# Conversão das Escalas
+Analisando os pesos definidos em tamanhos de camisa nas primeiras sprints, e suas respectivas notas na nova escala a equipe pôde fazer a devida conversão, utilizando os seguintes pesos:
+
+* **PP:** 1 ponto na nova escala.
+* **P:** 2 pontos na nova escala.
+* **M:** 5 pontos na nova escala.
+* **G:** 8 pontos na nova escala.
+* **GG:** 13 pontos na nova escala.
+
+Apesar da equipe ter definir os valores 20 e 40 na escala (adaptada) de _Fibonacci_ histórias classificadas com essas notas serão quebradas em histórias menores, possíveis de serem realizadas em uma sprint.
