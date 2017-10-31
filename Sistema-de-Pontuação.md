@@ -12,4 +12,10 @@ Assim, a pontuação foi realizada da seguinte forma:
 * **GG:** Histórias muito complexas.
 
 # Pontuação por Fibonacci
-À partir da Sprint 03 foi definido um novo sistema de pontuação
+Após duas sprints, a equipe de GPP percebeu que o time possuía maturidade suficiente para escolher uma história base para a pontuação. Assim, à partir da Sprint 03 foi definido um novo sistema de pontos.
+
+A pontuação foi baseada no seguinte parâmetro:
+
+**Um CRUD completo (com back-end e front-end) equivale à 5 pontos**.
+
+Assim, o tamanho de uma história pôde ser estimada levando em consideração esse peso.
