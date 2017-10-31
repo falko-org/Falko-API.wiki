@@ -31,4 +31,4 @@ Analisando os pesos definidos em tamanhos de camisa nas primeiras sprints, e sua
 * **G:** 8 pontos na nova escala.
 * **GG:** 13 pontos na nova escala.
 
-Apesar da equipe ter definir os valores 20 e 40 na escala (adaptada) de _Fibonacci_ histórias classificadas com essas notas serão quebradas em histórias menores, possíveis de serem realizadas em uma sprint.
+Apesar da equipe ter definido os valores 20 e 40 na escala (adaptada) de _Fibonacci_, histórias classificadas com essas notas serão quebradas em histórias menores, possíveis de serem realizadas em uma sprint.
