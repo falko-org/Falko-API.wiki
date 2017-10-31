@@ -7,6 +7,7 @@
 **Total de Pontos Planejados:** _25*_
 
 _* Pontuação atualizada após um sistema de pontuação numérica ser definido._
+[Visualizar novo sistema de pontuação](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sistema-de-Pontua%C3%A7%C3%A3o).
 
 ## Introdução
 O objetivo desta sprint foi, quanto à equipe, dispersar o conhecimento da aplicação em seus dois âmbitos (back e front-end), portanto cada pareamento ficou responsável por finalizar suas histórias nestes dois campos.
