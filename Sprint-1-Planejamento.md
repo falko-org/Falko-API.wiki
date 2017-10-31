@@ -4,7 +4,9 @@
 
 **Data de Término:** 13/10/17
 
-**Total de Pontos Planejados:** ?
+**Total de Pontos Planejados:** _25*_
+
+_* Pontuação atualizada após um sistema de pontuação numérica ser definido._
 
 ## Introdução
 O objetivo desta sprint foi, quanto à equipe, dispersar o conhecimento da aplicação em seus dois âmbitos (back e front-end), portanto cada pareamento ficou responsável por finalizar suas histórias nestes dois campos.
