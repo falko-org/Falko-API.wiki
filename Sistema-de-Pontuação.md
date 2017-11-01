@@ -20,7 +20,7 @@ A pontuação foi realizada no seguinte parâmetro-base:
 
 Assim, o tamanho de uma história pôde ser estimada levando em consideração esse peso. A escala completa contém os seguintes números:
 
-**Escala de Pontuação: **1, 2, 3, 5, 8, 13, 20, 40
+**Escala de Pontuação:** 1, 2, 3, 5, 8, 13, 20, 40
 
 Apesar da equipe ter definido os valores 20 e 40 na escala (adaptada) de _Fibonacci_, histórias classificadas com essas notas serão quebradas em histórias menores, possíveis de serem realizadas em uma sprint.
 
