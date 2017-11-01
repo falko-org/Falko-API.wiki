@@ -87,34 +87,37 @@
 ### 2.3.2. Nice To Have
 * Tentar parear presencialmente fora da faculdade (se der)
 
+# 3. Burndown Chart
 
-# 3. Relato do Scrum Master
+# 4. Velocity
+
+# 5. Relato do Scrum Master
 Nesta sprint muitas dívidas foram deixadas. As histórias, em sua maioria, foram apenas parcialmente completas. Isso se deu pelo fato do desnivelamento da equipe em geral. A dependência da equipe de MDS em soma à equipe de GPP que não tinha conhecimento completo dos dois âmbitos da aplicação (back e front-end) acabaram atrasando o desenvolvimento. Além disso, o final de semana foi inutilizado para a produção de código. 
 
 A equipe havia decidido que cada história seria completa (back-end e front-end), e não em duas histórias diferentes. Sabíamos que isto geraria um _overhead_ inicial, pois as histórias levariam muito tempo para serem concluídas, como pôde-se observar nesta sprint. Entretanto, o grupo ainda acredita que seja a melhor abordagem, pois ajuda a melhorar a disseminação do conhecimento da aplicação em sua totalidade. 
 
 Para a próxima sprint espera-se que os débitos sejam quitados, com o amadurecimento da equipe. Ademais, uma nova reunião no primeiro dia da sprint (sábado) será estabelecida, e os pareamentos serão alocados de forma a colaborar com estas atividades. 
 
-# 4. Métricas
+# 6. Métricas
 
-## 4.1 Churn
+## 6.1 Churn
 
 ![churn da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/churnsprint1.png)
 
-## 4.2 Duplicação
+## 6.2 Duplicação
 
 ![duplicação da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/duplicationsprint1.png)
 
-## 4.3 Cobertura
+## 6.3 Cobertura
 
 ![cobertura da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/coveragesprint1.png)
 
-## 4.4 Quadro de conhecimento
+## 6.4 Quadro de conhecimento
 
-## 4.4.1 Antes da sprint 1
+## 6.4.1 Antes da sprint 1
 
 ![quadro de conhecimento antes](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/quadro_sprint1_inicio.png)
 
-## 4.4.2 Depois da sprint 1
+## 6.4.2 Depois da sprint 1
 
 ![quadro de conhecimento depois](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/quadro_sprint1_fim.png)
