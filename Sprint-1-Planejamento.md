@@ -22,25 +22,27 @@ Devido à isto, a definição de um parâmetro para os Story Points foi prejudic
 
 ## Histórias Alocadas para a Sprint
 
-![Historias Escolhidas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/ussprint1.png)
+### [US01 - Pesquisar Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/15)
+* **Responsáveis:** Álax e Mateus Oliveira
+* **Pontuação:** P
+* **Pontuação na Nova Escala:** 2 pontos. 
 
+### [US03 - Conectar Conta ao Github](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/16) 
+* **Responsáveis:** Matheus Bernardo e Daniel Oda
+* **Pontuação:** G
+* **Pontuação na Nova Escala:** 8 pontos.
 
-## US01
+### [US09 - Manter Release](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/17)
+* **Responsáveis:** Matheus Richard, Matheus Roberto e Pedro Kelvin
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 5 pontos.
 
-![US01](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us01.png)
+### [US10 - Manter Sprints](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/18)
+* **Responsáveis:** Thalisson, Leonardo e Vinícius
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 5 pontos.
 
-## US03
-
-![US03](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us03.png)
-
-## US09
-
-![US09](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us09.png)
-
-## US10
-
-![US10](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us10.png)
-
-## US14
-
-![US14](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us14.png)
+### [US14 - Manter História](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/19)
+* **Responsáveis:** Lucas e Adrianne
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 5 pontos.
