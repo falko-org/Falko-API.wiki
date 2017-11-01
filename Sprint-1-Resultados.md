@@ -32,11 +32,11 @@
 
 | História | Foi concluída? |
 | -------- | :----: |
-| US01 - Pesquisar Projeto | ✔️ | 
-| US03 - Conectar Conta ao Github | ❌  |
-| US09 - Manter Release| ➕ / ➖ |
-| US10 - Manter Sprint | ➕ / ➖  |
-| US14 - Manter História | ❌  |
+| US01 - Pesquisar Projeto | :white_check_mark: | 
+| US03 - Conectar Conta ao Github | :x: |
+| US09 - Manter Release| :heavy_plus_sign:  / :heavy_minus_sign:  |
+| US10 - Manter Sprint | :heavy_plus_sign:  / :heavy_minus_sign:  |
+| US14 - Manter História | :x: |
 
 ## 1.1 O que foi feito?
  * US10 (Backend)
