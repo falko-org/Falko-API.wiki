@@ -16,9 +16,9 @@ Devido à isto, a definição de um parâmetro para os Story Points foi prejudic
 
 ## Papéis Scrum
 
-**Scrum Master:** Matheus Bernardo
+* **Scrum Master:** Matheus Bernardo
 
-**Product Owner:** Matheus Richard
+* **Product Owner:** Matheus Richard
 
 ## Histórias Alocadas para a Sprint
 
