@@ -30,6 +30,14 @@
 
 # 1. Revisão
 
+| História | Foi concluída? |
+| -------- | :----: |
+| US01 - Pesquisar Projeto | ✔️ | 
+| US03 - Conectar Conta ao Github | ❌  |
+| US09 - Manter Release| ➕ / ➖ |
+| US10 - Manter Sprint | ➕ / ➖  |
+| US14 - Manter História | ❌  |
+
 ## 1.1 O que foi feito?
  * US10 (Backend)
  * US09 (Backend)
