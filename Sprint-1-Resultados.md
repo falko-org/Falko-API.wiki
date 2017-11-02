@@ -88,7 +88,7 @@
 * Tentar parear presencialmente fora da faculdade (se der)
 
 # 3. Burndown Chart
-![Sprint 1 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndonwn-1.png)
+![Sprint 1 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-1.png)
 
 # 4. Velocity
 ![Sprint 1 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-1.png)
