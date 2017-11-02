@@ -71,10 +71,12 @@
 * Melhorar a atuação do Scrum Master 
 
 ### 2.3.2. Nice To Have
-* Tentar parear presencialmente fora da faculdade (se der)
+* Tentar parear presencialmente fora da faculdade
 
 # 3. Burndown Chart
 ![Sprint 1 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-1.png)
+
+Como citado anteriormente, a inexperiência do time comprometeu o desenvolvimento das histórias. Isso vê-se refletido no _burndown_, onde a maior parte das histórias não foi concluída.
 
 # 4. Velocity
 ![Sprint 1 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-1.png)
