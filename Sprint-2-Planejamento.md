@@ -4,7 +4,12 @@
 
 **Data de Término:** 20/10/17
 
-**Total de Pontos Planejados:** ?
+**Pontos Planejados:** 5
+
+**Pontos Totais:** _23*_
+
+_*Soma dos pontos planejados com os pontos de dívidas técnicas._
+
 
 ## Introdução
 Esta sprint tem como objetivo quitar as dívidas deixadas da Sprint 01, entender o funcionamento da API do GitHub e homogeneizar o conhecimento da equipe.
