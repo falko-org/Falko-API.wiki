@@ -20,11 +20,13 @@
 
 3. [Relato do Scrum Master](#3-relato-do-scrum-master)
 
-4. [Métricas](#4-metricas)
+4. [Métricas](#4-m%C3%A9tricas)
 
-    4.1. [Antes da Sprint 1](#41-antes-da-sprint-1)
+    4.1. [Quadro de Conhecimentos](#41-quadro-de-conhecimento)
+        
+      4.1.1. [Antes da Sprint 1](#411-antes-da-sprint-2)
 
-    4.2. [Depois da Sprint 1](#42-depois-da-sprint-1)
+      4.1.2. [Depois da Sprint 1](#412-depois-da-sprint-2)
 
 ---
 
