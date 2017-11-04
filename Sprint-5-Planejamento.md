@@ -21,7 +21,7 @@ Essa sprint tem como objetivo finalizar o backend dos casos de uso de histórias
 
 ### [US022 - Manter Issue (Só FrontEnd)]()
 * **Responsáveis:** Lucas, Thalisson, Daniel Oda
-* **Pontuação:** P
+* **Pontuação:** 4
 
 ### [US011 - Manter Revisão de Sprint]() 
 * **Responsáveis:** Mateus de Oliveira, Pedro Kelvin, Vinícius Cantuária
@@ -29,7 +29,7 @@ Essa sprint tem como objetivo finalizar o backend dos casos de uso de histórias
 
 ### [US15 - Pontuar História (Só BackEnd)]()
 * **Responsáveis:** Álax, Leonardo, Matheus Roberto
-* **Pontuação:** M
+* **Pontuação:** 1,5
 
 ### [US06 - Designar Membros]()
 * **Responsáveis:** Adrianne, Matheus Richard, Matheus Bernardo
