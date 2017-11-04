@@ -86,24 +86,12 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 
 # 4. Métricas
 
-## 4.1 Churn
+## 4.1 Quadro de conhecimento
 
-![churn da sprint 1]()
-
-## 4.2 Duplicação
-
-![duplicação da sprint 1]()
-
-## 4.3 Cobertura
-
-![cobertura da sprint 1]()
-
-## 4.4 Quadro de conhecimento
-
-## 4.4.1 Antes da sprint 2
+## 4.1.1 Antes da sprint 2
 
 ![quadro de conhecimento antes](https://i.imgur.com/4zH6t6w.png)
 
-## 4.4.2 Depois da sprint 2
+## 4.1.2 Depois da sprint 2
 
 ![quadro de conhecimento depois](https://i.imgur.com/IwVHoPz.png)
