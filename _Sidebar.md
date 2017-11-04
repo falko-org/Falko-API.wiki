@@ -25,12 +25,12 @@
 * [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-2-Resultados)
 
 ## Sprint 3
-* [Planejamento]()
-* [Resultados]()
+* [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-3-Planejamento)
+* [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-3-Resultados)
 
 ## Sprint 4
-* [Planejamento]()
-* [Resultados]()
+* [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-4-Planejamento)
+* [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-4-Resultados)
 
 # Release 01
 
