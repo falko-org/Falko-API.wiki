@@ -16,7 +16,7 @@ Nesta sprint as histórias relacionadas ao GitHub vão continuar seu desenvolvim
 
 * **Scrum Master:** Lucas Martins
 
-* **Product Owner:** Matheus Richard 
+* **Product Owner:** Matheus Bernardo
 
 ## Histórias Alocadas para a Sprint
 
