@@ -1,0 +1,36 @@
+# Planejamento da Sprint 5
+
+**Data de Início:** 04/11/17
+
+**Data de Término:** 10/11/17
+
+**Total de Pontos Planejados:** _12_
+
+
+## Introdução
+Essa sprint tem como objetivo finalizar o backend dos casos de uso de histórias para que na próxima sprint seja possivel a realização de gráficos e métricas exigidos pelo cliente.
+
+
+## Papéis Scrum
+
+* **Scrum Master:** Alax Alves
+
+* **Product Owner:** Lucas Martins
+
+## Histórias Alocadas para a Sprint
+
+### [US022 - Manter Issue (Só FrontEnd)]()
+* **Responsáveis:** Lucas, Thalisson, Daniel Oda
+* **Pontuação:** P
+
+### [US011 - Manter Revisão de Sprint]() 
+* **Responsáveis:** Mateus de Oliveira, Pedro Kelvin, Vinícius Cantuária
+* **Pontuação:** 5
+
+### [US15 - Pontuar História (Só BackEnd)]()
+* **Responsáveis:** Álax, Leonardo, Matheus Roberto
+* **Pontuação:** M
+
+### [US06 - Designar Membros]()
+* **Responsáveis:** Adrianne, Matheus Richard, Matheus Bernardo
+* **Pontuação:** 1.5 pontos.
