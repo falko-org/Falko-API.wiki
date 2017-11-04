@@ -1,4 +1,4 @@
-# Planejamento da Sprint 1
+# Planejamento da Sprint 3
 
 **Data de Início:** 21/10/17
 
