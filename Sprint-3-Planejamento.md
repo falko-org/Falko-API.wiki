@@ -16,7 +16,7 @@
 
 * **Scrum Master:** Thalisson Melo
 
-* **Product Owner:** Matheus Bernardo
+* **Product Owner:** Álax Alves
 
 ## Histórias Alocadas para a Sprint
 
