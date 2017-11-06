@@ -1,28 +1,19 @@
 # Sumário
 
-1. [Revisão](#1-revis%C3%A3o)
-
-    1.1. [O que foi feito?](#11-o-que-foi-feito)
-
-    1.2. [O não foi feito e por que não foi feito?](#12-o-n%C3%A3o-foi-feito-e-por-que-n%C3%A3o-foi-feito)
+1. [Revisão](#1-revisão)
 
 2. [Retrospectiva](#2-retrospectiva)
-  
-    2.1. [O que deu certo?](#21-o-que-deu-certo)
 
-    2.2. [O que deu errado?](#22-o-que-deu-errado)
+3. [Burndown Chart](#3-burndown-chart)
 
-    2.3. [Como melhorar?](#23-como-melhorar)
+4. [Velocity](#4-velocity)
 
-      2.3.1. [Must Have](#231-must-have)
+5. [Relato do Scrum Master](#5-relato-do-scrum-master)
 
-      2.3.2. [Nice To Have](#232-nice-to-have)
-
-3.[Burndown Chart](#3-burndown-chart)
-
-4.[Velocity](#4-velocity)
+6. [Métricas](#6-métricas)
 
 ---
+
 # 1. Revisão
 
 ## 1.1. O que foi feito?
