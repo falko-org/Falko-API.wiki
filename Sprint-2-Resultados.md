@@ -28,6 +28,10 @@
 
       4.1.2. [Depois da Sprint 1](#412-depois-da-sprint-2)
 
+5.[Burndown Chart](#5-burndown-chart)
+
+6.[Velocity](#6-velocity)
+
 ---
 
 # 1. Revisão
@@ -97,3 +101,9 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 ## 4.1.2 Depois da sprint 2
 
 ![quadro de conhecimento depois](https://i.imgur.com/IwVHoPz.png)
+
+# 5. Burndown Chart
+![Sprint 2 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-2.png)
+
+# 6. Velocity
+![Sprint 2 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-2.png)
