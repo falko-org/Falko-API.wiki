@@ -64,6 +64,11 @@
 * Fazer super pareamento (time inteiro) para atacar histórias críticas (gargalos).
 * Treinamentos de front-end para melhoria da produtividade.
 
+# 3. Burndown Chart
+![Sprint 2 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-2.png)
+
+# 4. Velocity
+![Sprint 2 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-2.png)
 
 # 5. Relato do Scrum Master
 
@@ -88,9 +93,3 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 ## 6.4.2. Depois da sprint 2
 
 ![quadro de conhecimento depois](https://i.imgur.com/IwVHoPz.png)
-
-# 5. Burndown Chart
-![Sprint 2 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-2.png)
-
-# 6. Velocity
-![Sprint 2 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-2.png)
