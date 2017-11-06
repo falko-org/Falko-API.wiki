@@ -18,9 +18,9 @@
 
 | História | Foi concluída? |
 | -------- | :----: |
-| US03 - Conectar Conta ao Github | :heavy_plus_sign: |
-| US09 - Manter Release| :heavy_plus_sign: |
-| US10 - Manter Sprint | :heavy_plus_sign: |
+| US03 - Conectar Conta ao Github | :white_check_mark: |
+| US09 - Manter Release| :white_check_mark: |
+| US10 - Manter Sprint | :white_check_mark: |
 | US12 - Manter Retrospectiva de Sprint | :x: |
 | US14 - Manter História | :x: |
 
@@ -65,7 +65,7 @@
 * Treinamentos de front-end para melhoria da produtividade.
 
 
-# 3. Relato do Scrum Master
+# 5. Relato do Scrum Master
 
 Nesta sprint também foram deixadas dívidas e o principal motivo foi a falta de conhecimento do grupo com relação a api do github que interferiu até mesmo na ordem de realização das histórias. Outro fator importante foi a ausência de dois membros da equipe que também contribuíram para a não realização de todas as histórias.
 
@@ -77,15 +77,15 @@ Por fim a última questão a ser tocada é que a reunião de sábado se mostrou 
 
 Para a próxima sprint espera-se que os débitos sejam quitados, com o amadurecimento da equipe.
 
-# 4. Métricas
+# 6. Métricas
 
-## 4.1 Quadro de conhecimento
+## 6.4. Quadro de conhecimento
 
-## 4.1.1 Antes da sprint 2
+## 6.4.1. Antes da sprint 2
 
 ![quadro de conhecimento antes](https://i.imgur.com/4zH6t6w.png)
 
-## 4.1.2 Depois da sprint 2
+## 6.4.2. Depois da sprint 2
 
 ![quadro de conhecimento depois](https://i.imgur.com/IwVHoPz.png)
 
