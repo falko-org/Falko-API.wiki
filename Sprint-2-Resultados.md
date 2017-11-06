@@ -67,8 +67,14 @@
 # 3. Burndown Chart
 ![Sprint 2 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-2.png)
 
+Nesta sprint, como denotado no gráfico, os pontos começaram a ser queimados mais cedo (2 dias após o início). Isso se deve principalmente pela realização da reunião no primeiro dia da sprint (sábado), que possibilitou que os gargalos e dificuldades fossem encontrados e resolvidos o mais previamente possível. 
+
+A equipe conseguiu diminuir em oito o número de pontos de dívida. Por outro lado, dez pontos de dívida técnica ainda restaram. A próxima sprint deve quitar as dívidas deixadas, além de concluir novas histórias.
+
 # 4. Velocity
 ![Sprint 2 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-2.png)
+
+O time conseguiu concluir mais pontos do que a última sprint, o que denota um crescimento no valor do velocity. Novamente o time superestimou sua capacidade, planejando mais pontos do que mostrou-se capaz de concluir. A equipe deve ter atenção à isso, e planejar um número de pontos mais próximo ao velocity. 
 
 # 5. Relato do Scrum Master
 
