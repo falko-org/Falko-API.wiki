@@ -84,6 +84,12 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 
 # 6. Métricas
 
+## 6.1. Churn
+
+## 6.2. Duplicação
+
+## 6.3 Cobertura de Testes
+
 ## 6.4. Quadro de conhecimento
 
 ## 6.4.1. Antes da sprint 2
