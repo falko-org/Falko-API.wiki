@@ -2,44 +2,31 @@
 
 1. [Revisão](#1-revisão)
 
-    1.1. [O que foi feito?](#11-o-que-foi-feito)
-
-    1.2. [O que não foi feito e por que não foi feito?](#12-o-n%C3%A3o-foi-feito-e-por-que-n%C3%A3o-foi-feito)
-
 2. [Retrospectiva](#2-retrospectiva)
-  
-    2.1. [O que deu certo?](#21-o-que-deu-certo)
 
-    2.2. [O que deu errado?](#22-o-que-deu-errado)
+3. [Burndown Chart](#3-burndown-chart)
 
-    2.3. [Como melhorar?](#23-como-melhorar)
+4. [Velocity](#4-velocity)
 
-      2.3.1. [Must Have](#231-must-have)
+5. [Relato do Scrum Master](#5-relato-do-scrum-master)
 
-      2.3.2. [Nice To Have](#232-nice-to-have)
-
-3. [Relato do Scrum Master](#3-relato-do-scrum-master)
-
-4. [Métricas](#4-m%C3%A9tricas)
-
-    4.1. [Quadro de Conhecimentos](#41-quadro-de-conhecimento)
-        
-      4.1.1. [Antes da Sprint 1](#411-antes-da-sprint-2)
-
-      4.1.2. [Depois da Sprint 1](#412-depois-da-sprint-2)
-
-5.[Burndown Chart](#5-burndown-chart)
-
-6.[Velocity](#6-velocity)
+6. [Métricas](#6-métricas)
 
 ---
 
 # 1. Revisão
 
+| História | Foi concluída? |
+| -------- | :----: |
+| US03 - Conectar Conta ao Github | :heavy_plus_sign: |
+| US09 - Manter Release| :heavy_plus_sign: |
+| US10 - Manter Sprint | :heavy_plus_sign: |
+| US12 - Manter Retrospectiva de Sprint | :x: |
+| US14 - Manter História | :x: |
+
 ## 1.1 O que foi feito?
  * US10 (FrontEnd)
  * US09 (FrontEnd)
- * Dívida UC02
  * US03 (Completa)
 
 ## 1.2. O não foi feito e por que não foi feito?
