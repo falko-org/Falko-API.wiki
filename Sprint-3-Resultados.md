@@ -53,3 +53,13 @@
 ### 2.3.2. Nice to Have
 
 * Evitar ausências nos pareamentos
+
+# 3. Burndown Chart
+![Sprint 3 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-3.png)
+
+# 4. Velocity
+![Sprint 3 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-3.png)
+
+# 5. Métricas
+
+# 6. Relatos do Scrum Master
