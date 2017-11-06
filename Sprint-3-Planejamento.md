@@ -10,6 +10,7 @@
 
 ## Introdução
 
+### Mudanças Realizadas
 
 
 ## Papéis Scrum
