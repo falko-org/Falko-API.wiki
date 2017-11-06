@@ -18,6 +18,10 @@
 
       2.3.2. [Nice To Have](#232-nice-to-have)
 
+3.[Burndown Chart](#3-burndown-chart)
+
+4.[Velocity](#4-velocity)
+
 ---
 # 1. Revisão
 
@@ -83,3 +87,9 @@
 
 * Pareamento paralelo para fazer refatorações no código
 * Ambiente de Homologação
+
+# 3. Burndown Chart
+![Sprint 4 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-4.png)
+
+# 4. Velocity
+![Sprint 4 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-4.png)
