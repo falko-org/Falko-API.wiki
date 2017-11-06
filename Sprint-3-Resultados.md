@@ -54,6 +54,7 @@
 # 4. Velocity
 ![Sprint 3 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-3.png)
 
-# 5. Métricas
 
-# 6. Relatos do Scrum Master
+# 5. Relatos do Scrum Master
+
+# 6. Métricas
