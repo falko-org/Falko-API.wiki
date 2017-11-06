@@ -37,22 +37,27 @@ Dois membros da equipe tinham viagens marcadas durante esta sprint. Para que nen
 | US14 - Manter História | :white_check_mark: |
 
 
-## US03
+### [US03 - Conectar Conta ao Github](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/16)
+* **Responsáveis:** Matheus Bernardo, Daniel Oda, Vinícius e Pedro kelvin.
+* **Pontuação:** G
+* **Pontuação na Nova Escala:** 8 pontos.
 
-![US03](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us03.png)
+### [US09 - Manter Release](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/17)
+* **Responsáveis:** Álax, Matheus Richard, Matheus Roberto e Leonardo.
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 5 pontos.
 
-## US09
+### [US10 - Manter Sprint](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/18)
+* **Responsáveis:** Lucas, Thalisson, Adrianne e Mateus Oliveira.
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 5 pontos.
 
-![US09](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us09.png)
+### [US12 - Manter Retrospectiva de Sprint](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/31)
+* **Responsáveis:** Álax, Matheus Richard, Matheus Roberto e Leonardo.
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 5 pontos.
 
-## US10
-
-![US10](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us10.png)
-
-## US12
-
-![US12](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us12.png)
-
-## US14
-
-![US14](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us14.png)
+### [US14 - Manter História](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/19)
+* **Responsáveis:** Lucas, Thalisson, Adrianne e Mateus Oliveira.
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 5 pontos.
