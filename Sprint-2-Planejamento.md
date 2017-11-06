@@ -4,9 +4,11 @@
 
 **Data de Término:** 20/10/17
 
-**Pontos Planejados:** 5
+**Pontos Planejados:** 5 pontos
 
-**Pontos Totais:** _23*_
+**Dívidas técnicas:** 18 pontos
+
+**Pontos Totais:** _23 pontos*_
 
 _*Soma dos pontos planejados com os pontos de dívidas técnicas._
 
