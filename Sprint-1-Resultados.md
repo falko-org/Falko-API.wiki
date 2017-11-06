@@ -76,10 +76,16 @@
 # 3. Burndown Chart
 ![Sprint 1 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-1.png)
 
-Como citado anteriormente, a inexperiência do time comprometeu o desenvolvimento das histórias. Isso vê-se refletido no _burndown_, onde a maior parte das histórias não foi concluída.
+Como citado anteriormente, a inexperiência do time comprometeu o desenvolvimento das histórias. Isso vê-se refletido no _burndown_, onde a maior parte das histórias não foi concluída. Além disso, percebe-se que os pontos começaram a ser queimados tardiamente (4 dias depois do início da sprint).
+
+Na sprint seguinte, deve-se fazer um esforça para que os pontos sejam não apenas queimados mais cedo, mas queimados por completo, não deixando dívidas. 
 
 # 4. Velocity
 ![Sprint 1 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-1.png)
+
+Devido à quantidade de histórias não concluídas, o velocity do time ficou bem abaixo do número de pontos planejados. 
+
+Na próxima sprint, a equipe deverá quitar as dívidas deixadas, com um planejamento com menos pontos, de forma equilibrada à produtividade observada. 
 
 # 5. Relato do Scrum Master
 Nesta sprint muitas dívidas foram deixadas. As histórias, em sua maioria, foram apenas parcialmente completas. Isso se deu pelo fato do desnivelamento da equipe em geral. A dependência da equipe de MDS em soma à equipe de GPP que não tinha conhecimento completo dos dois âmbitos da aplicação (back e front-end) acabaram atrasando o desenvolvimento. Além disso, o final de semana foi inutilizado para a produção de código. 
