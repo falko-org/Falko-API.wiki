@@ -45,12 +45,12 @@ Dois membros da equipe tinham viagens marcadas durante esta sprint. Para que nen
 ### [US09 - Manter Release](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/17)
 * **Responsáveis:** Álax, Matheus Richard, Matheus Roberto e Leonardo.
 * **Pontuação:** M
-* **Pontuação na Nova Escala:** 3 pontos.
+* **Pontuação na Nova Escala:** 2,5 pontos.
 
 ### [US10 - Manter Sprint](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/18)
 * **Responsáveis:** Lucas, Thalisson, Adrianne e Mateus Oliveira.
 * **Pontuação:** M
-* **Pontuação na Nova Escala:** 3 pontos.
+* **Pontuação na Nova Escala:** 2,5 pontos.
 
 ### [US12 - Manter Retrospectiva de Sprint](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/31)
 * **Responsáveis:** Álax, Matheus Richard, Matheus Roberto e Leonardo.
