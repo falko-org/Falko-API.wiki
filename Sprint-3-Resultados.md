@@ -57,4 +57,10 @@
 
 # 5. Relatos do Scrum Master
 
+Nesta sprint o número de dívidas técnicas diminuiu principalmente pelo grande esforço que a equipe fez na semana universitária. A equipe estava muito empenhada e todos dedicaram bastante tempo a matéria.
+
+A equipe toda foi dividida em dois nessa sprint e todo o time trabalhou simultaneamente nas mesmas histórias(exceto nas dívidas técnicas), metade no *front-end* da aplicação, e metade no *back-end*.
+
+Embora a semana tenha sido muito produtiva nem todos os membros puderam participar dos *super parings* por motivos de viagem ou outras atividades e a dívida técnica persistiu.
+
 # 6. Métricas
