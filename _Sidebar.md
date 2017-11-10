@@ -11,6 +11,8 @@
 * [Folha de Estilo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Folha-de-Estilo)
 * [Esquema de Cores](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Esquema-de-Cores-Falko)
 * [Como Usar o Docker](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Como-Usar-o-Docker)
+* [Links e Comandos Úteis](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Links-e-Comandos-%C3%9Ateis)
+
 
 # Release 02
 * <b>[Product Backlog](https://docs.google.com/spreadsheets/d/1IT8gE3Op9Y-WcnAqs9WSQBBKurb687iUQyJg-dYlw2o/edit#gid=737357737)</b>
