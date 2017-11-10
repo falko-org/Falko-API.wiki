@@ -33,13 +33,13 @@ Este procedimento pode ser feito com qualquer executável, desde que suas depend
 
 # _How To_ Clonar por SSH
 
-Gerar chave ssh:
+## Gerar chave ssh:
 ``` bash
 $ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
 Depois escolha a pasta onde ele vai estar, e escolha a senha da chave ssh
 
-Setando:
+## Setando:
 ``` bash
   $ cat ~/.ssh/id_rsa.pub
 ```
@@ -47,14 +47,14 @@ Setando:
   Entre no git->settings->SSH and GPG Keys
   Adicione a chave ssh copiada
 
-Testando:
+## Testando:
 ``` bash
   ssh -T git@github.com (se precisar digite yes)
 ```
 Vc receberá uma mensagenzinha bonitinha.
 Clone agora usando SSH, não HTTP =)
 
-if JÁ_CLONEI_COM_HTTP:
+## if JÁ_CLONEI_COM_HTTP:
 
 1. Abra o terminal.
 2. Mude para o diretório desejado.
@@ -69,11 +69,12 @@ Muda a URL do seu remoto de HTTPS para SSH com o comando _git remote set-url_.
 ``` bash
 $ git remote set-url origin git@github.com:USERNAME/REPOSITORY.git
 ```
-Verifique que a URL remota mudou.
+## Verifique que a URL remota mudou.
 ``` bash
 $ git remote -v
 ``` 
-# Verifique a nova URL remota, deverá mostrar algo como:
+## Verifique a nova URL remota
+Deverá mostrar algo como:
 origin  git@github.com:USERNAME/REPOSITORY.git (fetch)
 origin  git@github.com:USERNAME/REPOSITORY.git (push)
 Ou FAÇA ISSO:
