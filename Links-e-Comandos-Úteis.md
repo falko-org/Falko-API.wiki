@@ -15,6 +15,8 @@
 
 ## Links Úteis
 * [HTTP Status Codes](https://httpstatuses.com/)
+* [Gerador de Paleta de Cores](https://coolors.co/)
+* [Vue.js Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
 
 ---
 # _How To_ Abrir Telegram pela linha de comando
