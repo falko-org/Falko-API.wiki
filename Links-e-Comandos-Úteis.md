@@ -7,11 +7,11 @@
 
 # Índice
 ## Tutoriais e Comandos Úteis
-* Abrir Telegram Pelo Terminal](#how-to-abrir-telegram-pela-linha-de-comando)
+* [Abrir Telegram Pelo Terminal](#how-to-abrir-telegram-pela-linha-de-comando)
 
 * [Clonar Repositório com SSH](#how-to-clonar-por-ssh)
 
-* [Mudar Editor Padrão do Git]()
+* [Mudar Editor Padrão do Git](#how-to-mudar-o-editor-padr%C3%A3o-do-git)
 
 ## Links Úteis
 * [HTTP Status Codes](https://httpstatuses.com/)
