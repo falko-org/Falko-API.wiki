@@ -5,7 +5,19 @@
    <img src="http://www.6502lane.net/wp-content/uploads/2015/01/20140721-krusty-624-1405966490.jpg" width=400px height=300px/>
 </div>
 
-# _How To_ Abrir Telegram pela linha de comando
+# Índice
+## Tutoriais e Comandos Úteis
+1. [Abrir Telegram Pelo Terminal](#how-to-abrir-telegram-pela-linha-de-comando)
+
+2. [Clonar Repositório com SSH](#how-to-clonar-por-ssh)
+
+3. [Mudar Editor Padrão do Git]()
+
+## Links Úteis
+* [HTTP Status Codes](https://httpstatuses.com/)
+
+---
+# 1. _How To_ Abrir Telegram pela linha de comando
 
 Alguns programas no linux, como o Telegram, Franz, entre outros, não são instalados no computador, e o único jeito de abrí-los é executando um arquivo executável.
 
@@ -31,7 +43,7 @@ $ telegram
 ``` 
 Este procedimento pode ser feito com qualquer executável, desde que suas dependências estejam na mesma pasta que ele dentro de /opt/.
 
-# _How To_ Clonar por SSH
+# 2. _How To_ Clonar por SSH
 
 ### Gerar chave ssh:
 ``` bash
@@ -82,3 +94,10 @@ Ou FAÇA ISSO:
 $ git remote remove origin
 $ git remote add <link SSH do repositorio desejado>
 ```
+
+
+# 3. _How to_ Mudar o Editor Padrão do Git
+``` bash
+$ git config --global core.editor "vim"
+```
+Troque _vim_ pelo editor desejado
