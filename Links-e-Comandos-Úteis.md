@@ -18,6 +18,7 @@
 * [Gerador de Paleta de Cores](https://coolors.co/)
 * [Vue.js Cheat Sheet](https://vuejs-tips.github.io/cheatsheet/)
 * [Mergins VS Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)
+* [D3.js com VUE](https://medium.com/tyrone-tudehope/composing-d3-visualizations-with-vue-js-c65084ccb686)
 ---
 # _How To_ Abrir Telegram pela linha de comando
 
