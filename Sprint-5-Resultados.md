@@ -1,0 +1,58 @@
+# Sumário
+
+1. [Revisão](#1-revisão)
+
+2. [Retrospectiva](#2-retrospectiva)
+
+3. [Burndown Chart](#3-burndown-chart)
+
+4. [Velocity](#4-velocity)
+
+5. [Relato do Scrum Master](#5-relato-do-scrum-master)
+
+6. [Métricas](#6-métricas)
+
+---
+
+# 1. Revisão
+
+## 1.1. O que foi feito?
+
+* US 11
+  * Completo
+* US 06 - BackEnd 
+  * Completo
+* US 15 - BackEnd
+  * Completo.
+* US 22 - FrontEnd
+  * Completo.
+
+## 1.2. O não foi feito e por que não foi feito?
+
+# 2. Retrospectiva
+
+## 2.1. O que deu certo?
+
+* Boa comunicação nos Pull Requests.
+* Equipe de MDS mais madura.
+* A integração entre os PR’s do Github e o Slack melhorou a rastreabilidade.
+* Melhoria dos critérios de aceitação nas Issues.
+
+## 2.2. O que deu errado?
+
+* Atrasos ainda ocorrem.
+* Dificuldade de realizar os testes devido à complexidade do código.
+
+## 2.3. Como melhorar?
+
+### 2.3.1. Must Have
+
+* Atraso não justificado maior que 10 minutos terá que pagar balinha/bombom para cada um do grupo.
+
+### 2.3.2. Nice to Have
+
+* Refatoração do código para diminuir o acoplamento entre a nossa aplicação e as API’s utilizadas.
+
+# 3. Burndown Chart
+
+# 4. Velocity
