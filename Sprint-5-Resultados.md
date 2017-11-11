@@ -56,3 +56,7 @@
 # 3. Burndown Chart
 
 # 4. Velocity
+
+# 5. Relatos do Scrum Master
+
+# 6. Métricas
