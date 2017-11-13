@@ -15,7 +15,7 @@ Essa Sprint tem como objetivo finalizar o Front-End dos casos de uso de históri
 
 * **Scrum Master:** Pedro Kelvin
 
-* **Product Owner:** 
+* **Product Owner:** Matheus Richard
 
 ## Histórias Alocadas para a Sprint
 
