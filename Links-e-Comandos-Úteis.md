@@ -13,6 +13,8 @@
 
 * [Mudar Editor Padrão do Git](#how-to-mudar-o-editor-padr%C3%A3o-do-git)
 
+* [Gerar Releases no Git (Tags)]()
+
 ## Links Úteis
 * [HTTP Status Codes](https://httpstatuses.com/)
 * [Gerador de Paleta de Cores](https://coolors.co/)
@@ -104,3 +106,14 @@ $ git remote add <link SSH do repositorio desejado>
 $ git config --global core.editor "vim"
 ```
 Troque _vim_ pelo editor desejado
+
+# _How to_ Gerar Releases no Git
+
+Na branch desejada, gere uma tag com a versão desejada após a flag `-a`:
+
+`$ git tag -a v1.0`
+
+Será exibida uma tela para que seja inserida um comentário (descrição) da release desejada.
+
+Após isso, envie a tag desejada:
+`$ git push origin v1.0`
