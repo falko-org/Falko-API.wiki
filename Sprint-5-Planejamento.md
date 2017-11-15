@@ -31,6 +31,6 @@ Essa sprint tem como objetivo finalizar o backend dos casos de uso de histórias
 * **Responsáveis:** Álax, Leonardo, Matheus Roberto
 * **Pontuação:** 1,5
 
-### [US06 - Designar Membros]()
+### [US06 - Designar Membros (só BackEnd)]()
 * **Responsáveis:** Adrianne, Matheus Richard, Matheus Bernardo
 * **Pontuação:** 1.5 pontos.
