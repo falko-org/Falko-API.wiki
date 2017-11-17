@@ -54,6 +54,7 @@
 * Refatoração do código para diminuir o acoplamento entre a nossa aplicação e as API’s utilizadas.
 
 # 3. Burndown Chart
+![Sprint 5 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-5.png)
 
 # 4. Velocity
 
