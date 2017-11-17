@@ -1,8 +1,8 @@
 # Introdução
-Esse documento tem por objetivo explicitar os sistemas de pontuação de _User Stories_ utilizados no Falko.
+Esse documento tem como objetivo explicitar os sistemas de pontuação de _User Stories_ utilizados no Falko.
 
 # Pontuação por Tamanho de Camiseta
-Esse sistema foi utilizado inicialmente devido à inexperiência e heterogeneidade do conhecimento na equipe. Isso se deve principalmente ao fato de parte da equipe só ter trabalho no front-end ou back-end da aplicação na primeira release. Este fato dificultou a eleição de uma atividade base para a definição de um ponto.  
+Esse sistema foi utilizado inicialmente devido à inexperiência e heterogeneidade do conhecimento na equipe. Isso se deve principalmente ao fato de parte da equipe ter trabalhado apenas no front-end ou back-end da aplicação na primeira release. Esta circunstância dificultou a eleição de uma atividade base para a definição de um ponto.  
 
 Assim, a pontuação foi realizada da seguinte forma:
 * **PP:** Histórias muito pequenas/simples.
@@ -25,7 +25,7 @@ Assim, o tamanho de uma história pôde ser estimada levando em consideração e
 Apesar da equipe ter definido os valores 20 e 40 na escala (adaptada) de _Fibonacci_, histórias classificadas com essas notas serão quebradas em histórias menores, possíveis de serem realizadas em uma sprint.
 
 # Conversão das Escalas
-Analisando os pesos definidos em tamanhos de camisa nas primeiras sprints, e suas respectivas notas na nova escala a equipe pôde fazer a devida conversão, utilizando os seguintes pesos:
+Analisando os pesos definidos em tamanhos de camisa nas primeiras sprints, e suas respectivas notas na nova escala, a equipe pôde fazer a devida conversão, utilizando os seguintes pesos:
 
 * **PP:** 1 ponto na nova escala.
 * **P:** 2 pontos na nova escala.
