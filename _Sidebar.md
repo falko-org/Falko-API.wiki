@@ -45,7 +45,8 @@
 * [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-6-Resultados)
 
 ## Sprint 7
-
+* [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-7-Planejamento)
+* [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-7-Resultados)
 
 # Release 01
 
