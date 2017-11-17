@@ -50,7 +50,7 @@
 ## 2.2. O que deu errado? 
 
 * Interdependência entre histórias dificultou o desenvolvimento.
-  - Solução de problemas ficaram em branches específicas não na devel, onde estariam disponíveis para todo o grupo.
+  - Solução de problemas ficaram em branches específicas, não na devel, onde estariam disponíveis para todo o grupo.
 * Membros ausentes (Lucas e Kelvin viajaram).
 
 ## 2.3. Como melhorar?
@@ -80,11 +80,11 @@ O time conseguiu concluir mais pontos do que a última sprint, o que denota um c
 
 Nesta sprint também foram deixadas dívidas e o principal motivo foi a falta de conhecimento do grupo com relação a api do github que interferiu até mesmo na ordem de realização das histórias. Outro fator importante foi a ausência de dois membros da equipe que também contribuíram para a não realização de todas as histórias.
 
-Outro problema identificado foi a interdependência entre as histórias que impedem o avanço da equipe quando há dívidas técnicas, com isso a história US14 voltou para o backlog, pois há histórias que devem ser realizadas antes dela.
+Além disso a interdependência entre as histórias mostrou-se um problema, pois impede o avanço da equipe quando há dívidas técnicas, por esse motivo, a história US14 voltou para o backlog, pois há histórias que devem ser realizadas antes dela.
 
-Os super parings realizados contribuíram pois, a equipe realizou mais pareamentos. Outro pronto positivo que somou nessa sprint foi o feedback das atividades realizadas coletadas pelo scrum master de forma anônima o que possibilitou o trabalho em melhorias específicas para cada membro da equipe.
+Os super parings realizados contribuíram, pois a equipe realizou mais pareamentos. Do mesmo modo, o feedback das atividades realizadas, coletadas pelo scrum master de forma anônima, possibilitou melhorias específicas a cada membro da equipe.
 
-Por fim a última questão a ser tocada é que a reunião de sábado se mostrou muito efetiva já que presencialmente os membros trabalham mais e melhor.
+Por fim, a reunião de sábado se mostrou muito efetiva, uma vez que presencialmente os membros trabalham mais e melhor.
 
 Para a próxima sprint espera-se que os débitos sejam quitados, com o amadurecimento da equipe.
 
