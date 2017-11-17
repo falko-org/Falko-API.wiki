@@ -24,7 +24,7 @@
 ---
 # _How To_ Abrir Telegram pela linha de comando
 
-Alguns programas no linux, como o Telegram, Franz, entre outros, não são instalados no computador, e o único jeito de abrí-los é executando um arquivo executável.
+Alguns programas no linux, como o Telegram, Franz, entre outros, não são instalados no computador, e o único jeito de abrí-los é através de um arquivo executável.
 
 Isso é muito chato. Esse tutorial ensina a executar este tipo de programa de qualquer lugar com apenas um comando no terminal. Vamos usar o Telegram como exemplo:
 
@@ -32,7 +32,7 @@ Isso é muito chato. Esse tutorial ensina a executar este tipo de programa de qu
 ``` bash
 $ tar -xf tsetup.1.1.19.tar.xz
 ```
-Nesta pasta se ennconta o executável do Telegram. Basta executá-lo para que o aplicativo funcione. 
+Nesta pasta se encontra o executável do Telegram, logo, basta executá-lo para que o aplicativo funcione. 
 
 2. A pasta onde o telegram foi extraído deve ser movida para a ppasta /opt/ com o seguinte comando:
 ``` bash
