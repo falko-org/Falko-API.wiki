@@ -78,19 +78,19 @@
 
 Como citado anteriormente, a inexperiência do time comprometeu o desenvolvimento das histórias. Isso vê-se refletido no _burndown_, onde a maior parte das histórias não foi concluída. Além disso, percebe-se que os pontos começaram a ser queimados tardiamente (4 dias depois do início da sprint).
 
-Na sprint seguinte, deve-se fazer um esforça para que os pontos sejam não apenas queimados mais cedo, mas queimados por completo, não deixando dívidas. 
+Na sprint seguinte, deve-se fazer um esforço para que os pontos sejam não apenas queimados mais cedo, mas queimados por completo, não deixando dívidas. 
 
 # 4. Velocity
 ![Sprint 1 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-1.png)
 
 Devido à quantidade de histórias não concluídas, o velocity do time ficou bem abaixo do número de pontos planejados. 
 
-Na próxima sprint, a equipe deverá quitar as dívidas deixadas, com um planejamento com menos pontos, de forma equilibrada à produtividade observada. 
+Na próxima sprint, a equipe deverá quitar as dívidas deixadas e cumprir um planejamento com um número menor de pontos, de forma equilibrada à produtividade observada. 
 
 # 5. Relato do Scrum Master
-Nesta sprint muitas dívidas foram deixadas. As histórias, em sua maioria, foram apenas parcialmente completas. Isso se deu pelo fato do desnivelamento da equipe em geral. A dependência da equipe de MDS em soma à equipe de GPP que não tinha conhecimento completo dos dois âmbitos da aplicação (back e front-end) acabaram atrasando o desenvolvimento. Além disso, o final de semana foi inutilizado para a produção de código. 
+Nesta sprint muitas dívidas foram deixadas. As histórias, em sua maioria, foram apenas parcialmente completas. Isso se deu devido o desnivelamento da equipe em geral. A dependência da equipe de MDS em relação à equipe de GPP e a falta de conhecimento simultâneo dos dois âmbitos da aplicação (back e front-end) acabaram atrasando o desenvolvimento. Além disso, o final de semana foi inutilizado para a produção de código. 
 
-A equipe havia decidido que cada história seria completa (back-end e front-end), e não em duas histórias diferentes. Sabíamos que isto geraria um _overhead_ inicial, pois as histórias levariam muito tempo para serem concluídas, como pôde-se observar nesta sprint. Entretanto, o grupo ainda acredita que seja a melhor abordagem, pois ajuda a melhorar a disseminação do conhecimento da aplicação em sua totalidade. 
+A equipe havia decidido que cada história seria completa (back-end e front-end), e não dividida em duas histórias diferentes. Sabíamos que isto geraria um _overhead_ inicial, pois as histórias levariam muito tempo para serem concluídas, como foi possível observar nesta sprint. Entretanto, o grupo ainda acredita que seja a melhor abordagem, pois atua na disseminação do conhecimento da aplicação em sua totalidade. 
 
 Para a próxima sprint espera-se que os débitos sejam quitados, com o amadurecimento da equipe. Ademais, uma nova reunião no primeiro dia da sprint (sábado) será estabelecida, e os pareamentos serão alocados de forma a colaborar com estas atividades. 
 
