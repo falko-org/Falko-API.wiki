@@ -63,22 +63,24 @@ A equipe é formada por estudantes das disciplinas de Métodos de Desenvolviment
 
 | Membro do Time | Papel |
 | :-------: | :---: |
+| Adrianne Alves da Silva | Desenvolvedor |
 | Daniel Ashton Oda | Desenvolvedor |
-| Matheus Roberto Alves da Silva | Desenvolvedor |
-| Mateus de Oliveira Barbosa | Desenvolvedor |
-
-| Pedro Kelvin de Castro Moreira Batista | Desenvolvedor |
 | Leonardo Dos Santos Silva Barreiros | Desenvolvedor |
+| Mateus de Oliveira Barbosa | Desenvolvedor |
+| Matheus Roberto Alves da Silva | Desenvolvedor |
+| Pedro Kelvin de Castro Moreira Batista | Desenvolvedor |
 | Vinícius de Castro Cantuária | Desenvolvedor |
-| Lucas de Araújo Martins | Gerente de Projeto |
 | Álax de Carvalho Alves | Gerente de Projeto |
-| Thalisson Barreto de Melo Silva | Gerente de Projeto |
-| Matheus Richard Torres Gomes de Melo | Gerente de Projeto |
+| Lucas de Araújo Martins | Gerente de Projeto |
 | Matheus de Sousa Bernardo | Gerente de Projeto |
+| Matheus Richard Torres Gomes de Melo | Gerente de Projeto |
+| Thalisson Barreto de Melo Silva | Gerente de Projeto |
+
+
 
 ## 7. Prazo
 
-O projeto tem um prazo de realização de 129 dias, ou seja, do dia 07/08/2017 ao dia 13/12/2017, sendo que este período possui dois grandes marcos, ou _Releases_, onde cada uma aborda uma metodologia diferente de desenvolvimento e gerenciamento. Sendo a primeira _Release_ no dia 16/09/2017 e a segunda _Release_ no dia 13/08/2017. Sendo que a primeira parte do projeto será feita em uma abordagem tradicional do RUP - _Rational Unified Process_ e a segunda parte em uma metodologia de desenvolvimento Ágil, _Scrum_ e _XP_.
+O projeto tem um prazo de realização de 129 dias, ou seja, do dia 07/08/2017 ao dia 13/12/2017 e compreende, nesse período, dois grandes marcos, ou _Releases_, sendo que cada uma delas aborda uma metodologia diferente de desenvolvimento e gerenciamento. A primeira _Release_ será no dia 16/09/2017 e a segunda _Release_ no dia 13/08/2017. É preciso salientar que a primeira parte do projeto será feita em uma abordagem tradicional do RUP - _Rational Unified Process_, enquanto a segunda utilizará uma metodologia de desenvolvimento Ágil, _Scrum_ e _XP_.
 
 ## 8. Custo
 
