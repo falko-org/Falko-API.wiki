@@ -19,7 +19,7 @@ Esta sprint tem como objetivo quitar as dívidas deixadas da Sprint 01, entender
 ### Mudanças Realizadas
 Como apontado nos Resultados da Sprint 01, um dos grandes problema de não entregar as histórias foi o início tardio do desenvolvimento. Para sanar este problema o time optou por adicionar uma reunião de desenvolvimento no início da sprint (sábado). 
 
-Dois membros da equipe tinham viagens marcadas durante esta sprint. Para que nenhum pareamento fique prejudicado, optou-se por utilizar _super pairings_, com 4 pessoas em cada um deles. Assim nenhum membro ficará desamparado e haverá mais opções de horários para desenvolver em equipe. Por fim, acontecerão treinamentos para ajudar no nivelamento do conhecimento da equipe.
+Dois membros da equipe tinham viagens marcadas durante esta sprint. Para que nenhum pareamento fosse prejudicado, optou-se por utilizar _super pairings_, com 4 pessoas em cada um deles. Assim nenhum membro ficará desamparado e haverão mais opções de horários para desenvolver em equipe. Por fim, acontecerão treinamentos para ajudar no nivelamento do conhecimento da equipe.
 
 ## Papéis Scrum
 
