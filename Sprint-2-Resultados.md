@@ -92,7 +92,7 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 
 ## 6.1. Churn
 
-![Churn da sprint 2](https://imgur.com/ag2FlIw)
+![Churn da Sprint 2](https://imgur.com/ag2FlIw)
 
 ## 6.2. Duplicação
 
