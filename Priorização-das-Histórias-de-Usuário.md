@@ -2,10 +2,10 @@
 Este documento tem por objetivo explicitar como é feita a priorização das histórias de usuário da equipe Falko, juntamente ao seu cliente (João Guilherme).
 
 # 1. Reuniões Com o Cliente
-Semanalmente é realizada uma reunião com o cliente a fim de alinhar os _stakeholders_ (especialmente o cliente) quanto ao desenvolvimento das histórias. Além disso, os requisitos são refinados, e o cliente faz uma (nova) priorização do backlog, além de escrever os critérios de aceitação destas. A priorização feita segue o modelo a seguir.
+Semanalmente é realizada uma reunião com o cliente a fim de alinhar os _stakeholders_ (especialmente o cliente) quanto ao desenvolvimento das histórias. Além disso, os requisitos são refinados e o cliente faz uma (nova) priorização do backlog, além de escrever os critérios de aceitação destas. A priorização feita segue o modelo a seguir.
 
 # 2. Priorização das Histórias
-Em cada reunião semanal o cliente reprioriza as histórias de usuário, conforma sua visão do software avança. A priorização segue a seguinte estrutura:
+Em cada reunião semanal o cliente reprioriza as histórias de usuário, conforme a sua visão a respeito do software avança. A priorização segue a seguinte estrutura:
 
 <table>
   <tr>
@@ -25,4 +25,4 @@ Em cada reunião semanal o cliente reprioriza as histórias de usuário, conform
   </tr>
 </table>
 
-É importante destacar que, apesar da priorização, o cliente mostrou-se bastante flexível, e portanto a priorização por ele feita atuará como um indicador de onde a equipe deve focar, mas não necessariamente deve seguir à risca a ordem estabelecida.
+É importante destacar que, apesar da priorização, o cliente mostrou-se bastante flexível, portanto a priorização por ele feita atuará como um indicador de foco para a equipe, mas a ordem estabelecida não será necessariamente seguida à risca.

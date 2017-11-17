@@ -12,7 +12,7 @@ _* Pontuação atualizada após um sistema de pontuação numérica ser definido
 ## Introdução
 O objetivo desta sprint foi, quanto à equipe, dispersar o conhecimento da aplicação em seus dois âmbitos (back e front-end), portanto cada pareamento ficou responsável por finalizar suas histórias nestes dois campos.
 
-Devido à isto, a definição de um parâmetro para os Story Points foi prejudicada, e portanto a equipe utilizou a pontuação de histórias seguindo numerações de roupas (PP, P, M, G e GG). 
+Devido à isto, a definição de um parâmetro para os Story Points foi prejudicada, e portanto, a equipe utilizou a pontuação de histórias seguindo numerações de roupas (PP, P, M, G e GG). 
 
 ## Papéis Scrum
 

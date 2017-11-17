@@ -4,9 +4,11 @@
 
 **Data de Término:** 20/10/17
 
-**Pontos Planejados:** 5
+**Pontos Planejados:** 5 pontos
 
-**Pontos Totais:** _23*_
+**Dívidas técnicas:** 18 pontos
+
+**Pontos Totais:** _23 pontos*_
 
 _*Soma dos pontos planejados com os pontos de dívidas técnicas._
 
@@ -17,7 +19,7 @@ Esta sprint tem como objetivo quitar as dívidas deixadas da Sprint 01, entender
 ### Mudanças Realizadas
 Como apontado nos Resultados da Sprint 01, um dos grandes problema de não entregar as histórias foi o início tardio do desenvolvimento. Para sanar este problema o time optou por adicionar uma reunião de desenvolvimento no início da sprint (sábado). 
 
-Dois membros da equipe tinham viagens marcadas durante esta sprint. Para que nenhum pareamento fique prejudicado, optou-se por utilizar _super pairings_, com 4 pessoas em cada um deles. Assim nenhum membro ficará desamparado e haverá mais opções de horários para desenvolver em equipe. Por fim, acontecerão treinamentos para ajudar no nivelamento do conhecimento da equipe.
+Dois membros da equipe tinham viagens marcadas durante esta sprint. Para que nenhum pareamento fosse prejudicado, optou-se por utilizar _super pairings_, com 4 pessoas em cada um deles. Assim nenhum membro ficará desamparado e haverão mais opções de horários para desenvolver em equipe. Por fim, acontecerão treinamentos para ajudar no nivelamento do conhecimento da equipe.
 
 ## Papéis Scrum
 
@@ -37,22 +39,27 @@ Dois membros da equipe tinham viagens marcadas durante esta sprint. Para que nen
 | US14 - Manter História | :white_check_mark: |
 
 
-## US03
+### [US03 - Conectar Conta ao Github](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/16)
+* **Responsáveis:** Matheus Bernardo, Daniel Oda, Vinícius e Pedro kelvin.
+* **Pontuação:** G
+* **Pontuação na Nova Escala:** 8 pontos.
 
-![US03](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us03.png)
+### [US09 - Manter Release](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/17)
+* **Responsáveis:** Álax, Matheus Richard, Matheus Roberto e Leonardo.
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 2,5 pontos.
 
-## US09
+### [US10 - Manter Sprint](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/18)
+* **Responsáveis:** Lucas, Thalisson, Adrianne e Mateus Oliveira.
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 2,5 pontos.
 
-![US09](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us09.png)
+### [US12 - Manter Retrospectiva de Sprint](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/31)
+* **Responsáveis:** Álax, Matheus Richard, Matheus Roberto e Leonardo.
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 5 pontos.
 
-## US10
-
-![US10](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us10.png)
-
-## US12
-
-![US12](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us12.png)
-
-## US14
-
-![US14](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/us14.png)
+### [US14 - Manter História](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/19)
+* **Responsáveis:** Lucas, Thalisson, Adrianne e Mateus Oliveira.
+* **Pontuação:** M
+* **Pontuação na Nova Escala:** 5 pontos.

@@ -6,6 +6,7 @@
 |27/09/2017|0.2| Adicionando Folha de Estilo Rubocop| Álax Alves|
 |27/09/2017|0.3| Adicionando Folha de Estilo Ruby Style Guide| Álax Alves|
 |27/09/2017|1.0| Revisão geral do documento | Matheus Richard |
+|16/11/2017|1.1| Revisão da escrita | Adrianne Alves |
 
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -13,7 +14,7 @@
 3. [Rubocop Ruby Style Guide](#3-rubocop-ruby-style-guide-)
 
 # 1. Introdução
-Este projeto está divido em dois repositórios diferentes ([Back-End](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/) e [Front-End](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/)), portanto são utilizadas duas folhas de estilos para as respectivas linguagens (Ruby e Javascript). Para o repositório do back-end é utilizado o Rubocop, enquanto no front end utiliza-se a folha de estilo do AirBnB.
+Este projeto está divido em dois repositórios([Back-End](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/) e [Front-End](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/)), portanto são utilizadas duas folhas de estilos para as respectivas linguagens (Ruby e Javascript). Para o repositório do back-end utiliza-se o Rubocop e para o front end, a folha de estilo do AirBnB.
 
 # 2. Airbnb JavaScript Style Guide() {
 
