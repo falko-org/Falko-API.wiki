@@ -9,6 +9,8 @@
 | 22/08 | 0.5 | Corrigindo equações | Lucas Martins |
 | 22/08 | 0.6 | Corrigindo e revisando documento | Álax Alves |
 | 23/08 | 0.7 | Revisões Gerais e adicionando o nome do projeto| Matheus Richard |
+| 17/11 | 1.0 | Revisão de escrita | Adrianne Alves |
+
 ------------------------------------
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
@@ -26,27 +28,27 @@
 
 ## 1. Introdução
 
-Sabemos que no contexto atual da Engenharia de Software, o gerenciamento de projetos pode se tornar uma tarefa bastante difícil, principalmente em equipes inexperientes e/ou não maduras. Isso acontece, na maioria das vezes, devido ao ferramental, ora escasso ora engessado, entre outros fatores podem se tornar um grande desafio para os que desejam manter a rastreabilidade dentro do seu projeto.
+No contexto atual da Engenharia de Software o gerenciamento de projetos pode se tornar uma tarefa bastante difícil, principalmente em equipes inexperientes. Isso acontece, na maioria das vezes, devido ao ferramental, ora escasso ora engessado que, entre outros fatores, pode se tornar um grande desafio para os que desejam manter a rastreabilidade do projeto.
  
-Assim sendo, o sistema proposto no presente projeto tem a intenção de auxiliar gerentes de projetos, de maneira a desenvolver uma ferramenta livre - algo ainda inexistente no contexto de gerência de projetos - e também que seja capaz de integrar o ferramental identificado como necessário para o alinhamento, identificação e análise de riscos, interpretação de métricas de código, dentre outras que possibilitem a automatização de certas tarefas para o gerente.
+Assim sendo, o sistema proposto por este projeto tem a intenção de auxiliar gerentes de projetos através do desenvolvimento de uma ferramenta livre - algo ainda inexistente no contexto de gerência de projetos. Além disso, pretende-se com o mesmo integrar o ferramental identificado como necessário para o alinhamento, reconhecimento e análise de riscos, interpretação de métricas de código, dentre outros, que possibilitem a automatização das tarefas desenvolvidas pelo gerente.
 
 ## 2. Descrição do Projeto
 
-O Falko é um projeto inicialmente idealizado por um aluno da Engenharia de Software da Universidade de Brasília, João Guilherme, este o propôs como parte do seu Trabalho de Conclusão de Curso e tem como objetivo integrar ferramentas de gerência de Software, por meio da utilização do aprendizado de máquina para auxiliar no processo de tomada de decisões. O sistema contará com um ambiente totalmente automatizado, contando com uma interface amigável para o gestor, buscando assim, principalmente, integrar as ferramentas necessárias a um gerente ágil e oferecer maior facilidade ao seu trabalho.
+O Falko é um projeto inicialmente idealizado por um aluno da Engenharia de Software da Universidade de Brasília, João Guilherme, como parte do seu Trabalho de Conclusão de Curso. O objetivo principal dessa aplicação é integrar ferramentas de gerência de Software, por meio da utilização do aprendizado de máquina para auxiliar no processo de tomada de decisões. O sistema contará com um ambiente totalmente automatizado e uma interface amigável para o gestor, buscando assim, principalmente, reunir as ferramentas necessárias e oferecer maior facilidade ao trabalho de um gerente ágil.
 
 ## 3. Propósito do Projeto
 
-Em suma, o projeto tem como objetivo amenizar a sobrecarga imposta no cargo de gerência de Software, tornando a rastreabilidade e visibilidade do projeto bem maior, o que influencia diretamente na tomada de decisões, de modo que a ferramenta pode torná-las mais objetiva e rápida, ou seja, poderá influenciar quase que diretamente no projeto.
+Procura-se por meio do presente projeto amenizar a sobrecarga imposta ao cargo de gerência de Software, tornando maior a rastreabilidade e visibilidade do projeto, o que influencia diretamente na tomada de decisões. Dessa forma, a ferramenta a ser desenvolvida pode tornar essa tarefa mais objetiva e rápida, influenciando diretamente no projeto.
 
 ## 4. Oportunidade de Negócio
 
-Dentro da grande área de Software, observa-se que muitas vezes a parte gerencial ou é esquecida ou simplesmente negligenciada, muitas vezes por ser um processo bastante engessado e trabalhoso. Nesse contexto, o Falko vem para solucionar alguns dos desafios e problemas da gerência de projetos ágeis, ou muitas vezes apenas facilitar o monitoramento, rastreamento, tomada de decisão e etc.
+Dentro da grande área de Software, observa-se que muitas vezes a parte gerencial é esquecida ou simplesmente negligenciada, muitas vezes por ser um processo bastante engessado e trabalhoso. Nesse contexto, o Falko vem para solucionar alguns dos desafios e problemas da gerência de projetos ágeis, facilitando o monitoramento, rastreamento, tomada de decisão e etc.
 
 ## 5. Escopo do Projeto
 
 O objetivo inicial do Falko consiste em automatizar e consequentemente facilitar as tarefas envolvidas no processo de gestão de projetos de software através de um sistema interativo que permita ao gerente, de maneira sistemática, planejar, monitorar e avaliar a sua gestão de projetos.
 
-A plataforma irá contar com um apanhado de funcionalidades que permitirão a visualização de métricas, análise dinâmica de código, indicadores, gerenciamento de custos, entre outros. Todos esses dados apanhados e unificados na mesma plataforma possibilitarão uma maior rastreabilidade, o que consequentemente facilitaria bastante a execução do trabalho gerencial.
+A plataforma irá contar com um apanhado de funcionalidades que permitirão a visualização de métricas, análise dinâmica de código, indicadores, gerenciamento de custos, entre outros. Todos esses dados sintetizados e unificados na mesma plataforma possibilitarão uma maior rastreabilidade, o que consequentemente facilitará bastante a execução do trabalho gerencial.
 
 ## 6. Equipe e Papéis
 
@@ -64,7 +66,7 @@ A equipe é formada por estudantes das disciplinas de Métodos de Desenvolviment
 | Daniel Ashton Oda | Desenvolvedor |
 | Matheus Roberto Alves da Silva | Desenvolvedor |
 | Mateus de Oliveira Barbosa | Desenvolvedor |
-| Adrianne Alves da Silva | Desenvolvedor |
+
 | Pedro Kelvin de Castro Moreira Batista | Desenvolvedor |
 | Leonardo Dos Santos Silva Barreiros | Desenvolvedor |
 | Vinícius de Castro Cantuária | Desenvolvedor |
