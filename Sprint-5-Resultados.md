@@ -57,6 +57,7 @@
 ![Sprint 5 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-5.png)
 
 # 4. Velocity
+![Sprint 5 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-5.png)
 
 # 5. Relatos do Scrum Master
 
