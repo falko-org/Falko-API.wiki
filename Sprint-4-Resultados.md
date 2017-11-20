@@ -103,9 +103,14 @@
 
 ## 6.3 Cobertura de Testes
 
+![Imgur](https://i.imgur.com/NdwXBO1.png)
+
 ## 6.4. Quadro de conhecimento
 
 ## 6.4.1. Antes da sprint 4
 
+![Imgur](https://i.imgur.com/ceXdsnB.png)
+
 ## 6.4.2. Depois da sprint 4
 
+![Imgur](https://i.imgur.com/tbUdNum.png)
