@@ -1,0 +1,37 @@
+# Planejamento da Sprint 7
+
+**Data de Início:** 18/11/17
+
+**Data de Término:** 24/11/17
+
+**Total de Pontos Planejados:** 13
+
+
+## Introdução
+Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint, realizar a implementação da visualição do velocity, assim como realizar refatoração dos componentes e melhorias no que diz respeito à manutenabilidade do código.
+
+## Papéis Scrum
+
+* **Scrum Master:** Adrianne Alves
+
+* **Product Owner:** 
+
+## Histórias Alocadas para a Sprint
+
+### [US 19 - Visualizar Velocity]()
+* **Responsáveis:** Lucas, Roberto, Pedro e Adrianne
+* **Pontuação:** 8
+
+### [US 23 - Planejar Sprint (Front-End)]() 
+* **Responsáveis:** Matheus Bernardo, Daniel e Thalisson 
+* **Pontuação:** 5
+
+### [TS 06 - Refatorar componentes releases e sprints]()
+* **Responsáveis:** Richard, Lebron, Leonardo e Vinícius 
+
+### [TS 05 - Adapter para API]()
+* **Responsáveis:**  Álax
+
+### [TD 16 - Alocar História para Sprint]() 
+* **Responsáveis:** Matheus Bernardo, Daniel e Thalisson 
+* **Pontuação:** 2,5
