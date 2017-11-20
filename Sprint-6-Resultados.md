@@ -71,13 +71,27 @@
 
 ## 6.1 Churn
 
+![Imgur](https://i.imgur.com/GnsfGeq.png)
+
 ## 6.2 Duplicação
+
+![Imgur](https://i.imgur.com/g42YU3h.png)
+![Imgur](https://i.imgur.com/vE2FFpf.png)
+![Imgur](https://i.imgur.com/1KpehW9.png)
+![Imgur](https://i.imgur.com/ift2VEt.png)
+![Imgur](https://i.imgur.com/hAV2wtX.png)
+![Imgur](https://i.imgur.com/UnQflZu.png)
 
 ## 6.3 Cobertura
 
+![Imgur](https://i.imgur.com/DsdUe25.png)
+
 ## 6.4 Quadro de conhecimento
 
-## 6.4.1 Antes da sprint 1
+## 6.4.1 Antes da sprint 6
 
-## 6.4.2 Depois da sprint 1
+![Imgur](https://i.imgur.com/HBBravP.png)
 
+## 6.4.2 Depois da sprint 6
+
+![Imgur](https://i.imgur.com/Gfusrh4.png)
