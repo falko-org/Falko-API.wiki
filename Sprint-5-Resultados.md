@@ -62,3 +62,30 @@
 # 5. Relatos do Scrum Master
 
 # 6. Métricas
+
+## 6.1. Churn
+
+![Imgur](https://i.imgur.com/8qAYbJ3.png)
+
+## 6.2. Duplicação
+
+![Imgur](https://i.imgur.com/U6IRyaz.png)
+![Imgur](https://i.imgur.com/BXHLqds.png)
+![Imgur](https://i.imgur.com/Bz6TtMB.png)
+![Imgur](https://i.imgur.com/zHmm4wm.png)
+![Imgur](https://i.imgur.com/pCR3fHE.png)
+![Imgur](https://i.imgur.com/nOarr5v.png)
+
+## 6.3 Cobertura de Testes
+
+![Imgur](https://i.imgur.com/Oojk0rz.png)
+
+## 6.4. Quadro de conhecimento
+
+## 6.4.1. Antes da sprint 5
+
+![Imgur](https://i.imgur.com/mP2Hsxl.png)
+
+## 6.4.2. Depois da sprint 5
+
+![Imgur](https://i.imgur.com/HBBravP.png)
