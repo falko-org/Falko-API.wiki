@@ -14,7 +14,7 @@ Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint
 
 * **Scrum Master:** Adrianne Alves
 
-* **Product Owner:** 
+* **Product Owner:** Lucas Martins
 
 ## Histórias Alocadas para a Sprint
 
