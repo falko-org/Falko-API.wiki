@@ -84,3 +84,28 @@
 
 # 4. Velocity
 ![Sprint 4 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-4.png)
+
+# 5. Relatos do Scrum Master
+
+# 6. Métricas
+
+## 6.1. Churn
+
+![Imgur](https://i.imgur.com/HiOI4j7.png)
+
+## 6.2. Duplicação
+
+![Imgur](https://i.imgur.com/21imrho.png)
+![Imgur](https://i.imgur.com/xIL1FPR.png)
+![Imgur](https://i.imgur.com/sAlqdEx.png)
+![Imgur](https://i.imgur.com/LDUhIxZ.png)
+![Imgur](https://i.imgur.com/pFvI7aG.png)
+
+## 6.3 Cobertura de Testes
+
+## 6.4. Quadro de conhecimento
+
+## 6.4.1. Antes da sprint 4
+
+## 6.4.2. Depois da sprint 4
+
