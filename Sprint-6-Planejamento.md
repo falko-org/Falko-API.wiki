@@ -19,7 +19,7 @@ Essa Sprint tem como objetivo finalizar o Front-End dos casos de uso de históri
 
 ## Histórias Alocadas para a Sprint
 
-### [US 06 - Designar Membros (Fron-End)]()
+### [US 06 - Designar Membros (Front-End)]()
 * **Responsáveis:** Matheus Richard, Adrianne e Daniel Oda
 * **Pontuação:** 1,5
 
