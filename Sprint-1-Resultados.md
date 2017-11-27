@@ -105,6 +105,7 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 ![duplicação da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/duplicationsprint1.png)
 
 ## 6.3 Cobertura
+A cobertura de testes no BackEnd está num nível aceitável, em cerca de 82%. Porém ela deve ser aumentada para obedecer às exigências da disciplina (90% de cobertura).
 
 ![cobertura da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/coveragesprint1.png)
 
