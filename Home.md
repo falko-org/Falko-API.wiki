@@ -29,7 +29,7 @@ Este repositório é destinado apenas ao Back-End da aplicação. Para visualiza
 
 | Membros | E-mail | Github |
 | :-----: | :----: | :----: |
-|Adrianne Alves da Silva | adrianne.asengs@gmail.com | [drianne](https://github.com/drianne) |
+|Adrianne Alves da Silva | driah_as@hotmail.com | [drianne](https://github.com/drianne) |
 |Daniel Ashton Oda | danieloda35@gmail.com | [danieloda](https://github.com/danieloda) |
 |Leonardo Dos Santos Silva Barreiros | leossb36@gmail.com | [leossb36](https://github.com/leossb36) |
 |Mateus de Oliveira Barbosa | maaaaateeeeeus@gmail.com | [MateusO97](https://github.com/MateusO97)|
