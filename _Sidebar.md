@@ -11,6 +11,7 @@
 * [Folha de Estilo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Folha-de-Estilo)
 * [Esquema de Cores](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Esquema-de-Cores-Falko)
 * [Como Usar o Docker](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Como-Usar-o-Docker)
+* [O Padrão _Adapter_](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/O-Padrão-Adapter)
 * [Links e Comandos Úteis](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Links-e-Comandos-%C3%9Ateis)
 
 
