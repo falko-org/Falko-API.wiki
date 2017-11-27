@@ -19,18 +19,18 @@ Essa Sprint tem como objetivo finalizar o Front-End dos casos de uso de históri
 
 ## Histórias Alocadas para a Sprint
 
-### [US 06 - Designar Membros (Front-End)]()
+### [US 06 - Designar Membros (Front-End)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/134)
 * **Responsáveis:** Matheus Richard, Adrianne e Daniel Oda
 * **Pontuação:** 1,5
 
-### [US 08 - Visualizar Burndown]() 
+### [US 08 - Visualizar Burndown](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/113) 
 * **Responsáveis:** Matheus Bernardo, Matheus Roberto e Mateus de Oliveira 
 * **Pontuação:** 5
 
-### [US 15 - Pontuar História (Front-End)]()
+### [US 15 - Pontuar História (Front-End)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/133)
 * **Responsáveis:** Lucas, Leonardo e Vinícius 
 * **Pontuação:** 1,5
 
-### [US 16 - Alocar História para Sprint]()
+### [US 16 - Alocar História para Sprint](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/114)
 * **Responsáveis:** Pedro Kelvin, Álax e Thalisson
 * **Pontuação:** 5
