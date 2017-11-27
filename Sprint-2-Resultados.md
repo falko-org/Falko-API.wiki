@@ -95,6 +95,7 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 ![Churn da Sprint 2](https://i.imgur.com/9JV0l9X.png)
 
 ## 6.2. Duplicação
+Algumas controllers (Projects e Sprints) ficaram com uma nota muito baixa nesta sprint. Isso se deve ao fato que muitas das verificações feitas nessas controllers são parecidas. Deve-se lançar mão do uso das _helpers_ para evitar a duplicação de código.
 
 ![Imgur](https://i.imgur.com/PC5vThV.png)
 
