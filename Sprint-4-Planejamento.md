@@ -33,6 +33,6 @@ Nesta sprint as histórias relacionadas ao GitHub vão continuar seu desenvolvim
 * **Pontuação:** 2
 * **Observação:** Nessa sprint foi planejada a implementação apenas do _Back-End_ desta história.
 
-### [US22 - Manter Issue](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/155)
+### [US22 - Manter Issue](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/85)
 * **Responsáveis:** Thalisson, Lucas e Oda
 * **Pontuação:** 8
