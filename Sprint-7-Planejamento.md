@@ -22,16 +22,16 @@ Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint
 * **Responsáveis:** Lucas, Roberto, Pedro e Adrianne
 * **Pontuação:** 8
 
-### [US 23 - Planejar Sprint (Front-End)]() 
+### [US 23 - Planejar Sprint (Front-End)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
 * **Responsáveis:** Matheus Bernardo, Daniel e Thalisson 
 * **Pontuação:** 5
 
-### [TS 06 - Refatorar componentes releases e sprints]()
+### [TS 06 - Refatorar componentes releases e sprints](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/182)
 * **Responsáveis:** Richard, Lebron, Leonardo e Vinícius 
 
-### [TS 05 - Adapter para API]()
+### [TS 05 - Adapter para API](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/145)
 * **Responsáveis:**  Álax
 
-### [TD 16 - Alocar História para Sprint]() 
+### [TD 16 - Alocar História para Sprint](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
 * **Responsáveis:** Matheus Bernardo, Daniel e Thalisson 
 * **Pontuação:** 2,5
