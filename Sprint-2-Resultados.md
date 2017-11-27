@@ -99,7 +99,8 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 ![Imgur](https://i.imgur.com/PC5vThV.png)
 
 ## 6.3 Cobertura de Testes
-
+A cobertura de testes no BackEnd subiu nesta sprint para cerca de 85%, ficando mais próxima do mínimo exigido pela disciplina (90%). A equipe deve manter este ritmo para que não seja introduzido código não testado, e que partes não testadas sejam cobertas. 
+ 
 ![Imgur](https://i.imgur.com/rATAwzV.png)
 
 ## 6.4. Quadro de conhecimento
