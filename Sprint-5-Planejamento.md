@@ -19,18 +19,18 @@ Essa sprint tem como objetivo finalizar o backend dos casos de uso de histórias
 
 ## Histórias Alocadas para a Sprint
 
-### [US022 - Manter Issue (Só FrontEnd)]()
+### [US022 - Manter Issue (Só FrontEnd)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/155)
 * **Responsáveis:** Lucas, Thalisson, Daniel Oda
 * **Pontuação:** 4
 
-### [US011 - Manter Revisão de Sprint]() 
+### [US011 - Manter Revisão de Sprint](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/89) 
 * **Responsáveis:** Mateus de Oliveira, Pedro Kelvin, Vinícius Cantuária
 * **Pontuação:** 5
 
-### [US15 - Pontuar História (Só BackEnd)]()
+### [US15 - Pontuar História (Só BackEnd)](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/82)
 * **Responsáveis:** Álax, Leonardo, Matheus Roberto
 * **Pontuação:** 1,5
 
-### [US06 - Designar Membros (só BackEnd)]()
+### [US06 - Designar Membros (só BackEnd)](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/84)
 * **Responsáveis:** Adrianne, Matheus Richard, Matheus Bernardo
 * **Pontuação:** 1.5 pontos.
