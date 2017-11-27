@@ -84,7 +84,7 @@
 
 ## 6.3 Cobertura
 
-![Imgur](https://i.imgur.com/DsdUe25.png)
+![Sprint 6 - Cobertura](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/cobertura-sprint-6.png)
 
 ## 6.4 Quadro de conhecimento
 

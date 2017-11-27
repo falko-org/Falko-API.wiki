@@ -102,8 +102,7 @@
 ![Imgur](https://i.imgur.com/pFvI7aG.png)
 
 ## 6.3 Cobertura de Testes
-
-![Imgur](https://i.imgur.com/NdwXBO1.png)
+![Sprint 4 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/cobertura-sprint-4.png)
 
 ## 6.4. Quadro de conhecimento
 

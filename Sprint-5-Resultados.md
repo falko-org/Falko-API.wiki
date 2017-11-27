@@ -78,8 +78,7 @@
 
 ## 6.3 Cobertura de Testes
 
-![Imgur](https://i.imgur.com/Oojk0rz.png)
-
+![Sprint 5 - Cobertura](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/cobertura-sprint-5.png)
 ## 6.4. Quadro de conhecimento
 
 ## 6.4.1. Antes da sprint 5
