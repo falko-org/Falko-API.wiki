@@ -3,14 +3,15 @@
 ***
 
 ## Acesso à aplicação
-* **Ambiente de Produção**
-* **[Ambiente de Homologação](http://falko.solutions)**
+* **[Ambiente de Produção](http://falko.solutions)**
+* **[Ambiente de Homologação](http://homolog.falko.solutions)**
 ----------------------------------------------------------------------------------------------------------------
 
 # Equipe
 * [Folha de Estilo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Folha-de-Estilo)
 * [Esquema de Cores](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Esquema-de-Cores-Falko)
 * [Como Usar o Docker](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Como-Usar-o-Docker)
+* [O Padrão _Adapter_](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/O-Padrão-Adapter)
 * [Links e Comandos Úteis](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Links-e-Comandos-%C3%9Ateis)
 
 
@@ -43,6 +44,10 @@
 ## Sprint 6
 * [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-6-Planejamento)
 * [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-6-Resultados)
+
+## Sprint 7
+* [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-7-Planejamento)
+* [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-7-Resultados)
 
 # Release 01
 

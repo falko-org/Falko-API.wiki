@@ -101,10 +101,12 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 ![churn da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/churnsprint1.png)
 
 ## 6.2 Duplicação
+Observa-se que os arquivos mais críticos a serem refatorados são os testes de User e Project. Deve-se fazer utilização dos setups para evitar a duplicação de código nessas áreas.
 
 ![duplicação da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/duplicationsprint1.png)
 
 ## 6.3 Cobertura
+A cobertura de testes no BackEnd está num nível aceitável, em cerca de 82%. Porém ela deve ser aumentada para obedecer às exigências da disciplina (90% de cobertura).
 
 ![cobertura da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/coveragesprint1.png)
 

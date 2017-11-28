@@ -64,3 +64,29 @@ A equipe toda foi dividida em dois nessa sprint e todo o time trabalhou simultan
 Embora a semana tenha sido muito produtiva nem todos os membros puderam participar dos *super parings* por motivos de viagem ou outras atividades e a dívida técnica persistiu.
 
 # 6. Métricas
+
+## 6.1. Churn
+
+![Imgur](https://i.imgur.com/xggSowq.png)
+
+## 6.2. Duplicação
+
+![Imgur](https://i.imgur.com/nCObMjo.png)
+![Imgur](https://i.imgur.com/pO2efhg.png)
+![Imgur](https://i.imgur.com/XbNJiDI.png)
+![Imgur](https://i.imgur.com/obwGb6h.png)
+![Imgur](https://i.imgur.com/eyqOpRq.png)
+
+## 6.3 Cobertura de Testes
+
+![Imgur](https://i.imgur.com/5WIGATh.png)
+
+## 6.4. Quadro de conhecimento
+
+## 6.4.1. Antes da sprint 3
+
+![Imgur](https://i.imgur.com/ZAkAPEl.png)
+
+## 6.4.2. Depois da sprint 3
+
+![Imgur](https://i.imgur.com/wjsTgYp.png)

@@ -92,9 +92,17 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 
 ## 6.1. Churn
 
+![Churn da Sprint 2](https://i.imgur.com/9JV0l9X.png)
+
 ## 6.2. Duplicação
+Algumas controllers (Projects e Sprints) ficaram com uma nota muito baixa nesta sprint. Isso se deve ao fato que muitas das verificações feitas nessas controllers são parecidas. Deve-se lançar mão do uso das _helpers_ para evitar a duplicação de código.
+
+![Imgur](https://i.imgur.com/PC5vThV.png)
 
 ## 6.3 Cobertura de Testes
+A cobertura de testes no BackEnd subiu nesta sprint para cerca de 85%, ficando mais próxima do mínimo exigido pela disciplina (90%). A equipe deve manter este ritmo para que não seja introduzido código não testado, e que partes não testadas sejam cobertas. 
+ 
+![Imgur](https://i.imgur.com/rATAwzV.png)
 
 ## 6.4. Quadro de conhecimento
 
