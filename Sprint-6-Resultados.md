@@ -63,7 +63,7 @@
 ![Sprint 6 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-6.png)
 
 # 4. Velocity
-![Sprint 1 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-1.png)
+![Sprint 6 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-6.png)
 
 # 5. Relato do Scrum Master
 
