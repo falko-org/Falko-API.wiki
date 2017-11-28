@@ -54,4 +54,6 @@
 
 ## 6.4.1 Antes da sprint 6
 
+![Imgur](https://i.imgur.com/Gfusrh4.png)
+
 ## 6.4.2 Depois da sprint 6
