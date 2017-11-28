@@ -65,7 +65,7 @@
 ### 2.3.1. Must Have
 
 * Melhorar comunicação
-  * Avisar com antecedência atrasos e ausências
+  * Avisar com antecedência atrasos e auhttps://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-6-Resultados/_editsências
 * Comprometimento com o Stand-up (Presença e Pontualidade)
 * Sempre documentar critérios de aceitação das histórias da Sprint
 * Desenvolver uma cultura de “Código Coletivo”
@@ -80,10 +80,19 @@
 * Ambiente de Homologação
 
 # 3. Burndown Chart
+
 ![Sprint 4 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-4.png)
+
+O gráfico desta _sprint_ deixa claro mais uma vez a influência positiva das reuniões no sábado na produtividade da equipe. Pode-se perceber que os primeiros pontos foram queimados logo no segundo dia da _sprint_, o que demonstra uma equipe de desenvolvimento cada vez mais ágil. A partir de então os pontos continuaram a ser queimados de forma quase homogênea.
+
+É importante ressaltar que nesta _sprint_ todas as dívidas técnicas foram finalizadas, porém uma nova foi introduzida. A US12 foi enfim terminada após três _sprints_, mas o _front-end_ da US22 acabou não sendo concluído a tempo. Isto resultou em um débito de 4 pontos ao fim da _sprint_.
 
 # 4. Velocity
 ![Sprint 4 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-4.png)
+
+A pesar dos 20,5 pontos totais da _sprint_ não terem sido queimados por completo, a conclusão de dívidas técnicas antigas e de quase todas as _user stories_ planejadas resultou em um aumento na _Velocity_ da equipe, de 11,833 pontos para 13 pontos. 
+
+Com base no gráfico do _Velocity_ podemos inferir que a produtividade da equipe ainda está em uma crescente, mas se estabilizando aos poucos.
 
 # 5. Relatos do Scrum Master
 
