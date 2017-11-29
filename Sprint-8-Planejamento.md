@@ -1,0 +1,38 @@
+# Planejamento da Sprint 8
+
+**Data de Início:** 25/11/17
+
+**Data de Término:** 01/11/17
+
+
+## Introdução
+Essa Sprint tem como objetivo apresentar a visualização do gráfico EMV, uma das maiores prioridades do cliente, assim como quitar dividas de testes de FrontEnd e realizar validações para o usuário como forma apresentar feedbacks visuais do andamento do sistema para o usuário.
+
+## Papéis Scrum
+
+* **Scrum Master:** Mateus de Oliveira
+
+* **Product Owner:** Lucas Martins
+
+## Histórias Alocadas para a Sprint
+
+### [US 20 - Manter EVM](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/206)
+* **Responsáveis:** Lucas, Leonardo e Álax
+
+### [US 18 - Manter Feature](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/144) 
+* **Responsáveis:** Vinícius, Daniel e Thalisson 
+
+### [TS 06 - Refatorar componentes releases e sprints](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/182)
+* **Responsáveis:** Richard, Mateus de Oliveira, Leonardo e Vinícius 
+
+### [TS 05 - Adapter para API](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/145)
+* **Responsáveis:**  Álax
+
+### [TS 08 - Testes de Aceitação(Projetos e Usuário)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/203) 
+* **Responsáveis:** Richard, Adrianne e Pedro Kelvin 
+
+### [TS 09 - Validações](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/204) 
+* **Responsáveis:** Matheus Bernardo, Matheus Roberto, Mateus de Oliveira
+
+### [TS 04 - Testes Unitários](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/205) 
+* **Responsáveis:** Todos
