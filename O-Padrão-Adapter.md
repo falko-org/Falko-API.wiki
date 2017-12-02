@@ -1,4 +1,12 @@
+![](https://upload.wikimedia.org/wikipedia/commons/d/d7/ObjectAdapter.png)
+
 Um _adapter_ ou _wrapper_ fornece uma interface para diferentes classes para trabalhar em conjunto. No padrão _object adapter_, o módulo contém uma instância da classe que ele "engloba". Nessa situação, o _wrapper_ faz as chamadas para a instância do objeto "englobado".
+
+Em resumo, o padrão de projetos Adapter consiste em adaptar a interface de uma classe ou objeto para ser usada de outra forma, porém sem alterar a interface ou implementação.
+
+Um caso comum é quando desenvolvemos um código cliente que pretende usar diversas fontes heterogêneas. 
+
+O principal trunfo do padrão de projetos Adapter é permitir reuso do código de forma consistente, mantendo compatibilidade com outras bibliotecas e versões anteriores de código. Uma classe adaptadora nada mais é do que uma classe que implementa a interface que se deseja usar e delega a real execução para uma classe terceira que possui a implementação que desejamos usar.
 
 # GitHub Adapter
 
