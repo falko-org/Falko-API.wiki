@@ -1,4 +1,8 @@
-![](https://upload.wikimedia.org/wikipedia/commons/d/d7/ObjectAdapter.png)
+_Diagrama de representação do padrão Adapter_
+
+<div align="center" >
+  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/ObjectAdapter.png"</img></a>
+</div>
 
 Um _adapter_ ou _wrapper_ fornece uma interface para diferentes classes para trabalhar em conjunto. No padrão _object adapter_, o módulo contém uma instância da classe que ele "engloba". Nessa situação, o _wrapper_ faz as chamadas para a instância do objeto "englobado".
 
