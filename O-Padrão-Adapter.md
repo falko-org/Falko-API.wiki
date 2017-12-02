@@ -8,6 +8,9 @@ Percebemos que estávamos violando alguns princípios, como "Separation of conce
 
 # Nosso código antes do Adapter
 
+![https://i.imgur.com/o8W78SU.png](https://i.imgur.com/o8W78SU.png)
+
 # Nosso código depois do Adapter
+
 ![https://imgur.com/q3GMQK7](https://i.imgur.com/q3GMQK7.png)
 
