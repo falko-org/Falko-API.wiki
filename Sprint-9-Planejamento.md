@@ -18,34 +18,34 @@ Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint
 
 ## Histórias Alocadas para a Sprint
 
-### [US 20 - Manter EVM (Dívida)](Dívida)
+### [US 20 - Manter EVM (Dívida)](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/153)
 * **Responsáveis:** Lucas, Leonardo e Álax.
 * **Pontuação:** 4
 
-### [US21 - Manter Nota] 
+### [US21 - Manter Nota](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/163) 
 * **Responsáveis:** Daniel, Pedro e Mateus Oliveira 
 * **Pontuação:** 5
 
-### [TS 06 - Refatorar Componentes Releases e Sprint (Dívida)](Dívida)
+### [TS 06 - Refatorar Componentes Releases e Sprint (Dívida)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/182)
 * **Responsáveis:** Matheus Richard e Vinícius. 
 
-### [TS 04 - Testes unitários (FrontEnd)](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/145)
+### [TS 04 - Testes unitários (FrontEnd)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/205)
 * **Responsáveis:**  Matheus Bernardo
 
 ### [WebHook](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
 * **Responsáveis:** Matheus Bernardo
 
-### [US 17(back) - Manter Épico](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
+### [US 17(back) - Manter Épico](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/164) 
 * **Responsáveis:** Thalisson 
 * **Pontuação:** 2,5
 
-### [US 24 - Gráfico de issues](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
+### [US 24 - Gráfico de issues](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/165) 
 * **Responsáveis:** Matheus Roberto e Adrianne 
 * **Pontuação:** 5
 
-### [TS 07 - Wiki](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
+### [TS 07 - Wiki]() 
 * **Responsáveis:** Mateus Oliveira e Adrianne 
 
-### [US18 - Manter Feature(Dívida)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
+### [US18 - Manter Feature(Dívida)](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/144) 
 * **Responsáveis:** Vinícius, Daniel e Thalisson 
 * **Pontuação:** 5
