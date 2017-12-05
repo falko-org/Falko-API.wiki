@@ -18,20 +18,34 @@ Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint
 
 ## Histórias Alocadas para a Sprint
 
-### [US 19 - Visualizar Velocity]()
-* **Responsáveis:** Lucas, Roberto, Pedro e Adrianne
-* **Pontuação:** 8
+### [US 20 - Manter EVM (Dívida)](Dívida)
+* **Responsáveis:** Lucas, Leonardo e Álax.
+* **Pontuação:** 4
 
-### [US 23 - Planejar Sprint (Front-End)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
-* **Responsáveis:** Matheus Bernardo, Daniel e Thalisson 
+### [US21 - Manter Nota] 
+* **Responsáveis:** Daniel, Pedro e Mateus Oliveira 
 * **Pontuação:** 5
 
-### [TS 06 - Refatorar componentes releases e sprints](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/182)
-* **Responsáveis:** Richard, Lebron, Leonardo e Vinícius 
+### [TS 06 - Refatorar Componentes Releases e Sprint (Dívida)](Dívida)
+* **Responsáveis:** Matheus Richard e Vinícius. 
 
-### [TS 05 - Adapter para API](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/145)
-* **Responsáveis:**  Álax
+### [TS 04 - Testes unitários (FrontEnd)](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/145)
+* **Responsáveis:**  Matheus Bernardo
 
-### [TD 16 - Alocar História para Sprint](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
-* **Responsáveis:** Matheus Bernardo, Daniel e Thalisson 
+### [WebHook](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
+* **Responsáveis:** Matheus Bernardo
+
+### [US 17(back) - Manter Épico](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
+* **Responsáveis:** Thalisson 
 * **Pontuação:** 2,5
+
+### [US 24 - Gráfico de issues](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
+* **Responsáveis:** Matheus Roberto e Adrianne 
+* **Pontuação:** 5
+
+### [TS 07 - Wiki](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
+* **Responsáveis:** Mateus Oliveira e Adrianne 
+
+### [US18 - Manter Feature(Dívida)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/153) 
+* **Responsáveis:** Vinícius, Daniel e Thalisson 
+* **Pontuação:** 5
