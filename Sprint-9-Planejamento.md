@@ -8,7 +8,7 @@
 
 
 ## Introdução
-Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint, realizar a implementação da visualização do velocity, assim como realizar refatoração dos componentes e melhorias no que diz respeito à manutenabilidade do código.
+Essa Sprint tem como objetivo finalizar a visualização do gráfico EVM, fazer os testes unitários do front end e finalizar a refatoração dos componentes de Release e Sprint. Assim como terminar o Manter Featuer e as histórias que foram alocadas nesta sprint.
 
 ## Papéis Scrum
 
