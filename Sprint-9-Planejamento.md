@@ -4,7 +4,7 @@
 
 **Data de Término:** 08/12/17
 
-**Total de Pontos Planejados:** 36,5
+**Total de Pontos Planejados:** 29,5
 
 
 ## Introdução
