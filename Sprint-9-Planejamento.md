@@ -1,6 +1,6 @@
 # Planejamento da Sprint 9
 
-**Data de Início:** 01/12/17
+**Data de Início:** 02/12/17
 
 **Data de Término:** 08/12/17
 
