@@ -20,6 +20,14 @@ Nesta sprint as histórias relacionadas ao GitHub vão continuar seu desenvolvim
 
 ## Histórias Alocadas para a Sprint
 
+| História | É Dívida Técnica? |
+| -------- | :----: |
+| US 12 - Manter Retrospectiva | :white_check_mark: |
+| US 14 - Manter História | :white_check_mark: |
+| US 22 - Manter Issue | :x: |
+| US 07 - Manter GPA | :x: |
+| TS 03 - Vue X | :x: |
+
 ### [US07 - Visualizar GPA](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/100)
 * **Responsáveis:** Álax, Pedro e Adrianne
 * **Pontuação:** 5
