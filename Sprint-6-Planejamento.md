@@ -10,6 +10,9 @@
 ## Introdução
 Essa Sprint tem como objetivo finalizar o Front-End dos casos de uso de histórias bem como realizar a visualização de gráficos exigidos pelo cliente.
 
+### Mudanças Realizadas
+
+Na Sprint passada o grupo conseguiu alcançar um ótimo rendimento nos objetivos traçados, e por isso não foram propostas mudanças em termos de desenvolvimento para a Sprint atual. A única mudança que ocorreu foi devido aos atrasos constantes nas reuniões por parte dos membros, e para isso foi proposto que estes fossem penalizados comprando chocolate para todos. Isso surtiu efeito e os membros se empenharam mais para ir às reuniões.
 
 ## Papéis Scrum
 
