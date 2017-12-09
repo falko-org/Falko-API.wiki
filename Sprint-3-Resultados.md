@@ -15,6 +15,12 @@
 ---
 # 1. Revisão
 
+| História | Foi concluída? |
+| -------- | :----: |
+| US 12 - Manter Retrospectiva | :x: |
+| US 04 - Importar Repositório | :white_check_mark: |
+| US 05 - Listar Possíveis Projetos | :white_check_mark: |
+
 ## 1.1. O que foi feito?
 
 * US05 - Completa
