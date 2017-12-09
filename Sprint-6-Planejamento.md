@@ -19,6 +19,13 @@ Essa Sprint tem como objetivo finalizar o Front-End dos casos de uso de históri
 
 ## Histórias Alocadas para a Sprint
 
+| História | É Dívida Técnica? |
+| -------- | :----: |
+| US06 - Designar Membros  | :x: | 
+| US08 - Visualizar Burndown | :x: |
+| US15 - Pontuar História | :x: |
+| US16 - Alocar História para Sprint  | :x: |
+
 ### [US 06 - Designar Membros (Front-End)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/134)
 * **Responsáveis:** Matheus Richard, Adrianne e Daniel Oda
 * **Pontuação:** 1,5
