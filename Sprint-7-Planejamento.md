@@ -18,6 +18,14 @@ Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint
 
 ## Histórias Alocadas para a Sprint
 
+| História | É Dívida Técnica? |
+| -------- | :----: |
+| US 19 - Visualizar Velocity | :x: |
+| US 23- Planejar Sprint  | :white_check_mark: |
+| TS 06 - Refatorar Componentes Releases e Sprint | :x: |
+| TS 05 - Adapter para API | :x: |
+| TS 16 - Alocar História para Sprint | :white_check_mark: |
+
 ### [US 19 - Visualizar Velocity]()
 * **Responsáveis:** Lucas, Roberto, Pedro e Adrianne
 * **Pontuação:** 8
