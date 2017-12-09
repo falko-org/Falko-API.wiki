@@ -19,6 +19,13 @@ Essa sprint tem como objetivo finalizar o backend dos casos de uso de histórias
 
 ## Histórias Alocadas para a Sprint
 
+| História | É Dívida Técnica? |
+| -------- | :----: |
+| US022 - Manter Issue | :white_check_mark: | 
+| US011 - Manter Revisão de Sprint | :x: |
+| US15 - Pontuar História | :x: |
+| US06 - Designar Membros | :x: |
+
 ### [US022 - Manter Issue (Só FrontEnd)](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/155)
 * **Responsáveis:** Lucas, Thalisson, Daniel Oda
 * **Pontuação:** 4
