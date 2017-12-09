@@ -62,10 +62,18 @@
 # 3. Burndown Chart
 ![Sprint 6 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-6.png)
 
+Como pode ser visto no gráfico, o desenvolvimento das histórias começaram cedo e os pontos foram queimados rapidamente. Entretanto, os integrantes do grupo que acabaram suas tarefas rapidamente não auxiliaram os demais que estavam com dificuldades para realizar suas histórias. Aliado também com a falta de proatividade dos membros que estavam realizando uma história mais difícil, e isso impossibilitou a queima de todos os pontos, deixando dívida para a próximo Sprint. 
+
 # 4. Velocity
 ![Sprint 6 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-6.png)
 
+Nessa Sprint se pode ver que o grupo evoluiu em termos de saber sua capacidade para queimar os pontos. Conseguimos na Sprint passada completá-la sem nenhuma dívida e nessa Sprint fizemos um planejamento que foi próximo de ser alcançado com sucesso.
+
 # 5. Relato do Scrum Master
+
+Essa Sprint o grupo de MDS se mostrou mais independente e assumiu algumas responsabilidades sozinhos. As histórias terminaram relativamente rápidas, e isso foi reflexo do empenho da equipe nos pareamentos. 
+
+Entretanto, isso também foi em partes um aspecto negativo, pois os membros que terminaram suas histórias não se disponibilizaram para ajudar aqueles que ainda não tinham terminado, e somado a isso alguns membros também não requisitaram ajuda. Logo, houve uma certa falha na comunicação entre pareamentos diferentes, o que levou no atraso de uma história. 
 
 # 6. Métricas
 
