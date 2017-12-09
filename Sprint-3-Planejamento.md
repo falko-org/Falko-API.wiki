@@ -6,7 +6,9 @@
 
 **Pontos Planejados:** 13
 
-**Pontos Totais:** 16
+**Pontos Totais:** 16*
+
+_*Soma dos pontos planejados com os pontos de dívidas técnicas._
 
 ## Introdução
 
