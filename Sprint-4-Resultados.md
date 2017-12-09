@@ -65,7 +65,7 @@
 ### 2.3.1. Must Have
 
 * Melhorar comunicação
-  * Avisar com antecedência atrasos e auhttps://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-6-Resultados/_editsências
+  * Avisar com antecedência atrasos e ausências
 * Comprometimento com o Stand-up (Presença e Pontualidade)
 * Sempre documentar critérios de aceitação das histórias da Sprint
 * Desenvolver uma cultura de “Código Coletivo”
