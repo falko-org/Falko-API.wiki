@@ -87,31 +87,32 @@
 * Terminar o Projeto
 
 # 3. Burndown Chart
+![Sprint 2 - Burndown](https://imgur.com/kwKbrOy)
 
-
+ 
 # 4. Velocity
+![Sprint 2 - Velocity](https://imgur.com/f3IbqKA)
 
 # 5. Relato do Scrum Master
 
+Semana muito improdutiva da equipe, poucas reuniões diárias devido ao fato de poucas pessoas estarem na faculdade. Alguns membros do grupo não apareceram e não deram notícia do que estava acontecendo. De forma geral os pareamentos não tiveram a frequência de reuniões desejadas. 
+
 # 6. Métricas
 
-## 6.1 Churn
+## 6.1. Churn
 
 
-
-## 6.2 Duplicação
-
+## 6.2. Duplicação
 
 
-## 6.3 Cobertura
+## 6.3 Cobertura de Testes
 
+## 6.4. Quadro de conhecimento
 
+## 6.4.1. Antes da sprint 2
 
-## 6.4 Quadro de conhecimento
+![quadro de conhecimento antes](https://i.imgur.com/4zH6t6w.png)
 
-## 6.4.1 Antes da sprint 6
+## 6.4.2. Depois da sprint 2
 
-
-
-## 6.4.2 Depois da sprint 6
-
+![quadro de conhecimento depois](https://i.imgur.com/IwVHoPz.png)
