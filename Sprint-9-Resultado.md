@@ -35,6 +35,7 @@
  * US 24 - Gráfico de issues
  * WebHook
  * US 24 - Gráfico de issues
+ * TS 04- Testes Unitários (40% de cobertura)
 
 ## 1.2. O não foi feito e por que não foi feito?
 
@@ -47,7 +48,7 @@
    - Dificuldade no entendimento da história
 
  * TS 04- Testes Unitários
-   - Falta de proatividade
+   - Falta de proatividade e conhecimento do time
 
  * US 17 - Manter Épico
    - Complexidade
