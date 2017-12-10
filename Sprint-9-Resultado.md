@@ -18,13 +18,13 @@
 
 | História | Foi concluída? |
 | -------- | :----: |
-| US20 - Manter EVM  | :heavy_plus_sign:  / :heavy_minus_sign: | 
-| US21 - Manter Nota  | :white_check_mark: | 
+| US20 - Manter EVM  | :x: | 
+| US21 - Manter Nota  | :x: | 
 | TS 06 - Refatorar Componentes Releases e Sprint | :white_check_mark: |
-| TS 04 - Testes unitários (FrontEnd) | :white_check_mark: |
-| WebHook  | :heavy_plus_sign:  / :heavy_minus_sign:  |
-| US 17 - Manter Épico  | :x:  |
-| US 24 - Gráfico de issues  | :x: |
+| TS 04 - Testes unitários (FrontEnd) | :x: |
+| WebHook  | :white_check_mark:  |
+| US 17 - Manter Épico  | :heavy_plus_sign:  / :heavy_minus_sign:  |
+| US 24 - Gráfico de issues  | :white_check_mark: |
 | TS ? - Wiki  | :x:  |
 | US18 - Manter Feature(Front )  | :x: |
 
