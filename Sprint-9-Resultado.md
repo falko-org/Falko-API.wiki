@@ -31,7 +31,7 @@
 
 ## 1.1 O que foi feito?
  * TS 06 - Refatorar Componentes Releases e Sprint
- * US 17 - Manter Épico
+ * US 17 - Manter Épico (Back-End)
  * US 24 - Gráfico de issues
  * WebHook
  * US 24 - Gráfico de issues
