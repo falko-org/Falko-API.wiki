@@ -1,0 +1,117 @@
+# Sumário
+
+1. [Revisão](#1-revisão)
+
+2. [Retrospectiva](#2-retrospectiva)
+
+3. [Burndown Chart](#3-burndown-chart)
+
+4. [Velocity](#4-velocity)
+
+5. [Relato do Scrum Master](#5-relato-do-scrum-master)
+
+6. [Métricas](#6-métricas)
+
+---
+
+# 1. Revisão
+
+| História | Foi concluída? |
+| -------- | :----: |
+| US20 - Manter EVM  | :heavy_plus_sign:  / :heavy_minus_sign: | 
+| US21 - Manter Nota  | :white_check_mark: | 
+| TS 06 - Refatorar Componentes Releases e Sprint | :white_check_mark: |
+| TS 04 - Testes unitários (FrontEnd) | :white_check_mark: |
+| WebHook  | :heavy_plus_sign:  / :heavy_minus_sign:  |
+| US 17 - Manter Épico  | :x:  |
+| US 24 - Gráfico de issues  | :x: |
+| TS ? - Wiki  | :x:  |
+| US18 - Manter Feature(Front )  | :x: |
+
+
+## 1.1 O que foi feito?
+ * TS 06 - Refatorar Componentes Releases e Sprint
+ * US 17 - Manter Épico
+ * US 24 - Gráfico de issues
+ * WebHook
+ * US 24 - Gráfico de issues
+
+## 1.2. O não foi feito e por que não foi feito?
+
+ * US20 - Manter EVM (Back e Front)
+   - Complexidade
+   - Falta de pareamentos
+
+ * US21 - Manter Nota
+   - Falta de pareamentos
+   - Dificuldade no entendimento da história
+
+ * TS 04- Testes Unitários
+   - Falta de proatividade
+
+ * US 17 - Manter Épico
+   - Complexidade
+
+ * TS ? - Wiki
+   - Preocupação com outras histórias
+
+ * US18 - Manter Feature
+   - Complexidade
+   - Acoplamento das histórias
+
+
+# 2. Retrospectiva
+
+## 2.1. O que deu certo?  
+
+* Gráficos estão saindo com mais facilidade
+* Pareamentos com grupos menores
+* Cobertura de teste do front-end aumentou
+
+## 2.2. O que deu errado? 
+
+* Falta de pareamentos
+* Membros ausentes
+* Histórias com complexidade muito alta
+* Dispersão no final do semestre
+* Falta de comunicação do grupo
+
+
+## 2.3. Como melhorar?
+### 2.3.1. Must Have
+* Foco na última sprint 
+* Pareamento presencial todos os dias
+
+
+### 2.3.2. Nice To Have
+* Terminar o Projeto
+
+# 3. Burndown Chart
+
+
+# 4. Velocity
+
+# 5. Relato do Scrum Master
+
+# 6. Métricas
+
+## 6.1 Churn
+
+
+
+## 6.2 Duplicação
+
+
+
+## 6.3 Cobertura
+
+
+
+## 6.4 Quadro de conhecimento
+
+## 6.4.1 Antes da sprint 6
+
+
+
+## 6.4.2 Depois da sprint 6
+
