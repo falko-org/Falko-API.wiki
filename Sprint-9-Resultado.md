@@ -87,11 +87,11 @@
 * Terminar o Projeto
 
 # 3. Burndown Chart
-![Sprint 2 - Burndown](https://imgur.com/kwKbrOy)
+![Sprint 2 - Burndown](https://imgur.com/kwKbrOy.png)
 
  
 # 4. Velocity
-![Sprint 2 - Velocity](https://imgur.com/f3IbqKA)
+![Sprint 2 - Velocity](https://imgur.com/f3IbqKA.png)
 
 # 5. Relato do Scrum Master
 
