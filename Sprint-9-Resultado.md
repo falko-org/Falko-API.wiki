@@ -21,7 +21,7 @@
 | US20 - Manter EVM  | :x: | 
 | US21 - Manter Nota  | :x: | 
 | TS 06 - Refatorar Componentes Releases e Sprint | :white_check_mark: |
-| TS 04 - Testes unitários (FrontEnd) | :x: |
+| TS 04 - Testes unitários (FrontEnd) | :heavy_plus_sign:  / :heavy_minus_sign: |
 | WebHook  | :white_check_mark:  |
 | US 17 - Manter Épico  | :heavy_plus_sign:  / :heavy_minus_sign:  |
 | US 24 - Gráfico de issues  | :white_check_mark: |
