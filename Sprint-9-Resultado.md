@@ -111,8 +111,8 @@ Semana muito improdutiva da equipe, poucas reuniões diárias devido ao fato de 
 
 ## 6.4.1. Antes da sprint 9
 
-![quadro de conhecimento antes](https://imgur.com/yJI1f3E)
+![quadro de conhecimento antes](https://imgur.com/yJI1f3E.png)
 
 ## 6.4.2. Depois da sprint 9
 
-![quadro de conhecimento depois](https://imgur.com/yJI1f3E)
+![quadro de conhecimento depois](https://imgur.com/yJI1f3E.png)
