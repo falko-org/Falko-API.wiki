@@ -24,7 +24,7 @@
 | TS09 - Validações no FrontEnd | :white_check_mark: |
 | US18 - Manter Feature  | :heavy_plus_sign:  / :heavy_minus_sign:  |
 | TS06 - Refatorar os componentes Releases e Sprints  | :x:  |
-| TS04 - Testes Unitários  | :x: |
+| TS04 - Testes Unitários  | :heavy_plus_sign:  / :heavy_minus_sign: |
 
 ## 1.1 O que foi feito?
  * US20 - Manter EVM (BackEnd)
