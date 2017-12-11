@@ -18,13 +18,14 @@
 
 | História | Foi concluída? |
 | -------- | :----: |
-| US20 - Manter EVM  | :heavy_plus_sign:  / :heavy_minus_sign: | 
 | TS05 - Adapter para API  | :white_check_mark: | 
 | TS08 - Testes de Aceitação | :white_check_mark: |
 | TS09 - Validações no FrontEnd | :white_check_mark: |
 | US18 - Manter Feature  | :heavy_plus_sign:  / :heavy_minus_sign:  |
-| TS06 - Refatorar os componentes Releases e Sprints  | :x:  |
+| US20 - Manter EVM  | :heavy_plus_sign:  / :heavy_minus_sign: | 
 | TS04 - Testes Unitários  | :heavy_plus_sign:  / :heavy_minus_sign: |
+| TS06 - Refatorar os componentes Releases e Sprints  | :x:  |
+
 
 ## 1.1 O que foi feito?
  * US20 - Manter EVM (BackEnd)
