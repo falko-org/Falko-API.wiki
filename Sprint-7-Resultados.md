@@ -90,7 +90,7 @@ A equipe decidiu que para testar a aplicação devemos utilizá-la para planejar
 
 ## 6.3.1 Antes da sprint 7
 
-![Imgur](https://i.imgur.com/Gfusrh4.png)
+![](http://i64.tinypic.com/2yxp2t2.png)
 
 ## 6.3.2 Depois da sprint 7
 
