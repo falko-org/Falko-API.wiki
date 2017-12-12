@@ -39,7 +39,7 @@ Nesta sprint as histórias relacionadas ao GitHub vão continuar seu desenvolvim
 * **Pontuação:** 3
 
 ### [US14 - Manter História](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/19)
-* **Responsáveis:** Vinicius, Lebron, Leo e Roberto
+* **Responsáveis:** Vinicius, Mateus Oliveira, Leo e Roberto
 * **Pontuação:** 2
 * **Observação:** Nessa sprint foi planejada a implementação apenas do _Back-End_ desta história.
 
