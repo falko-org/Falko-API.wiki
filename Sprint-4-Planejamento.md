@@ -10,9 +10,11 @@
 
 ## Introdução
 
-Nesta sprint as histórias relacionadas ao GitHub vão continuar seu desenvolvimento. Além disso, da serão iniciadas as implementações do sistema de User Stories e Issues.
+Nesta sprint a equipe seguirá implementando as histórias relacionadas ao GitHub. Além disso, serão iniciadas as implementações do sistema de User Stories e Issues.
 
 ### Mudanças Realizadas
+
+Nesta sprint será realizado um treinamento de bootstrap, a fim de que o time compreenda coisas básicas a respeito do sistema de grid e seja capaz de utilizar as classes fornecidas pelo framework, reduzindo o overhead no desenvolvimento do frontEnd.
 
 ## Papéis Scrum
 
