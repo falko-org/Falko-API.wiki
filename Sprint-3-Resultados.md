@@ -86,6 +86,8 @@ Embora a semana tenha sido muito produtiva nem todos os membros puderam particip
 ![Imgur](https://i.imgur.com/obwGb6h.png)
 ![Imgur](https://i.imgur.com/eyqOpRq.png)
 
+Alguns arquivos críticos da sprint passada melhoraram suas métricas nesta sprint. O `sprints_controller.rb` manteve sua nota F, entretanto com 9 issues a menos. O arquivo `projects_controller.rb`, por sua vez, diminuiu sua duplicação e passou a ser julgado com a nota D, ao invés de F.
+
 ## 6.3 Cobertura de Testes
 
 ![Imgur](https://i.imgur.com/5WIGATh.png)
