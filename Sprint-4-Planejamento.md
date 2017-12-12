@@ -12,6 +12,8 @@
 
 Nesta sprint as histórias relacionadas ao GitHub vão continuar seu desenvolvimento. Além disso, da serão iniciadas as implementações do sistema de User Stories e Issues.
 
+### Mudanças Realizadas
+
 ## Papéis Scrum
 
 * **Scrum Master:** Lucas Martins
