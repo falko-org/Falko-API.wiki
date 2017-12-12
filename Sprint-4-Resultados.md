@@ -113,6 +113,8 @@ Com base no gráfico do _Velocity_ podemos inferir que a produtividade da equipe
 ## 6.3 Cobertura de Testes
 ![Sprint 4 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/cobertura-sprint-4.png)
 
+Nesta sprint a cobertura de testes (back-end) deu um salto de quase 10%, atingindo, pela primeira vez, o mínimo exigido pela disciplina. 
+
 ## 6.4. Quadro de conhecimento
 
 ## 6.4.1. Antes da sprint 4
