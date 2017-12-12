@@ -74,31 +74,32 @@
 * Parear todos os dias.
 
 # 3. Burndown Chart
-
+![](http://i66.tinypic.com/ru2z3k.png)
+Devido a trabalhos e atividades importantes de outras disciplinas a equipe não conseguiu se dedicar tanto de começo, e por isso os pontos demoraram a queimar.
 
 # 4. Velocity
+![](http://i66.tinypic.com/34gaxr9.png)
+
 
 # 5. Relato do Scrum Master
+A partir dessa Sprint notou-se que devido a o projeto estar perto de seu prazo, seria importante resolver mais histórias técnicas para melhorar a qualidade do nosso software antes de termos ainda mais componentes para refatorar. Nessa Sprint também a maioria dos estudantes estava com outras atividades importantes da faculdade, trabalhos finais e por isso a equipe não conseguiu se dedicar tanto ao projeto, demorando assim para queimar os pontos.
+
 
 # 6. Métricas
 
-## 6.1 Churn
+## 6.1 Duplicação
 
 
 
-## 6.2 Duplicação
+## 6.2 Cobertura
 
 
 
-## 6.3 Cobertura
+## 6.3 Quadro de conhecimento
+
+## 6.4.1 Antes da sprint 8
+![](http://i65.tinypic.com/2e0pgrr.png)
 
 
-
-## 6.4 Quadro de conhecimento
-
-## 6.4.1 Antes da sprint 6
-
-
-
-## 6.4.2 Depois da sprint 6
-
+## 6.4.2 Depois da sprint 8
+![](http://i68.tinypic.com/28laves.png)
