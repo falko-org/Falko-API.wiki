@@ -18,6 +18,16 @@ Essa Sprint tem como objetivo apresentar a visualização do gráfico EMV, uma d
 
 ## Histórias Alocadas para a Sprint
 
+| História | É Dívida Técnica? |
+| -------- | :----: |
+| US 20 - Manter EVM | :x: |
+| US 18- Manter Feature  | :x: |
+| TS 06 - Refatorar Componentes Releases e Sprint | :white_check_mark: |
+| TS 05 - Adapter para API | :white_check_mark: |
+| TS 16 - Alocar História para Sprint | :x: |
+| TS 09 - Validações | :x: |
+| TS 16 - Testes Unitários | :x: |
+
 ### [US 20 - Manter EVM](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/issues/206)
 * **Responsáveis:** Lucas, Leonardo e Álax
 
