@@ -10,6 +10,9 @@
 ## Introdução
 Essa sprint tem como objetivo finalizar o backend dos casos de uso de histórias para que na próxima sprint seja possivel a realização de gráficos e métricas exigidos pelo cliente.
 
+## Mudanças realizadas
+
+Cultura de comunicação de atrasos e ausências tornou-se mais rígida e as cobranças a respeito do stand-up maiores. Além disso, passou-se a realizar a documentação dos critérios de aceitação das histórias de maneira mais pontual. O time passou a ser responsável pelo código da aplicação, retirando a responsabilidade única de quem o desenvolveu.
 
 ## Papéis Scrum
 
