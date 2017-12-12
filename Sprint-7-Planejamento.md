@@ -8,7 +8,11 @@
 
 
 ## Introdução
-Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint, realizar a implementação da visualização do velocity, assim como realizar refatoração dos componentes e melhorias no que diz respeito à manutenabilidade do código.
+Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint, realizar a implementação da visualização do velocity, assim como realizar refatoração dos componentes e melhorias no que diz respeito à manutenabilidade do código. 
+
+## Mudanças Realizadas
+
+Nessa sprint foi necessário que scrum master estivesse mais atento aos membros de modo a sondar problemas pessoais que afetassem o seu desempenho no projeto, assim como possíveis impedimentos em relação às suas histórias, para tanto, foi realizado um acompanhamento diário e solicitação de feedbacks. Além disso, foram dedicados esforços para a refatoração de código. 
 
 ## Papéis Scrum
 
