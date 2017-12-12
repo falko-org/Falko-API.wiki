@@ -78,11 +78,11 @@ O time conseguiu concluir mais pontos do que a última sprint, o que denota um c
 
 # 5. Relato do Scrum Master
 
-Nesta sprint também foram deixadas dívidas e o principal motivo foi a falta de conhecimento do grupo com relação a api do github que interferiu até mesmo na ordem de realização das histórias. Outro fator importante foi a ausência de dois membros da equipe que também contribuíram para a não realização de todas as histórias.
+Nesta sprint novamente foram deixadas dívidas, e o principal motivo foi a falta de conhecimento do grupo com relação à API do Github, que interferiu até mesmo na ordem de realização das histórias. Outro fator importante foi a ausência de dois membros da equipe,o que contribuiu para a não realização de todas as histórias.
 
-Além disso a interdependência entre as histórias mostrou-se um problema, pois impede o avanço da equipe quando há dívidas técnicas, por esse motivo, a história US14 voltou para o backlog, pois há histórias que devem ser realizadas antes dela.
+Além disso, a interdependência entre as histórias mostrou-se um problema, pois impede o avanço da equipe quando há dívidas técnicas. Por esse motivo a US14 voltou para o backlog, pois há histórias que devem ser realizadas antes dela.
 
-Os super parings realizados contribuíram, pois a equipe realizou mais pareamentos. Do mesmo modo, o feedback das atividades realizadas, coletadas pelo scrum master de forma anônima, possibilitou melhorias específicas a cada membro da equipe.
+Os super parings realizados foram efetivos, pois a equipe realizou mais pareamentos. Do mesmo modo, o feedback das atividades realizadas, coletadas pelo scrum master de forma anônima, possibilitou melhorias específicas a cada membro da equipe.
 
 Por fim, a reunião de sábado se mostrou muito efetiva, uma vez que presencialmente os membros trabalham mais e melhor.
 
