@@ -8,7 +8,7 @@
 
 4. [Velocity](#4-velocity)
 
-5. [Relato do Scrum Master](#5-relato-do-scrum-master)
+5. [Relato do Scrum Master](#5-relatos-do-scrum-master)
 
 6. [Métricas](#6-métricas)
 
