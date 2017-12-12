@@ -36,6 +36,8 @@
 
 ## 1.2. O não foi feito e por que não foi feito?
 
+Todas as histórias escolhidas foram desenvolvidas.
+
 # 2. Retrospectiva
 
 ## 2.1. O que deu certo?
@@ -63,8 +65,13 @@
 # 3. Burndown Chart
 ![Sprint 5 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-5.png)
 
+O gráfico desta sprint demonstra que os pontos começaram a ser queimados logo após o primeiro dia da sprint, demonstrando a equipe de desenvolvimento tem se tornado cada vez mais ágil. Do dia 07 a 09 entretanto, nenhum ponto foi queimado, o que evidencia a dificuldade em realizar testes devido à complexidade do código, conforme relatado anteriormente. Após esse período, nos últimos dois dias os pontos foram queimados de maneira mais homogênea, obtendo-se um fim de sprint positivo, com todos os pontos queimados.
+
+
 # 4. Velocity
 ![Sprint 5 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-5.png)
+
+Os 8 pontos planejados da sprint foram cumpridos de um total de 12 (devido à divida do manter issue) o que praticamente manteve o velocity próximo à 13, conforme sprint anterior. Com base no gráfico inferimos que a produtividade da equipe está perto de se estabilizar.
 
 # 5. Relatos do Scrum Master
 
