@@ -75,6 +75,10 @@ Os 8 pontos planejados da sprint foram cumpridos de um total de 12 (devido à di
 
 # 5. Relatos do Scrum Master
 
+A cobertura de testes no BackEnd deu um salto de quase 10%, atingindo, pela primeira vez, o mínimo exigido pela disciplina. O que deu mais tranquilidade ao time, o que tornou possível concluir as demais histórias planejadas e sanar as dívidas que ficaram da sprint passada.
+
+A cultura de comunicação nos PRs foi muito válida, o que tornou o time bem mais profisional, algo também evidenciado na madureza apresentada pelo time de MDS. Além disso, a integração do GitHub com o slack facilitou a rastreabilidade e a intercomunicação no GitHub. 
+
 # 6. Métricas
 
 ## 6.1. Churn
