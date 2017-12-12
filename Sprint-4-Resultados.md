@@ -16,28 +16,36 @@
 
 # 1. Revisão
 
+| História | Foi concluida ? |
+| -------- | :----: |
+| US 12 - Manter Retrospectiva | :heavy_plus_sign:/ :heavy_minus_sign:  |
+| US 14 - Manter História | :white_check_mark: |
+| US 22 - Manter Issue | :heavy_plus_sign:/ :heavy_minus_sign: |
+| US 07 - Manter GPA | :heavy_plus_sign:/ :heavy_minus_sign: |
+| TS 03 - Vue X | :white_check_mark: |
+
 ## 1.1. O que foi feito?
 
-* US 12 
+* US 12 - Manter Retrospectiva
   * Back-End finalizado
-* US 22
+* US 22 - Manter Issue
   * Back-End finalizado
-* US 14
+* US 14 - Manter História
   * Back-End finalizado
   * Não necessita de Front-End
-* US 07
+* US 07 - Manter GPA
   * Back-End finalizado
-* TS 03
+* TS 03 - VueX
   * Estudar quais componentes precisam de tratamento de estado
 
 
 ## 1.2. O não foi feito e por que não foi feito?
 
-* US 12 - Front-End ainda sem testes de JS
+* US 12 Manter Retrospectiva - Front-End ainda sem testes de JS
   * Falta de conhecimento sobre teste de JS
-* US 22 - Front-End não iniciado
+* US 22 Manter Issue - Front-End não iniciado
   * Complexidade da história atrasou o desenvolvimento do Back-End. Por isso o início desenvolvimento do Front-End foi tardio.
-* US 07 - Front-End ainda sem testes de JS
+* US 07 Manter GPA - Front-End ainda sem testes de JS
   * Falta de conhecimento sobre teste de JS
 
 # 2. Retrospectiva
@@ -90,7 +98,7 @@ O gráfico desta _sprint_ deixa claro mais uma vez a influência positiva das re
 # 4. Velocity
 ![Sprint 4 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-4.png)
 
-A pesar dos 20,5 pontos totais da _sprint_ não terem sido queimados por completo, a conclusão de dívidas técnicas antigas e de quase todas as _user stories_ planejadas resultou em um aumento na _Velocity_ da equipe, de 11,833 pontos para 13 pontos. 
+Apesar dos 20,5 pontos totais da _sprint_ não terem sido queimados por completo, a conclusão de dívidas técnicas antigas e de quase todas as _user stories_ planejadas resultou em um aumento na _Velocity_ da equipe, de 11,833 pontos para 13 pontos. 
 
 Com base no gráfico do _Velocity_ podemos inferir que a produtividade da equipe ainda está em uma crescente, mas se estabilizando aos poucos.
 
