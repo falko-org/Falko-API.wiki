@@ -105,8 +105,8 @@ Esta sprint foi extremamente improdutiva para a equipe, uma vez que o semestre e
 
 ## 6.4.1. Antes da sprint 9
 
-![quadro de conhecimento antes](https://imgur.com/yJI1f3E.png)
+![](http://i63.tinypic.com/a0cj15.png)
 
 ## 6.4.2. Depois da sprint 9
 
-![quadro de conhecimento depois](https://imgur.com/yJI1f3E.png)
+![](http://i66.tinypic.com/vg0hef.png)
