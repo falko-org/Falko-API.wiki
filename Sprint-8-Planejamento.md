@@ -8,6 +8,8 @@
 ## Introdução
 Essa Sprint tem como objetivo apresentar a visualização do gráfico EMV, uma das maiores prioridades do cliente, assim como quitar dividas de testes de FrontEnd e realizar validações para o usuário como forma apresentar feedbacks visuais do andamento do sistema para o usuário.
 
+### Mudanças Realizadas
+
 ## Papéis Scrum
 
 * **Scrum Master:** Mateus de Oliveira
