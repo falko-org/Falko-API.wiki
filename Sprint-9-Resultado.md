@@ -80,8 +80,12 @@
 # 3. Burndown Chart
 ![Sprint 2 - Burndown](https://imgur.com/kwKbrOy.png)
 
+Devido às atividades do fim do período, a equipe foi improdutiva, o que fica explícito no gráfico de burndown em que os pontos começaram a ser queimados apenas após 3 dias do início da sprint. Além disso, fica explícito que foram deixadas dívidas.
+
 # 4. Velocity
 ![Sprint 2 - Velocity](https://imgur.com/f3IbqKA.png)
+
+É possível observar pelo gráfico o baixo desempenho da equipe, uma vez que foram queimados pouquíssimos pontos em relação ao número planejado.
 
 # 5. Relato do Scrum Master
 
