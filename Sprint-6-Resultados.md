@@ -24,14 +24,14 @@
 | US16 - Alocar História para Sprint  | :heavy_plus_sign:  / :heavy_minus_sign:  |
 
 ## 1.1 O que foi feito?
- * US06 (Completo)
- * US08 (Completo)
- * US15 (Completo)
- * US16 (BackEnd)
+ * US06 - Designar Membros (Completo)
+ * US08 - Visualizar Burndown (Completo)
+ * US15 - Pontuar História (Completo)
+ * US16 - Alocar História para Sprint (BackEnd)
 
 ## 1.2. O não foi feito e por que não foi feito?
 
- * US16
+ * US16 - Alocar História para Sprint (FrontEnd)
    - Desenvolvimento tardio do FrontEnd devido falta de proatividade
    - Problemas no desenvolvimento do Back End
 
