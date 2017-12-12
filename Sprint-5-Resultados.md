@@ -16,15 +16,22 @@
 
 # 1. Revisão
 
+| História | Foi concluida? |
+| -------- | :----: |
+| US022 - Manter Issue | :white_check_mark: | 
+| US011 - Manter Revisão de Sprint | :white_check_mark: |
+| US15 - Pontuar História | :white_check_mark: |
+| US06 - Designar Membros | :white_check_mark: |
+
 ## 1.1. O que foi feito?
 
-* US 11
+* US 11 - Manter Revisão de Sprint
   * Completo
-* US 06 - BackEnd 
+* US 06 - Designar Membros(Apenas BackEnd) 
   * Completo
-* US 15 - BackEnd
+* US 15 - Pontuar História - (Apenas BackEnd)
   * Completo.
-* US 22 - FrontEnd
+* US 22 - Manter Issue(Apenas FrontEnd)
   * Completo.
 
 ## 1.2. O não foi feito e por que não foi feito?
