@@ -10,6 +10,8 @@
 ## Introdução
 Essa Sprint tem como objetivo finalizar a visualização do gráfico EVM, fazer os testes unitários do front end e finalizar a refatoração dos componentes de Release e Sprint. Assim como terminar o Manter Featuer e as histórias que foram alocadas nesta sprint.
 
+### Mudanças Realizadas
+
 ## Papéis Scrum
 
 * **Scrum Master:** Matheus Roberto
