@@ -11,6 +11,7 @@
 Essa Sprint tem como objetivo finalizar a visualização do gráfico EVM, fazer os testes unitários do front end e finalizar a refatoração dos componentes de Release e Sprint. Assim como terminar o Manter Featuer e as histórias que foram alocadas nesta sprint.
 
 ### Mudanças Realizadas
+Passará a ter apenas um computador nas reuniões de retrospectiva e planejamento da sprint para evitar que o grupo esteja disperso. O webhook será arrumado em produção e será realizado um treinamento de teste unitário, a fim de disseminar o conhecimento e melhorar os resultados do quadro de conhecimento da sprint anterior. Além disso, pretende-se utilizar o Falko para realizar o planejamento e revisão da sprint.
 
 ## Papéis Scrum
 
