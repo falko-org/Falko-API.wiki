@@ -89,7 +89,7 @@ Devido às atividades do fim do período, a equipe foi improdutiva, o que fica e
 
 # 5. Relato do Scrum Master
 
-Semana muito improdutiva da equipe, poucas reuniões diárias devido ao fato de poucas pessoas estarem na faculdade. Alguns membros do grupo não apareceram e não deram notícia do que estava acontecendo. De forma geral os pareamentos não tiveram a frequência de reuniões desejadas. 
+Esta sprint foi extremamente improdutiva para a equipe, uma vez que o semestre estava se encerrando, poucos membros estava na faculdade no horário do stand up, assim, aconteceram poucas reuniões diárias. Além do mais, grande parte da equipe estava descomprometida, de modo que alguns membros não apareceram e não informaram nada a respeito do que estava acontecendo. Além disso, os pareamentos não aconteceram da forma planejada.
 
 # 6. Métricas
 
