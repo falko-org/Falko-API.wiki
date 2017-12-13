@@ -17,9 +17,9 @@ _*Soma dos pontos planejados com os pontos de dívidas técnicas._
 <p align = "justify"> Esta sprint tem como objetivo quitar as dívidas deixadas da Sprint 01, que são muitas, uma vez que apenas uma história foi desenvolvida de maneira completa. Além disso, será voltada para o entendimento a respeito do funcionamento da API do GitHub e homogeneizar o conhecimento da equipe.</p>
 
 ### Mudanças Realizadas
-<p align = "justify"> Como apontado nos Resultados da Sprint 01, um dos grandes problema de não entregar as histórias foi o início tardio do desenvolvimento. Para sanar este problema o time optou por adicionar uma reunião de desenvolvimento no início da sprint (sábado). 
+<p align = "justify"> Como apontado nos Resultados da Sprint 01, um dos grandes problema de não entregar as histórias foi o início tardio do desenvolvimento. Para sanar este problema o time optou por adicionar uma reunião de desenvolvimento no início da sprint (sábado).</p>
 
-Dois membros da equipe tinham viagens marcadas durante esta sprint. Para que nenhum pareamento fosse prejudicado, optou-se por utilizar _super pairings_, com 4 pessoas em cada um deles. Assim nenhum membro ficará desamparado e haverão mais opções de horários para desenvolver em equipe. Por fim, acontecerão treinamentos para ajudar no nivelamento do conhecimento da equipe.</p>
+<p align = "justify">Dois membros da equipe tinham viagens marcadas durante esta sprint. Para que nenhum pareamento fosse prejudicado, optou-se por utilizar _super pairings_, com 4 pessoas em cada um deles. Assim nenhum membro ficará desamparado e haverão mais opções de horários para desenvolver em equipe. Por fim, acontecerão treinamentos para ajudar no nivelamento do conhecimento da equipe.</p>
 
 ## Papéis Scrum
 
