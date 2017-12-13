@@ -8,11 +8,11 @@
 
 
 ## Introdução
-Essa Sprint tem como objetivo finalizar o Front-End dos casos de uso de histórias bem como realizar a visualização de gráficos exigidos pelo cliente.
+<p align = "justify"> Essa sprint tem como objetivo desenvolver as histórias constantes no backlog da sprint, sedo uma delas o burndown, referente a um dos gráficos solicitados pelo cliente. Em termos de gestão da equipe, será implantada a dinâmica de penalização em casos de atraso. Além disso, a equipe deverá desenvolver esforços a fim de refatorar o código produzido.</p>
 
 ### Mudanças Realizadas
 
-Na Sprint passada o grupo conseguiu alcançar um ótimo rendimento nos objetivos traçados, e por isso não foram propostas mudanças em termos de desenvolvimento para a Sprint atual. A única mudança que ocorreu foi devido aos atrasos constantes nas reuniões por parte dos membros, e para isso foi proposto que estes fossem penalizados comprando chocolate para todos. Isso surtiu efeito e os membros se empenharam mais para ir às reuniões.
+<p align = "justify"> Na Sprint passada o grupo conseguiu alcançar um ótimo rendimento nos objetivos traçados, e por isso não foram propostas mudanças em termos de desenvolvimento para a Sprint atual. A única mudança que ocorreu foi devido aos atrasos constantes nas reuniões por parte dos membros, e para isso foi proposto que estes fossem penalizados comprando chocolate para todos. Isso surtiu efeito e os membros se empenharam mais para comparecer nas reuniões.</p>
 
 ## Papéis Scrum
 
@@ -21,6 +21,7 @@ Na Sprint passada o grupo conseguiu alcançar um ótimo rendimento nos objetivos
 * **Product Owner:** Matheus Richard
 
 ## Histórias Alocadas para a Sprint
+## Overview
 
 | História | É Dívida Técnica? |
 | -------- | :----: |
