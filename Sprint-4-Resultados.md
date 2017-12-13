@@ -118,6 +118,8 @@ Com base no gráfico apresentado, podemos inferir que a produtividade da equipe 
 ![Imgur](https://i.imgur.com/LDUhIxZ.png)
 ![Imgur](https://i.imgur.com/pFvI7aG.png)
 
+O código com maior número de duplicações diz respeito ao arquivo de testes de usuário e helper de validações, o que indica uma maior necessidade de refatoração nos mesmos, com um total de 3 duplicações indicadas pelo codacy. Além disso, percebe-se que há repetição de código em outros arquivos de teste como release, sprint e projeto.
+
 ## 6.3 Cobertura de Testes
 ![Sprint 4 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/cobertura-sprint-4.png)
 
