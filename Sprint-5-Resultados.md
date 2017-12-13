@@ -99,7 +99,7 @@ Tendo em vista os pontos expressados anteriormente, pode-se concluir que foi uma
 
 ![Sprint 5 - Cobertura](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/cobertura-sprint-5.png)
 
-A cobertura de testes aumentou em cerca de 2%, de 95.22% para 97.4%,o que espelha o comprometimento da equipe com a qualidade do código desenvolvido, assim como o hits/line que saltou de 10.81 para 17.43. 
+<p align = "justify"> A cobertura de testes aumentou em cerca de 2%, de 95.22% para 97.4%,o que espelha o comprometimento da equipe com a qualidade do código desenvolvido, assim como o hits/line que saltou de 10.81 para 17.43. </p>
 
 ## 6.4. Quadro de conhecimento
 
@@ -111,4 +111,4 @@ A cobertura de testes aumentou em cerca de 2%, de 95.22% para 97.4%,o que espelh
 
 ![Imgur](https://i.imgur.com/HBBravP.png)
 
-O conhecimento da equipe se estabilizou nessa sprint, como pode ser visto no quadro de conhecimento apresentado, de forma que após a mesma, apenas poucos indivíduos do time melhoraram seu conhecimento em testes rails.
+<p align = "justify"> O conhecimento da equipe se estabilizou nessa sprint, como pode ser visto no quadro de conhecimento apresentado, de forma que após a mesma, apenas poucos indivíduos do time melhoraram seu conhecimento em testes rails.</p>
