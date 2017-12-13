@@ -21,7 +21,7 @@ Devido à isto, a definição de um parâmetro para os Story Points foi prejudic
 * **Product Owner:** Matheus Richard
 
 ## Histórias Alocadas para a Sprint
-##Overview
+## Overview
 
 ### [US01 - Pesquisar Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/issues/15)
 * **Responsáveis:** Álax e Mateus Oliveira
