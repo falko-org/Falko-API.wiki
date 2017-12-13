@@ -13,7 +13,7 @@
 * [Como Usar o Docker](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Como-Usar-o-Docker)
 * [O Padrão _Adapter_](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/O-Padrão-Adapter)
 * [Links e Comandos Úteis](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Links-e-Comandos-%C3%9Ateis)
-
+* [Padrão Observer](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Padr%C3%A3o-Observer)
 
 # Release 02
 * <b>[Product Backlog](https://docs.google.com/spreadsheets/d/1IT8gE3Op9Y-WcnAqs9WSQBBKurb687iUQyJg-dYlw2o/edit#gid=737357737)</b>
