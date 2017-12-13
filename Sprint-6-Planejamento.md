@@ -8,7 +8,7 @@
 
 
 ## Introdução
-<p align = "justify"> Essa sprint tem como objetivo desenvolver as histórias constantes no backlog da sprint, sedo uma delas o burndown, referente a um dos gráficos solicitados pelo cliente. Em termos de gestão da equipe, será implantada a dinâmica de penalização em casos de atraso. Além disso, a equipe deverá desenvolver esforços a fim de refatorar o código produzido.</p>
+<p align = "justify"> Essa sprint tem como objetivo desenvolver as histórias constantes no backlog da sprint, sendo uma delas o burndown, referente a um dos gráficos solicitados pelo cliente. Em termos de gestão da equipe, será implantada a dinâmica de penalização em casos de atraso. Além disso, a equipe deverá desenvolver esforços a fim de refatorar o código produzido.</p>
 
 ### Mudanças Realizadas
 
