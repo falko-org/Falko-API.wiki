@@ -10,13 +10,13 @@
 
 ## Introdução
 
-Nesta sprint a equipe seguirá implementando as histórias relacionadas ao GitHub. Além disso, serão iniciadas as implementações do sistema de User Stories e Issues. Como forma de mitigar o overhead devido à dificuldades com o frontEnd, serão realizados treinamentos sobre o framework bootstrap.
+<p align = "justify"> Nesta sprint a equipe seguirá implementando as histórias relacionadas ao GitHub. Além disso, serão iniciadas as implementações do sistema de User Stories e Issues. Como forma de mitigar o overhead devido à dificuldades com o frontEnd, serão realizados treinamentos sobre o framework bootstrap.</p>
 
 ### Mudanças Realizadas
 
-Nesta sprint será realizado um treinamento de bootstrap, a fim de que o time compreenda coisas básicas a respeito do sistema de grid e seja capaz de utilizar as classes fornecidas pelo framework, reduzindo o overhead no desenvolvimento do frontEnd.
+<p align = "justify"> Nesta sprint será realizado um treinamento de bootstrap, a fim de que o time compreenda coisas básicas a respeito do sistema de grid e seja capaz de utilizar as classes fornecidas pelo framework, reduzindo o overhead no desenvolvimento do frontEnd.</p>
 
-Além disso, seguindo recomendações da professora Carla, à partir desta sprint serão geradas [releases](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/releases) ao final de cada sprint para representar o trabalho entregue.
+<p align = "justify"> Além disso, seguindo recomendações da professora Carla, à partir desta sprint serão geradas [releases](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/releases) ao final de cada sprint para representar o trabalho entregue.</p>
 
 ## Papéis Scrum
 
