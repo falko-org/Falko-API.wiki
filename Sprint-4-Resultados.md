@@ -88,9 +88,9 @@
 
 ![Sprint 4 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-4.png)
 
-<p align = "justify"> O gráfico desta _sprint_ deixa claro mais uma vez a influência positiva das reuniões no sábado na produtividade da equipe. Pode-se perceber que os primeiros pontos foram queimados logo no segundo dia da _sprint_, o que demonstra um desenvolvimento cada vez mais ágil. A partir de então, os pontos continuaram a ser queimados de forma quase homogênea.
+<p align = "justify"> O gráfico desta _sprint_ deixa claro mais uma vez a influência positiva das reuniões no sábado na produtividade da equipe. Pode-se perceber que os primeiros pontos foram queimados logo no segundo dia da _sprint_, o que demonstra um desenvolvimento cada vez mais ágil. A partir de então, os pontos continuaram a ser queimados de forma quase homogênea.</p>
 
-É importante ressaltar que nesta _sprint_ todas as dívidas técnicas foram finalizadas e a US12 foi enfim terminada após três _sprints_, porém uma nova foi introduzida, o _front-end_ da US22 não foi concluído a tempo. Isto resultou em um débito de 4 pontos.</p>
+<p align = "justify"> É importante ressaltar que nesta _sprint_ todas as dívidas técnicas foram finalizadas e a US12 foi enfim terminada após três _sprints_, porém uma nova foi introduzida, o _front-end_ da US22 não foi concluído a tempo. Isto resultou em um débito de 4 pontos.</p>
 
 # 4. Velocity
 ![Sprint 4 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-4.png)
@@ -100,9 +100,9 @@
 Com base no gráfico apresentado, podemos inferir que a produtividade da equipe é crescente, mas tem se estabilizado aos poucos.</p>
 
 # 5. Relatos do Scrum Master
-<p align = "justify"> Nessa sprint, apesar dos esforços para desenvolver testes javaScript no front-End, a equipe não conseguiu fazê-lo, de modo que as histórias que dependiam destes foram consideradas finalizadas sem que os testes tivessem sido feitos. Além disso, acerca da manutenibilidade do código, foram feitos esforços para utilizar o vuex e melhorar a comunicação entre os componentes. Percebe-se por fim, que a equipe teve maior segurança com o desenvolvimento do backEnd das histórias.
+<p align = "justify"> Nessa sprint, apesar dos esforços para desenvolver testes javaScript no front-End, a equipe não conseguiu fazê-lo, de modo que as histórias que dependiam destes foram consideradas finalizadas sem que os testes tivessem sido feitos. Além disso, acerca da manutenibilidade do código, foram feitos esforços para utilizar o vuex e melhorar a comunicação entre os componentes. Percebe-se por fim, que a equipe teve maior segurança com o desenvolvimento do backEnd das histórias.</p>
 
-É preciso salientar que alguns membros continuam negligenciando os stand ups, da mesma forma, observaram-se issues assinadas a muito tempo que não foram solucionadas. O sentimento de código próprio dificultou o entendimento do time acerca de problemas relacionados à histórias já integradas, por esse motivo, identificou-se a necessidade de desenvolver uma cultura de código coletivo na equipe. De maneira geral, a produtividade da equipe começou a se estabilizar e o conhecimento continua a aumentar a cerca das ferramentas, um exemplo, o docker, devido ao treinamento realizado. </p>
+<p align = "justify"> É preciso salientar que alguns membros continuam negligenciando os stand ups, da mesma forma, observaram-se issues assinadas a muito tempo que não foram solucionadas. O sentimento de código próprio dificultou o entendimento do time acerca de problemas relacionados à histórias já integradas, por esse motivo, identificou-se a necessidade de desenvolver uma cultura de código coletivo na equipe. De maneira geral, a produtividade da equipe começou a se estabilizar e o conhecimento continua a aumentar a cerca das ferramentas, um exemplo, o docker, devido ao treinamento realizado. </p>
 
 # 6. Métricas
 
@@ -118,7 +118,7 @@ Com base no gráfico apresentado, podemos inferir que a produtividade da equipe 
 ![Imgur](https://i.imgur.com/LDUhIxZ.png)
 ![Imgur](https://i.imgur.com/pFvI7aG.png)
 
-O código com maior número de duplicações diz respeito ao arquivo de testes de usuário e helper de validações, o que indica uma maior necessidade de refatoração nos mesmos, com um total de 3 duplicações indicadas pelo codacy. Além disso, percebe-se que há repetição de código em outros arquivos de teste como release, sprint e projeto.
+<p align = "justify"> O código com maior número de duplicações diz respeito ao arquivo de testes de usuário e helper de validações, o que indica uma maior necessidade de refatoração nos mesmos, com um total de 3 duplicações indicadas pelo codacy. Além disso, percebe-se que há repetição de código em outros arquivos de teste como release, sprint e projeto.</p>
 
 ## 6.3 Cobertura de Testes
 ![Sprint 4 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/cobertura-sprint-4.png)
