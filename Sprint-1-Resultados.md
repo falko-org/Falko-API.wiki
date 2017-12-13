@@ -76,19 +76,19 @@
 # 3. Burndown Chart
 ![Sprint 1 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-1.png)
 
-<p align = "align"> Como citado anteriormente, a inexperiência do time comprometeu o desenvolvimento das histórias. Isso vê-se refletido no _burndown_, onde a maior parte das histórias não foi concluída. Além disso, percebe-se que os pontos começaram a ser queimados tardiamente (4 dias depois do início da sprint).
+<p align = "justify"> Como citado anteriormente, a inexperiência do time comprometeu o desenvolvimento das histórias. Isso vê-se refletido no _burndown_, onde a maior parte das histórias não foi concluída. Além disso, percebe-se que os pontos começaram a ser queimados tardiamente (4 dias depois do início da sprint).
 
 Na sprint seguinte, deve-se fazer um esforço para que os pontos sejam não apenas queimados mais cedo, mas queimados por completo, não deixando dívidas. </p>
 
 # 4. Velocity
 ![Sprint 1 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-1.png)
 
-<p align = justify> Devido à quantidade de histórias não concluídas, o velocity do time ficou bem abaixo do número de pontos planejados. 
+<p align = "justify"> Devido à quantidade de histórias não concluídas, o velocity do time ficou bem abaixo do número de pontos planejados. 
 
 Na próxima sprint, a equipe deverá quitar as dívidas deixadas e cumprir um planejamento com um número menor de pontos, de forma equilibrada à produtividade observada. </p>
 
 # 5. Relato do Scrum Master
-<p align = justify>Nesta sprint muitas dívidas foram deixadas. As histórias, em sua maioria, foram apenas parcialmente completas. Isso se deu devido o desnivelamento da equipe em geral. A dependência da equipe de MDS em relação à equipe de GPP e a falta de conhecimento simultâneo, nos dois âmbitos da aplicação (back e front-end) acabaram atrasando o desenvolvimento. Além disso, o final de semana foi inutilizado para a produção de código. 
+<p align = "justify">Nesta sprint muitas dívidas foram deixadas. As histórias, em sua maioria, foram apenas parcialmente completas. Isso se deu devido o desnivelamento da equipe em geral. A dependência da equipe de MDS em relação à equipe de GPP e a falta de conhecimento simultâneo, nos dois âmbitos da aplicação (back e front-end) acabaram atrasando o desenvolvimento. Além disso, o final de semana foi inutilizado para a produção de código. 
 
 A equipe havia decidido que cada história seria considerada de maneira completa (back-end e front-end). Sabíamos que isto geraria um _overhead_ inicial, pois as histórias levariam muito tempo para serem concluídas, como foi possível observar nesta sprint. Entretanto, o grupo ainda acredita que seja a melhor abordagem, pois atua na disseminação do conhecimento da aplicação em sua totalidade. 
 
@@ -101,12 +101,12 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 ![churn da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/churnsprint1.png)
 
 ## 6.2 Duplicação
-<p align = justify> Observa-se que os arquivos mais críticos a serem refatorados são os testes de User e Project. Deve-se fazer utilização dos setups para evitar a duplicação de código nessas áreas.</p>
+<p align = "justify"> Observa-se que os arquivos mais críticos a serem refatorados são os testes de User e Project. Deve-se fazer utilização dos setups para evitar a duplicação de código nessas áreas.</p>
 
 ![duplicação da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/duplicationsprint1.png)
 
 ## 6.3 Cobertura
-<p align = justify> A cobertura de testes no BackEnd está num nível aceitável, em cerca de 82%. Porém ela deve ser aumentada para obedecer às exigências da disciplina (90% de cobertura).</p>
+<p align = "justify"> A cobertura de testes no BackEnd está num nível aceitável, em cerca de 82%. Porém ela deve ser aumentada para obedecer às exigências da disciplina (90% de cobertura).</p>
 
 ![cobertura da sprint 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/coveragesprint1.png)
 
@@ -116,7 +116,7 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 
 ![quadro de conhecimento antes](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/quadro_sprint1_inicio.png)
 
-Este quadro de conhecimento representa a situação da equipe após os treinamentos iniciais e pouco tempo de início de desenvolvimento (representado pela primeira release), em que é possível ver que a equipe de maneira geral possuía um baixo domínio das tecnologias necessárias para o desenvolvimento da aplicação.
+<p align = "justify"> Este quadro de conhecimento representa a situação da equipe após os treinamentos iniciais e pouco tempo de início de desenvolvimento (representado pela primeira release), em que é possível ver que a equipe de maneira geral possuía um baixo domínio das tecnologias necessárias para o desenvolvimento da aplicação.</p>
 
 ## 6.4.2 Depois da sprint 1
 
