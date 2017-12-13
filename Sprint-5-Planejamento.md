@@ -8,11 +8,11 @@
 
 
 ## Introdução
-Essa sprint tem como objetivo finalizar o backend dos casos de uso de histórias para que na próxima sprint seja possivel a realização de gráficos e métricas exigidos pelo cliente.
+<p align = "justify"> Essa sprint tem como objetivo finalizar o backEnd dos casos de uso de histórias para que na próxima sprint seja possível a realização dos gráficos e métricas exigidos pelo cliente, assim como o frontEnd de manter issue, dívida da sprint passada. Além disso, espera-se atingir um alto grau de comprometimento da equipe acerca dos rituais estabelecidos e do pipeline determinado. </p>
 
 ## Mudanças realizadas
 
-Cultura de comunicação de atrasos e ausências tornou-se mais rígida e as cobranças a respeito do stand-up maiores. Além disso, passou-se a realizar a documentação dos critérios de aceitação das histórias de maneira mais pontual. O time passou a ser responsável pelo código da aplicação, retirando a responsabilidade única de quem o desenvolveu.
+<p align = "justify"> Cultura de comunicação de atrasos e ausências tornou-se mais rígida e as cobranças a respeito do stand-up maiores. Além disso, passou-se a realizar a documentação dos critérios de aceitação das histórias de maneira mais pontual. O time passou a ser responsável pelo código da aplicação, retirando a responsabilidade única de quem o desenvolveu.</p>
 
 ## Papéis Scrum
 
@@ -21,6 +21,7 @@ Cultura de comunicação de atrasos e ausências tornou-se mais rígida e as cob
 * **Product Owner:** Lucas Martins
 
 ## Histórias Alocadas para a Sprint
+## Overview
 
 | História | É Dívida Técnica? |
 | -------- | :----: |
