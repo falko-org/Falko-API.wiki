@@ -66,22 +66,22 @@
 # 3. Burndown Chart
 ![Sprint 2 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-2.png)
 
-<p align = justify> Nesta sprint, como denotado no gráfico, os pontos começaram a ser queimados mais cedo (2 dias após o início). Isso se deve principalmente à realização da reunião no primeiro dia da sprint (sábado), que possibilitou a identificação e resolução imediata de gargalos e dificuldades.
+<p align = "justify"> Nesta sprint, como denotado no gráfico, os pontos começaram a ser queimados mais cedo (2 dias após o início). Isso se deve principalmente à realização da reunião no primeiro dia da sprint (sábado), que possibilitou a identificação e resolução imediata de gargalos e dificuldades.</p>
 
-A equipe conseguiu diminuir em oito o número de pontos de dívida. Por outro lado, dez pontos de dívida técnica ainda restaram. A próxima sprint deve quitar as dívidas deixadas, além de concluir novas histórias.</p>
+<p align = "justify"> A equipe conseguiu diminuir em oito o número de pontos de dívida. Por outro lado, dez pontos de dívida técnica ainda restaram. A próxima sprint deve quitar as dívidas deixadas, além de concluir novas histórias.</p>
 
 # 4. Velocity
 ![Sprint 2 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-2.png)
 
-<p align = justify> O time conseguiu concluir mais pontos do que a última sprint, o que denota um crescimento no valor do velocity. Novamente o time superestimou sua capacidade, planejando mais pontos do que mostrou-se capaz de concluir. A equipe deve ter atenção à isso, e planejar um número de pontos mais próximo ao observado no velocity. </p>
+<p align = "justify"> O time conseguiu concluir mais pontos do que a última sprint, o que denota um crescimento no valor do velocity. Novamente o time superestimou sua capacidade, planejando mais pontos do que mostrou-se capaz de concluir. A equipe deve ter atenção à isso, e planejar um número de pontos mais próximo ao observado no velocity. </p>
 
 # 5. Relato do Scrum Master
 
-<p align = justify> Nesta sprint novamente foram deixadas dívidas e o principal motivo foi a falta de conhecimento do grupo com relação à API do Github, que interferiu até mesmo na ordem de realização das histórias. Outro fator importante foi a ausência de dois membros da equipe,o que contribuiu para a não realização das histórias.
+<p align = "justify"> Nesta sprint novamente foram deixadas dívidas e o principal motivo foi a falta de conhecimento do grupo com relação à API do Github, que interferiu até mesmo na ordem de realização das histórias. Outro fator importante foi a ausência de dois membros da equipe,o que contribuiu para a não realização das histórias.</p>
 
-Além disso, a interdependência entre as histórias alocadas e as demais mostrou-se um problema, pois impede o avanço da equipe quando há dívidas técnicas. Por esse motivo, a US14 voltou para o backlog, pois há histórias que são pré-requisitos para a sua realização. 
+<p align = "justify"> Além disso, a interdependência entre as histórias alocadas e as demais mostrou-se um problema, pois impede o avanço da equipe quando há dívidas técnicas. Por esse motivo, a US14 voltou para o backlog, pois há histórias que são pré-requisitos para a sua realização.</p>
 
-Os super parings realizados foram efetivos, pois a equipe realizou mais pareamentos. Do mesmo modo, o feedback das atividades realizadas, coletadas pelo scrum master de forma anônima, possibilitou melhorias específicas a cada membro da equipe.
+<p align = "justify"> Os super parings realizados foram efetivos, pois a equipe realizou mais pareamentos. Do mesmo modo, o feedback das atividades realizadas, coletadas pelo scrum master de forma anônima, possibilitou melhorias específicas a cada membro da equipe.
 
 Por fim, a reunião de sábado se mostrou muito efetiva, uma vez que presencialmente os membros trabalham mais e de forma melhor.
 
@@ -94,12 +94,12 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 ![Churn da Sprint 2](https://i.imgur.com/9JV0l9X.png)
 
 ## 6.2. Duplicação
-<p align = justify> Algumas controllers (Projects e Sprints) ficaram com uma nota muito baixa nesta sprint. Isso se deve ao fato que muitas das verificações feitas nessas controllers são parecidas. Deve-se lançar mão do uso das _helpers_ para evitar a duplicação de código.</p>
+<p align = "justify" > Algumas controllers (Projects e Sprints) ficaram com uma nota muito baixa nesta sprint. Isso se deve ao fato que muitas das verificações feitas nessas controllers são parecidas. Deve-se lançar mão do uso das _helpers_ para evitar a duplicação de código.</p>
 
 ![Imgur](https://i.imgur.com/PC5vThV.png)
 
 ## 6.3 Cobertura de Testes
-<p align = justify> A cobertura de testes no BackEnd subiu nesta sprint para cerca de 85%, ficando mais próxima do mínimo exigido pela disciplina (90%). A equipe deve manter este ritmo para que não seja introduzido código não testado na branch principal e que partes não testadas sejam cobertas.</p>
+<p align = "justify"> A cobertura de testes no BackEnd subiu nesta sprint para cerca de 85%, ficando mais próxima do mínimo exigido pela disciplina (90%). A equipe deve manter este ritmo para que não seja introduzido código não testado na branch principal e que partes não testadas sejam cobertas.</p>
  
 ![Imgur](https://i.imgur.com/rATAwzV.png)
 
@@ -113,4 +113,4 @@ Para a próxima sprint espera-se que os débitos sejam quitados, com o amadureci
 
 ![quadro de conhecimento depois](https://i.imgur.com/IwVHoPz.png)
 
-Percebe-se que o conhecimento da equipe evoluiu em termos das tecnologias utilizadas, em termos de vueJs e ruby on rails. 
+<p align = "justify"> Percebe-se que o conhecimento da equipe evoluiu em termos das tecnologias utilizadas, principalmente com relação à vueJs e ruby on rails.</p>
