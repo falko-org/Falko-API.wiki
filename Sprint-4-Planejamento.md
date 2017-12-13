@@ -10,7 +10,7 @@
 
 ## Introdução
 
-Nesta sprint a equipe seguirá implementando as histórias relacionadas ao GitHub. Além disso, serão iniciadas as implementações do sistema de User Stories e Issues.
+Nesta sprint a equipe seguirá implementando as histórias relacionadas ao GitHub. Além disso, serão iniciadas as implementações do sistema de User Stories e Issues. Como forma de mitigar o overhead devido à dificuldades com o frontEnd, serão realizados treinamentos sobre o framework bootstrap.
 
 ### Mudanças Realizadas
 
@@ -23,6 +23,7 @@ Nesta sprint será realizado um treinamento de bootstrap, a fim de que o time co
 * **Product Owner:** Matheus Bernardo
 
 ## Histórias Alocadas para a Sprint
+## Overview
 
 | História | É Dívida Técnica? |
 | -------- | :----: |
