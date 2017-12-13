@@ -11,10 +11,10 @@
 _*Soma dos pontos planejados com os pontos de dívidas técnicas._
 
 ## Introdução
-<p align = justify> Essa sprint tem como objetivo quitar a dívida deixada, bem como concluir histórias cruciais para o desenvolvimento do projeto (listar e importar repositórios do Github). Graças à semana universitária o time terá maior disponibilidade para desenvolver.
+<p align = "justify"> Essa sprint tem como objetivo quitar a dívida deixada, bem como concluir histórias cruciais para o desenvolvimento do projeto (listar e importar repositórios do Github). Graças à semana universitária o time terá maior disponibilidade para desenvolver.</p>
 
 ### Mudanças Realizadas
-Devido à maior disponibilidade do time durante essa sprint, será feito o uso do _super pairing_ para não apenas auxiliar no desenvolvimento das histórias, mas para ajudar no "empoderamento" dos membros de MDS. Cada história será atacada por todo o time, que será divido em duas equipes (Front e Back-end).</p>
+<p align = "justify"> Devido à maior disponibilidade do time durante essa sprint, será feito o uso do _super pairing_ para não apenas auxiliar no desenvolvimento das histórias, mas para ajudar no "empoderamento" dos membros de MDS. Cada história será atacada por todo o time, que será divido em duas equipes (Front e Back-end).</p>
 
 ## Papéis Scrum
 
