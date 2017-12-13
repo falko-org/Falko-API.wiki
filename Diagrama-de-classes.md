@@ -8,6 +8,7 @@
 14/09/2017 | 1.0 | Alteração do diagrama de classes | Leonardo dos Santos e Vinícius Cantuária |
 04/10/2017 | 1.1 | Alteração do diagrama de classes | Leonardo dos Santos e Vinícius Cantuária |
 09/11/2017 | 1.2 | Alteração do diagrama de classes | Vinícius Cantuária |
+13/12/2017 | 1.3 | Alteração do diagrama de classes | Vinícius Cantuária |
 
 ## Diagrama de classes
 *  Versão 0.1
@@ -24,3 +25,6 @@
 
 * Versão 1.2
 ![](http://i67.tinypic.com/ngem9v.png)
+
+* Versão 1.3
+![](http://i64.tinypic.com/2zdujk3.png)
