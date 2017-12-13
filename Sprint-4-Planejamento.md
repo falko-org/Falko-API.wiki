@@ -16,6 +16,8 @@ Nesta sprint a equipe seguirá implementando as histórias relacionadas ao GitHu
 
 Nesta sprint será realizado um treinamento de bootstrap, a fim de que o time compreenda coisas básicas a respeito do sistema de grid e seja capaz de utilizar as classes fornecidas pelo framework, reduzindo o overhead no desenvolvimento do frontEnd.
 
+Além disso, seguindo recomendações da professora Carla, à partir desta sprint serão geradas [releases](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/releases) ao final de cada sprint para representar o trabalho entregue.
+
 ## Papéis Scrum
 
 * **Scrum Master:** Lucas Martins
