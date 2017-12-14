@@ -5,11 +5,11 @@
 **Data de Término:** 01/12/17
 
 ## Introdução
-Essa Sprint tem como objetivo apresentar a visualização do gráfico EMV, uma das maiores prioridades do cliente, assim como quitar dividas de testes de FrontEnd e realizar validações para o usuário como forma apresentar feedbacks visuais do andamento do sistema para o usuário.
+<p align = "justify"> Essa Sprint tem como objetivo apresentar a visualização do gráfico EMV, uma das maiores prioridades do cliente, assim como quitar dividas de testes de FrontEnd e realizar validações para o usuário como forma de apresentar feedbacks visuais do andamento do sistema. Além disso, pretende-se desenvolver a história referente à feature e demais dívidas técnicas que residem desde a última sprint </p>
 
 ### Mudanças Realizadas
 
-Os pareamentos serão realizados com um menor número de pessoas, de preferência duplas. Exceto isso, não existiram outras mudanças. 
+<p align = "justify"> Os pareamentos serão realizados com um número menor de pessoas, de preferência duplas para facilitar a ocorrência destes. Exceto isso, não existiram outras mudanças.</p>
 
 ## Papéis Scrum
 
