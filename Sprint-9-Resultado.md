@@ -95,15 +95,16 @@
 # 6. Métricas
 
 ## 6.1. Duplicação
-
-
-## 6.2 Cobertura de Testes
-
 ![](http://i65.tinypic.com/97tnpk.png)
 
-<p align = "justify">Os testes novamente caíram com a adição de novos blocos de código, mas ainda se encontra acima do limite estabelecido pela disciplina, por tanto, a equipe deve observar dentre os códigos existentes quais não foram testados e consertá-los.</b>
+![](http://i63.tinypic.com/1jsphg.png)
+![](http://i63.tinypic.com/28cha3s.png)
+![](http://i65.tinypic.com/2rr43ut.png)
+![](http://i63.tinypic.com/346rdhe.png)
+![](http://i63.tinypic.com/2ivnyi9.png)
+![](http://i64.tinypic.com/34jeut4.png)
 
-## 6.3. Quadro de conhecimento
+<p align = "justify"> Através da relação apresentada acima, percebe-se que a duplicação de código permaneceu, mas agora em diferentes arquivos. Entretanto, visando a finalização do projeto, existe um esforço do time para evitar esse tipo de situação.</p>
 
 ## 6.3.1. Antes da sprint 9
 
