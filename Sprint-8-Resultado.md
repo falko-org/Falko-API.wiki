@@ -96,9 +96,12 @@
 ![](http://i63.tinypic.com/2ivnyi9.png)
 ![](http://i64.tinypic.com/34jeut4.png)
 
+<p align = "justify"> Através da relação apresentada anteriormente, percebe-se que a duplicação de código que antes era persistente em alguns arquivos, chegando a 6, reduziu nessa sprint. No entanto, com o surgimento de novos trechos de código, a duplicação surgiu para esses outros arquivos.</p>
+
 ## 6.2 Cobertura
+![](http://i67.tinypic.com/24zwqvk.png)
 
-
+<p align = "justify"> A cobertura de código subiu novamente em 2%, demonstrando a constante preocupação dos desenvolvedores com a qualidade do produto desenvolvido, de maneira que mesmo os novos arquivos adicionados foram testados até o limite cobrado na disciplina, ainda assim, há muito o que melhorar.</b
 
 ## 6.3 Quadro de conhecimento
 
@@ -108,3 +111,5 @@
 
 ## 6.4.2 Depois da sprint 8
 ![](http://i68.tinypic.com/28laves.png)
+
+Conforme a comparação entre os dois quadros apresentados, percebe-se que o conhecimento da equipe não estagnou, entretanto, tem aumentado de uma maneira mais lenta. Isso se deve principalmente ao alto amadurecimento da equipe.
