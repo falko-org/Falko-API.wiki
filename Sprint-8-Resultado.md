@@ -89,8 +89,12 @@
 # 6. Métricas
 
 ## 6.1 Duplicação
-
-
+![](http://i63.tinypic.com/1jsphg.png)
+![](http://i63.tinypic.com/28cha3s.png)
+![](http://i65.tinypic.com/2rr43ut.png)
+![](http://i63.tinypic.com/346rdhe.png)
+![](http://i63.tinypic.com/2ivnyi9.png)
+![](http://i64.tinypic.com/34jeut4.png)
 
 ## 6.2 Cobertura
 
