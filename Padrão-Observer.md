@@ -11,8 +11,8 @@ Com relação ao funcionamento, têm-se que o sujeito mantém uma lista de obser
 Quando se trata de Ruby on Rails, existe o módulo Observable na biblioteca padrão do Ruby que se configura como uma biblioteca fácil de usar. Para iniciar a experiência, é preciso ter um cenário, um exemplo seria um aplicativo para acompanhar a quilometragem do carro e avisar quando existir a necessidade de serviço. Um exemplo de uma classe de notificadores encontra-se abaixo:
 
 * class Notifier
- * def update()
- * end
+  - def update()
+  - end
 * end</p>
 
 
