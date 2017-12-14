@@ -32,48 +32,47 @@
 ## 1.2. O não foi feito e por que não foi feito?
 
  * US16 - Alocar História para Sprint (FrontEnd)
-   - Desenvolvimento tardio do FrontEnd devido falta de proatividade
-   - Problemas no desenvolvimento do Back End
+   - Desenvolvimento tardio do FrontEnd devido falta de proatividade de membros do par ao qual a história foi alocada.
+   - Problemas no desenvolvimento do backEnd devido à falta de conhecimento técnico.
 
 # 2. Retrospectiva
 
 ## 2.1. O que deu certo?  
 
-* Pareamentos efetivos;
-* MDS mais independente;
+* Pareamentos foram efetivos;
+* MDS mostrou-se ainda mais independente para resolver os problemas propostos;
 * Desenvolvimento ágil melhor refletido no burndown;
-* Leve melhoria com relação aos atrasos;
+* Pequema melhoria com relação aos atrasos;
 
 ## 2.2. O que deu errado? 
 
-* Complexidade de realizar testes no código permanecem;
-* Falta de comunicação entre os pareamentos;
-  - Pareamentos que finalizaram as histórias no início da sprint não auxiliaram outros alocados em histórias mais complexas, além disso, estes não solicitaram ajuda. 
-
+* Complexidade na realização de testes no código permanecem;
+* Falta de comunicação entre os pareamentos
+  - Pareamentos que finalizaram as histórias no início da sprint não auxiliaram outros alocados em histórias mais complexas, além disso, estes não solicitaram ajuda, demonstrando falta de comunicação entre os membros e atuação falha do scrum master em retirar os impedimentos. 
 
 ## 2.3. Como melhorar?
 ### 2.3.1. Must Have
 * O Scrum master deve estar mais atento ao que é relatado durante os stand ups;
-* Utilizar biblioteca Chart.js para substituir a d3.js como forma de testar qual das duas é melhor aplicável ao nosso projeto. 
+* Utilizar biblioteca Chart.js para substituir a d3.js como forma de testar qual das duas é melhor aplicável ao nosso projeto em termos de complexidade e dinamicidade;
 
 ### 2.3.2. Nice To Have
-* Refatoração do código para diminuir o acoplamento entre a nossa aplicação e as API’s utilizadas.
+* Refatoração do código para diminuir o acoplamento entre a nossa aplicação e as API’s utilizadas;
 
 # 3. Burndown Chart
 ![Sprint 6 - Burndown](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/burndown-6.png)
 
-Como pode ser visto no gráfico, o desenvolvimento das histórias começaram cedo e os pontos foram queimados rapidamente. Entretanto, os integrantes do grupo que acabaram suas tarefas rapidamente não auxiliaram os demais que estavam com dificuldades para realizar suas histórias. Aliado também com a falta de proatividade dos membros que estavam realizando uma história mais difícil, e isso impossibilitou a queima de todos os pontos, deixando dívida para a próximo Sprint. 
+<p align = "justify"> Como pode ser visto no gráfico, o desenvolvimento das histórias começaram cedo e os pontos foram queimados rapidamente. Entretanto, os integrantes do grupo que terminaram suas tarefas primeiramente não auxiliaram os demais que estavam com dificuldades para realizar suas histórias. Além disso, faltou proatividade dos membros que estavam realizando histórias mais difíceis em pedir auxílio, o que impossibilitou a queima de todos os pontos, deixando dívida para a próximo Sprint.</p>
 
 # 4. Velocity
 ![Sprint 6 - Velocity](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/velocity-6.png)
 
-Nessa Sprint se pode ver que o grupo evoluiu em termos de saber sua capacidade para queimar os pontos. Conseguimos na Sprint passada completá-la sem nenhuma dívida e nessa Sprint fizemos um planejamento que foi próximo de ser alcançado com sucesso.
+<p align = "justify"> Nessa Sprint pode-se ver que o grupo evoluiu em termos de reconhecer a sua capacidade para a queima de pontos. A Sprint passada completou-se sem nenhuma dívida e nessa Sprint o planejamento esteve próximo de ser alcançado com sucesso.</p>
 
 # 5. Relato do Scrum Master
 
-Essa Sprint o grupo de MDS se mostrou mais independente e assumiu algumas responsabilidades sozinhos. As histórias terminaram relativamente rápidas, e isso foi reflexo do empenho da equipe nos pareamentos. 
+<p align = "justify"> Nessa Sprint o grupo de MDS se mostrou mais independente e assumiu algumas responsabilidades sozinhos. As histórias terminaram relativamente rápido, e isso foi reflexo do empenho da equipe nos pareamentos. Entretanto, isso também foi em parte um aspecto negativo, pois os membros que terminaram suas histórias não se disponibilizaram para ajudar aqueles que ainda não tinham terminado, e somado a isso, alguns membros também não requisitaram ajuda.</p>
 
-Entretanto, isso também foi em partes um aspecto negativo, pois os membros que terminaram suas histórias não se disponibilizaram para ajudar aqueles que ainda não tinham terminado, e somado a isso alguns membros também não requisitaram ajuda. Logo, houve uma certa falha na comunicação entre pareamentos diferentes, o que levou no atraso de uma história. 
+<p align = "justify"> Diante do que foi exposto, percebe-se que houve uma certa falha na comunicação entre pareamentos diferentes, o que levou no atraso de uma das histórias selecionadas para o desenvolvimento.</p> 
 
 # 6. Métricas
 
@@ -90,9 +89,13 @@ Entretanto, isso também foi em partes um aspecto negativo, pois os membros que 
 ![Imgur](https://i.imgur.com/hAV2wtX.png)
 ![Imgur](https://i.imgur.com/UnQflZu.png)
 
+<p align = "justify"> Na imagem fica explícito que a refatoração necessária não foi aplicada nos arquivos devidos, isto porque, a helper de validações permanece com duplicação em 6, o mesmo acontece com os testes da model de usuário e demais arquivos relatados na última sprint.</p>
+
 ## 6.3 Cobertura
 
 ![Sprint 6 - Cobertura](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/cobertura-sprint-6.png)
+
+<p align = "justify"> O aumento de códigos integrados à aplicação com cobertura abaixo de 100% ocasionou a queda na porcentagem de cobertura total, dessa forma, a mesma passou a ser de  95.01%, ainda acima do recomendado para a disciplina, mas não o suficiente próximo da excelência. O mesmo ocorreu com o hits/line.</p>
 
 ## 6.4 Quadro de conhecimento
 
@@ -103,3 +106,5 @@ Entretanto, isso também foi em partes um aspecto negativo, pois os membros que 
 ## 6.4.2 Depois da sprint 6
 
 ![Imgur](https://i.imgur.com/Gfusrh4.png)
+
+<p align = "justify">Os esforços para desenvolver testes de aceitação fizeram com que o conhecimento sobre essa tecnologia aumentasse para alguns membros, além disso, a existência de histórias que exigem muito do backEnd ocasionou melhoras no conhecimento sobre ruby on rails e testes ruby on rails, como pode ser observado no quadro. Além do mais, o desenvolvimento de testes unitários melhorou o domínio da equipe em relação à testes javaScript. </p>
