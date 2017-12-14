@@ -4,7 +4,8 @@
 
 
 # Pontos Fracos
-* **Demora na implementação de testes de Front-End:** 
+* **Demora na implementação de testes no Front-End:** 
+* **Falta de Conhecimento em GCS:**
 
 # Aprendizados
 * **Documentação de API:**
