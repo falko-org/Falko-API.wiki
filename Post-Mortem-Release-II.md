@@ -5,9 +5,9 @@
 * **Ambiente de Desenvolvimento:** A utilização do Docker mostrou-se muito positiva, não só pela facilidade de simular o ambiente de produção com facilidade na Integração Contínua, como no próprio desenvolvimento, onde o ambiente era padrão e comum a todos os membros.  
 
 # Pontos Fracos
-* **Demora na implementação de testes no Front-End:** 
-* **Falta de Conhecimento em GCS:**
+* **Demora na implementação de testes no Front-End:** A implementação de testes no front-end foi tardia, isso ocasionou insegurança na hora de corrigir bugs, aceitar pull requests, etc.
+* **Falta de Conhecimento em DevOps:** Ocasionou demora na hora implementação de algumas histórias técnicas (como a certificação SSL e Deploy Contínuo).
 
 # Lições Aprendidas
-* **Documentação de API:**
-* **Testes no Front-End:**
+* **Documentação de API:** Documentação de API é **essencial**. A falta da documentação ocasionou alguns _overheads_ e dúvidas.
+* **Testes no Front-End:** Testes de Front-End (tanto unitário quanto de aceitação) são **essenciais**. Eles garantem que o código continuará funcionando após qualquer modificação.
