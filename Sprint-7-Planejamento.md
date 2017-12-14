@@ -8,11 +8,10 @@
 
 
 ## Introdução
-Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint, realizar a implementação da visualização do velocity, assim como realizar refatoração dos componentes e melhorias no que diz respeito à manutenabilidade do código. 
+<p align = "justify"> Essa Sprint tem como objetivo finalizar o Front-End da história planejar sprint, realizar a implementação da visualização do velocity, assim como realizar refatoração dos componentes e melhorias no que diz respeito à manutenabilidade do código. Espera-se que o scrum master consiga realizar uma melhor gestão das informações absorvidas durante os stand ups a fim de reduzir impedimentos. Além disso, pretende-se utilizar a biblioteca chartJs para desenvolver os gráficos.</p>
 
 ## Mudanças Realizadas
-
-Nessa sprint foi necessário que scrum master estivesse mais atento aos membros de modo a sondar problemas pessoais que afetassem o seu desempenho no projeto, assim como possíveis impedimentos em relação às suas histórias, para tanto, foi realizado um acompanhamento diário e solicitação de feedbacks. Além disso, foram dedicados esforços para a refatoração de código. 
+<p align = "justify"> Nessa sprint foi necessário que scrum master estivesse mais atento aos membros de modo a sondar problemas pessoais que afetassem o seu desempenho no projeto, assim como possíveis impedimentos em relação às suas histórias, para tanto, foi realizado um acompanhamento diário e solicitação de feedbacks. Além disso, foram dedicados esforços para a refatoração de código para desacoplá-lo das apis utilizadas.</p>
 
 ## Papéis Scrum
 
@@ -21,6 +20,7 @@ Nessa sprint foi necessário que scrum master estivesse mais atento aos membros 
 * **Product Owner:** Lucas Martins
 
 ## Histórias Alocadas para a Sprint
+## Overview
 
 | História | É Dívida Técnica? |
 | -------- | :----: |
