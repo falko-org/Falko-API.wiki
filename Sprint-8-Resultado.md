@@ -101,7 +101,7 @@
 ## 6.2 Cobertura
 ![](http://i67.tinypic.com/24zwqvk.png)
 
-<p align = "justify"> A cobertura de código subiu novamente em 2%, demonstrando a constante preocupação dos desenvolvedores com a qualidade do produto desenvolvido, de maneira que mesmo os novos arquivos adicionados foram testados até o limite cobrado na disciplina, ainda assim, há muito o que melhorar.</b
+<p align = "justify"> A cobertura de código subiu novamente em 2%, demonstrando a constante preocupação dos desenvolvedores com a qualidade do produto desenvolvido, de maneira que mesmo os novos arquivos adicionados foram testados até o limite cobrado na disciplina, ainda assim, há muito o que melhorar.</p>
 
 ## 6.3 Quadro de conhecimento
 
@@ -112,4 +112,4 @@
 ## 6.4.2 Depois da sprint 8
 ![](http://i68.tinypic.com/28laves.png)
 
-Conforme a comparação entre os dois quadros apresentados, percebe-se que o conhecimento da equipe não estagnou, entretanto, tem aumentado de uma maneira mais lenta. Isso se deve principalmente ao alto amadurecimento da equipe.
+<p align = "justify"> Conforme a comparação entre os dois quadros apresentados, percebe-se que o conhecimento da equipe não estagnou, entretanto, tem aumentado de uma maneira mais lenta. Isso se deve principalmente ao alto amadurecimento da equipe.</p>
