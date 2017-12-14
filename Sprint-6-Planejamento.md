@@ -12,7 +12,7 @@
 
 ### Mudanças Realizadas
 
-<p align = "justify"> Na Sprint passada o grupo conseguiu alcançar um ótimo rendimento nos objetivos traçados, e por isso não foram propostas mudanças em termos de desenvolvimento para a Sprint atual. A única mudança que ocorreu foi devido aos atrasos constantes nas reuniões por parte dos membros, e para isso foi proposto que estes fossem penalizados comprando chocolate para todos. Isso surtiu efeito e os membros se empenharam mais para comparecer nas reuniões.</p>
+<p align = "justify"> Na Sprint passada o grupo conseguiu alcançar um ótimo rendimento nos objetivos traçados, e por isso não foram propostas mudanças em termos de desenvolvimento para a Sprint atual. A única mudança que ocorreu foi devido aos atrasos constantes nas reuniões por parte dos membros, e para isso foi proposto que estes fossem penalizados comprando chocolate para todos. Isso surtiu efeito e os membros se empenharam mais para comparecer nas reuniões, além do mais, a partir dessa sprint pessoas do time de desenvolvimento/MDS ocuparão papel de scrum master.</p>
 
 ## Papéis Scrum
 
