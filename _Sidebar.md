@@ -20,9 +20,9 @@
 * <b>[Quadro Kanban](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki#boards?repos=99947708)</b>
 * <b>[Priorização das Histórias](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Prioriza%C3%A7%C3%A3o-das-Hist%C3%B3rias-de-Usu%C3%A1rio)</b>
 * <b>[Sistema de Pontuação](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sistema-de-Pontua%C3%A7%C3%A3o/)
-* <b>[Post Mortem - Release II](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Post-Mortem-Release-II)</b>
-* <b>[EVM_Agile_](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/EVM_Agile)</b>
+* <b>[EVM _Agile_](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/EVM_Agile)</b>
 * <b>[Roadmap](https://docs.google.com/spreadsheets/d/1jUGWMF4vrzgDBDA9qQ7chnKn5B5QjHUwqkJU2hMjRPI/edit?usp=sharing)</b>
+* <b>[Post Mortem - Release II](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Post-Mortem-Release-II)</b>
 </b>
 
 ## Sprint 1
