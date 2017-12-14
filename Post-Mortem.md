@@ -1,3 +1,0 @@
-# Pontos Fortes
-
-# Pontos Fortes
