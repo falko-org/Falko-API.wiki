@@ -26,7 +26,6 @@
 | TS04 - Testes Unitários  | :heavy_plus_sign:  / :heavy_minus_sign: |
 | TS06 - Refatorar os componentes Releases e Sprints  | :x:  |
 
-
 ## 1.1 O que foi feito?
  * US20 - Manter EVM (BackEnd)
  * TS05 - Adapter para API (Completo)
@@ -34,55 +33,57 @@
  * TS09 - Validações no FrontEnd (Completo)
  * US18 - Manter Feature (BackEnd)
 
-## 1.2. O não foi feito e por que não foi feito?
+## 1.2. O que não foi feito e por que não foi feito?
 
  * US20 - Manter EVM(FrontEnd)
-   - Complexidade
-   - Os requisitos só foram passados pelo cliente no meio da sprint.
+   - História possui uma alta complexidade;
+   - Conhecimento dos requisitos foi tardio (devido à disponibilização pelo cliente apenas no meio da sprint);
 
  * TS06 - Refatorar os componentes Releases e Sprints
-   - O tempo gasto para outras matérias comprometeu realizar a história.
+   - O tempo gasto para outras matérias comprometeu a realização da história;
 
  * US18 - Manter Feature (FrontEnd)
-   - Dependência entre os arquivos aumentou a dificuldade de ajustar os testes.
+   - Dependência entre os arquivos aumentou a dificuldade de realizar os testes;
 
  * TS04 - Testes Unitários
-   - Treinamento não aconteceu e membros não tiveram proatividade.
+   - Treinamento não aconteceu e membros não tiveram proatividade suficiente para buscar a informação por conta própria;
 
 # 2. Retrospectiva
 
 ## 2.1. O que deu certo?  
 
-* Os testes de aceitação foram feitos.
+* Os testes de aceitação foram implementados.
 
 ## 2.2. O que deu errado? 
 
-* O fim do semestre dificultou a disponibilidade da equipe.
-* Testes unitários, faltou proatividade.
-* Dispersão nas reuniões.
-* GPA não será utilizado.
-
+* O fim do semestre dificultou a disponibilidade da equipe;
+* Testes unitários não foram desenvolvidos devido à falta de treinamentos e proatividade da equipe;
+* Membros mantiveram-se dispersos durante as reuniões; 
+* O codclimate não coleta mais a métrica de GPA e por esse motivo, essa funcionalidade será retirada do sistema.
 
 ## 2.3. Como melhorar?
 ### 2.3.1. Must Have
-* Apenas um computador ligado nas reuniões de retrospectiva e planejamento.
+* Manter apenas um computador ligado nas reuniões de retrospectiva e planejamento de sprint;
 * Arrumar o webhook em produção.
-* Treinamento de teste unitário.
+* Treinamento de teste unitário deve acontecer;
 * Fazer o próximo planejamento e revisão da Sprint utilizando o Falko.
 
 ### 2.3.2. Nice To Have
-* Parear todos os dias.
+* Os membros deveriam parear todos os dias.
 
 # 3. Burndown Chart
 ![](http://i66.tinypic.com/ru2z3k.png)
-Devido a trabalhos e atividades importantes de outras disciplinas a equipe não conseguiu se dedicar tanto de começo, e por isso os pontos demoraram a queimar.
+
+<p align = "justify"> Devido a trabalhos e atividades importantes de outras disciplinas a equipe não conseguiu se dedicar tanto no começo da sprint, e por esse motivo, a queima de pontos foi tardia. Além do mais, apesar de termos pego poucas histórias (apenas duas), nenhuma delas foi concluída totalmente, no entanto, algumas dívidas técnicas foram solucionadas.</p>
 
 # 4. Velocity
 ![](http://i66.tinypic.com/34gaxr9.png)
 
+<p align = "justify"> O velocity demonstra uma pequena queda no desempenho da equipe nesta última sprint, entretanto, continua no intervalo de 12. De maneira geral, foram concluídos um número bem menor de pontos ao final da sprint. </p>
+
 
 # 5. Relato do Scrum Master
-A partir dessa Sprint notou-se que devido a o projeto estar perto de seu prazo, seria importante resolver mais histórias técnicas para melhorar a qualidade do nosso software antes de termos ainda mais componentes para refatorar. Nessa Sprint também a maioria dos estudantes estava com outras atividades importantes da faculdade, trabalhos finais e por isso a equipe não conseguiu se dedicar tanto ao projeto, demorando assim para queimar os pontos.
+<p align = "justify"> A partir dessa Sprint notou-se que devido a o projeto estar perto de seu prazo, seria importante resolver mais histórias técnicas para melhorar a qualidade do nosso software, no lugar de desenvolver novas funcionalidades com baixa qualidade de código. Isso porque agregaria maior valor ao cliente e evitaria um maior número de refatorações posteriores.  Nessa Sprint também a maioria dos estudantes estava com outras atividades importantes da faculdade, como por exemplo, trabalhos finais e por isso a equipe não conseguiu se dedicar de forma tão intensa ao projeto, demorando para queimar os pontos.</p>
 
 
 # 6. Métricas
