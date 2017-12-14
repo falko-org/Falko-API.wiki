@@ -21,6 +21,7 @@
 * <b>[Priorização das Histórias](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Prioriza%C3%A7%C3%A3o-das-Hist%C3%B3rias-de-Usu%C3%A1rio)</b>
 * <b>[Sistema de Pontuação](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sistema-de-Pontua%C3%A7%C3%A3o/)</b>
 
+* <b>[Post Mortem - Release II](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Post-Mortem-Release-II)</b>
 
 * <b>[Release Notes](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/releases/tag/v1.0)</b>
 
